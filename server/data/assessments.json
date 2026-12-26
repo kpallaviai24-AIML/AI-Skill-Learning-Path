@@ -1,0 +1,575 @@
+[
+  {
+    "id": "q_loto_1",
+    "skillId": "rem_safety_loto",
+    "difficultyLevel": 2,
+    "questionType": "mcq",
+    "prompt": "Before opening the coupling guard or volute drain on an electric-motor-driven centrifugal pump, what is the mandatory final verification step after applying personal locks?",
+    "options": [
+      "Confirm the control room operator sees a green standby light",
+      "Execute a physical try-start test and verify zero stored hydraulic or mechanical energy",
+      "Tag the pump flange with a paper inspection card only",
+      "Close the discharge valve without isolating the motor breaker"
+    ],
+    "correctIndex": 1,
+    "explanation": "LOTO requires isolating energy sources, locking/tagging, bleeding residual hydraulic pressure, and performing a try-start verification."
+  },
+  {
+    "id": "q_equip_id_1",
+    "skillId": "rem_equip_id",
+    "difficultyLevel": 2,
+    "questionType": "mcq",
+    "prompt": "Which rotating machine increases fluid pressure primarily by imparting kinetic energy via a rotating impeller and converting velocity head into pressure inside a volute casing?",
+    "options": [
+      "Reciprocating plunger pump",
+      "Centrifugal pump",
+      "Rotary screw compressor",
+      "Sliding vane vacuum pump"
+    ],
+    "correctIndex": 1,
+    "explanation": "A centrifugal pump uses a rotating impeller and volute/diffuser geometry, unlike positive-displacement reciprocating or rotary screw machines."
+  },
+  {
+    "id": "q_equip_id_2",
+    "skillId": "rem_equip_id",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "On a pump nameplate stamped 'BEP 180 m3/h @ 42 m TDH, 1480 RPM', what does 'TDH' specify?",
+    "options": [
+      "Thermal Discharge Heat limit of the mechanical seal",
+      "Total Dynamic Head produced by the pump at the Best Efficiency Point",
+      "Total Drive Horsepower required by the motor stator",
+      "Thrust Bearing Design Hardness rating"
+    ],
+    "correctIndex": 1,
+    "explanation": "TDH stands for Total Dynamic Head, representing the total equivalent fluid column height the pump imparts at its rated flow and speed."
+  },
+  {
+    "id": "q_parts_ops_1",
+    "skillId": "rem_parts_ops",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "What is the primary mechanical function of casing wear rings inside a centrifugal pump?",
+    "options": [
+      "To convert axial thrust into radial shaft torque",
+      "To provide a replaceable close-clearance seal restricting high-pressure discharge fluid from recirculating to suction",
+      "To lubricate the outboard angular-contact ball bearings",
+      "To dampen torsional vibration across the flexible coupling"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wear rings maintain a tight sacrificial clearance between the rotating impeller shroud and stationary casing to minimize internal recirculation losses."
+  },
+  {
+    "id": "q_parts_ops_2",
+    "skillId": "rem_parts_ops",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "In a single-acting cartridge mechanical seal, what keeps the stationary and rotating seal faces closed together when the pump is shut down and unpressurized?",
+    "options": [
+      "Hydrodynamic suction vacuum",
+      "Compression springs or metal bellows preload behind the primary ring",
+      "Oil mist from the bearing housing",
+      "Volute diffuser backpressure"
+    ],
+    "correctIndex": 1,
+    "explanation": "Springs or bellows maintain closing force on the seal faces during static conditions, supplemented by hydraulic fluid pressure during operation."
+  },
+  {
+    "id": "q_abnormal_1",
+    "skillId": "rem_abnormal_perf",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "A centrifugal pump emits a crackling 'gravel-pumping' sound, exhibits fluctuating discharge pressure, and shows high-frequency random vibration. Which abnormal condition is most likely occurring?",
+    "options": [
+      "Excessive bearing grease fill",
+      "Cavitation caused by insufficient Net Positive Suction Head available (NPSHa)",
+      "Motor phase rotation reversal",
+      "Over-torqued foundation anchor bolts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vapor bubble formation and violent implosion near the impeller eye produces the classic gravel-like acoustic signature and discharge fluctuation of cavitation."
+  },
+  {
+    "id": "q_abnormal_2",
+    "skillId": "rem_abnormal_perf",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "Which operating symptom strongly indicates severe shaft misalignment across a flexible coupling rather than pure rotor unbalance?",
+    "options": [
+      "High 1x radial vibration only with stable bearing housing temperature",
+      "Elevated axial vibration at 1x and 2x running speed accompanied by coupling heat and premature seal wear",
+      "Low motor current draw at shutoff valve position",
+      "Steady laminar flow with zero pressure drop across the strainer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Angular and parallel misalignment characteristically excites strong axial and 2x shaft-speed vibration and stresses couplings, bearings, and seals."
+  },
+  {
+    "id": "q_trouble_1",
+    "skillId": "rem_troubleshooting",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "Following a pump overhaul, discharge flow is 35% below curve despite normal suction pressure and full motor speed. Current draw is also unusually low. What should your troubleshooting check prioritize?",
+    "options": [
+      "Verify impeller rotation direction (three-phase motor wiring) and inspect for a closed or obstructed discharge path",
+      "Immediately replace the outboard thrust bearing",
+      "Increase grease injection frequency into the bearing isolator",
+      "Add shims under all four motor feet equally"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reverse rotation on a three-phase motor still pumps fluid at severely reduced head/flow and lower amp draw, making rotation and valve lineup primary root-cause checks."
+  },
+  {
+    "id": "q_maint_1",
+    "skillId": "rem_maintenance",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "When installing a new rolling-element bearing onto a pump shaft using an induction heater, what practice prevents brinelling and premature failure?",
+    "options": [
+      "Hammer directly on the outer race until seated against the shaft shoulder",
+      "Heat the bearing uniformly within manufacturer limits (typically <= 110 C) so the inner ring slides smoothly onto the shaft journal without impact",
+      "Apply open oxy-acetylene flame to the bearing cage",
+      "Cool the bearing in water immediately after mounting"
+    ],
+    "correctIndex": 1,
+    "explanation": "Controlled induction heating expands the inner race cleanly onto the interference fit without transmitting impact loads through the rolling elements."
+  },
+  {
+    "id": "q_vib_1",
+    "skillId": "rem_vibration_basics",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "Where should a piezoelectric accelerometer ideally be mounted when taking repeatable bearing condition readings on a horizontal pump?",
+    "options": [
+      "On the thin sheet-metal coupling guard",
+      "Directly on the rigid bearing housing load zone, free of paint and debris",
+      "On the flexible rubber expansion joint",
+      "Suspended on the suction pipe insulation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sensors must be placed on a solid, clean structural path directly over the bearing load zone to avoid signal attenuation."
+  },
+  {
+    "id": "q_align_1",
+    "skillId": "rem_laser_alignment",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "What must be checked and corrected BEFORE performing final laser horizontal and vertical shaft alignment adjustments?",
+    "options": [
+      "Soft foot condition on machine mounting feet and pipe strain on pump flanges",
+      "Paint color on the volute casing",
+      "Discharge pressure gauge calibration certificate",
+      "Suction strainer mesh aperture"
+    ],
+    "correctIndex": 0,
+    "explanation": "Soft foot and pipe strain distort the machine frame when bolts are tightened, invalidating precision alignment measurements."
+  },
+  {
+    "id": "q_pda_sensor_1",
+    "skillId": "pda_sensor_data",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "To capture a 4 kHz bearing fault frequency accurately without aliasing in an IIoT vibration acquisition pipeline, what minimum sampling rate is required by Nyquist?",
+    "options": [
+      "2 kHz",
+      "4 kHz",
+      "Greater than 8 kHz (typically 2.56x or >= 10 kHz in practice)",
+      "500 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nyquist requires sampling strictly faster than twice the highest frequency of interest (> 8 kHz), and industrial analyzers typically sample at 2.56x."
+  },
+  {
+    "id": "q_pda_fft_1",
+    "skillId": "pda_signal_proc",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "Why is a Hann window typically applied to a raw vibration time-waveform segment prior to computing an FFT?",
+    "options": [
+      "To amplify DC offset errors",
+      "To taper segment edges toward zero and reduce spectral leakage across adjacent frequency bins",
+      "To convert RMS velocity into temperature units",
+      "To double the sampling frequency automatically"
+    ],
+    "correctIndex": 1,
+    "explanation": "Windowing minimizes discontinuities at block boundaries, preventing spectral leakage from smearing narrowband bearing/shaft peaks."
+  },
+  {
+    "id": "q_pda_ml_1",
+    "skillId": "pda_anomaly_ml",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "Why are unsupervised models like Isolation Forest commonly chosen in industrial rotating machinery anomaly detection?",
+    "options": [
+      "Run-to-failure labeled examples for every fault mode are scarce or expensive in real plants",
+      "They require zero feature scaling or domain understanding",
+      "They automatically replace physical lockout/tagout procedures",
+      "They always outperform physics-based thresholds with 100% precision"
+    ],
+    "correctIndex": 0,
+    "explanation": "Plants maintain equipment before catastrophic failure, resulting in abundant healthy baseline telemetry and sparse labeled failure records."
+  },
+  {
+    "id": "q_pda_rul_1",
+    "skillId": "pda_rul_forecast",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "When evaluating a Remaining Useful Life (RUL) model for scheduling a pump overhaul, why is asymmetric scoring or lower-bound confidence intervals important?",
+    "options": [
+      "Predicting failure too late (overestimating RUL) carries higher operational and safety risk than slightly early maintenance",
+      "It removes the need for sensor calibration",
+      "It converts regression targets into binary categories",
+      "It guarantees linear bearing wear under variable load"
+    ],
+    "correctIndex": 0,
+    "explanation": "Late failure predictions risk unplanned downtime or catastrophic asset damage, so conservative lower confidence bounds support safer maintenance planning."
+  },
+  {
+    "id": "q_ml_python_1",
+    "skillId": "ml_python",
+    "difficultyLevel": 2,
+    "questionType": "mcq",
+    "prompt": "In Python, why should you avoid using a mutable list as a default function argument (e.g., def add_item(x, items=[]))?",
+    "options": [
+      "Lists cannot be iterated inside functions",
+      "The default list object is created once at function definition time and shared across subsequent calls",
+      "Python raises a SyntaxError on mutable defaults",
+      "Default arguments make recursion impossible"
+    ],
+    "correctIndex": 1,
+    "explanation": "Python evaluates default argument expressions once when def executes; using items=None and initializing inside the function prevents shared-state bugs."
+  },
+  {
+    "id": "q_ml_python_2",
+    "skillId": "ml_python",
+    "difficultyLevel": 3,
+    "questionType": "multi_select",
+    "prompt": "Select ALL Python practices that improve reproducibility and performance in data/ML pipelines:",
+    "options": [
+      "Pinning dependencies in a virtual environment (venv / conda / lockfile)",
+      "Using generator expressions when streaming large datasets to avoid loading everything into RAM",
+      "Setting random seeds explicitly for deterministic data splits",
+      "Catching bare Exception and silently passing without logging"
+    ],
+    "correctIndex": 0,
+    "correctIndices": [0, 1, 2],
+    "explanation": "Pinned environments, memory-efficient generators, and deterministic random seeds are essential engineering practices; swallowing bare exceptions hides bugs."
+  },
+  {
+    "id": "q_ml_calc_1",
+    "skillId": "ml_math_calculus",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "During gradient descent optimization of a differentiable loss function L(w), what does the negative gradient -grad(L(w)) represent?",
+    "options": [
+      "The direction of steepest decrease of the loss function around the current parameters w",
+      "The exact global minimum regardless of convexity",
+      "The eigenvalue of the covariance matrix",
+      "The variance of the validation split"
+    ],
+    "correctIndex": 0,
+    "explanation": "The gradient points in the direction of steepest ascent, so stepping along -grad(L) reduces the loss locally when learning rate is appropriately bounded."
+  },
+  {
+    "id": "q_ml_calc_2",
+    "skillId": "ml_math_calculus",
+    "difficultyLevel": 3,
+    "questionType": "true_false",
+    "prompt": "True or False: Backpropagation in neural networks computes parameter gradients by recursively applying the multivariable chain rule from the output loss backward through each layer.",
+    "options": ["True", "False"],
+    "correctIndex": 0,
+    "explanation": "True. Automatic differentiation via backpropagation applies the chain rule efficiently in reverse mode to compute gradients with respect to every weight."
+  },
+  {
+    "id": "q_ml_la_1",
+    "skillId": "ml_linear_algebra",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "If matrix A has shape (128, 64) and matrix B has shape (64, 10), what is the resulting shape of the matrix product A @ B?",
+    "options": ["(64, 64)", "(128, 10)", "(10, 128)", "Dimension mismatch error"],
+    "correctIndex": 1,
+    "explanation": "Multiplying an (m x n) matrix by an (n x p) matrix yields an (m x p) matrix: (128 x 10)."
+  },
+  {
+    "id": "q_ml_la_2",
+    "skillId": "ml_linear_algebra",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "In Principal Component Analysis (PCA), what do the eigenvectors of the centered feature covariance matrix represent?",
+    "options": [
+      "Orthogonal principal directions along which dataset variance is maximized",
+      "Class probability thresholds for logistic regression",
+      "Learning rate schedules for SGD",
+      "Row indices of missing values"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eigenvectors of the covariance matrix define orthogonal principal axes, ordered by their corresponding eigenvalues (explained variance)."
+  },
+  {
+    "id": "q_ml_stats_1",
+    "skillId": "ml_stats_prob",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "A medical screening test has high sensitivity (98%) for a rare condition affecting 1% of the population, with a 5% false-positive rate. Why is the probability of having the condition given a positive test still relatively low?",
+    "options": [
+      "Because Bayes' theorem combines the low prior base rate (1%) with the false positives across the 99% healthy population",
+      "Because sensitivity and specificity must always sum to 100%",
+      "Because sample variance cancels out the prior",
+      "Because p-values cannot exceed 0.05"
+    ],
+    "correctIndex": 0,
+    "explanation": "With a 1% prevalence, 5% false positives on the 99% negative group (~4.95%) outnumber true positives (~0.98%), yielding ~16.5% posterior probability."
+  },
+  {
+    "id": "q_ml_stats_2",
+    "skillId": "ml_stats_prob",
+    "difficultyLevel": 3,
+    "questionType": "true_false",
+    "prompt": "True or False: A p-value of 0.03 means there is a 97% probability that the alternative hypothesis is true.",
+    "options": ["True", "False"],
+    "correctIndex": 1,
+    "explanation": "False. A p-value is P(data as or more extreme | null hypothesis is true), not the posterior probability of either hypothesis."
+  },
+  {
+    "id": "q_ml_np_1",
+    "skillId": "ml_numpy_pandas",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "Why are vectorized NumPy array operations substantially faster than Python for-loops over lists for numerical arrays?",
+    "options": [
+      "NumPy stores homogeneous typed elements in contiguous memory and dispatches operations to compiled C/SIMD loops without per-element Python type dispatch",
+      "NumPy skips floating-point arithmetic completely",
+      "NumPy automatically moves every calculation onto a remote server",
+      "Python lists cannot store floating-point numbers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Contiguous typed memory buffers and compiled C/BLAS vectorization eliminate Python interpreter loop overhead."
+  },
+  {
+    "id": "q_ml_eda_1",
+    "skillId": "ml_data_cleaning_eda",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "Why should missing-value median imputation parameters be computed ONLY on the training split and then applied to validation/test splits?",
+    "options": [
+      "Computing statistics across the full dataset leaks test-set distribution information into training (data leakage)",
+      "Test sets cannot contain floating-point medians",
+      "Pandas raises a KeyError when computing medians on validation sets",
+      "Imputing test sets changes the training loss curve"
+    ],
+    "correctIndex": 0,
+    "explanation": "Any preprocessing statistic learned from validation/test rows leaks evaluation information and produces overly optimistic generalization scores."
+  },
+  {
+    "id": "q_ml_viz_1",
+    "skillId": "ml_data_viz",
+    "difficultyLevel": 2,
+    "questionType": "mcq",
+    "prompt": "Which chart type is most appropriate for inspecting the relationship and correlation between two continuous numerical variables?",
+    "options": [
+      "Pie chart",
+      "Scatter plot",
+      "Stacked bar chart of category totals",
+      "3D exploded donut chart"
+    ],
+    "correctIndex": 1,
+    "explanation": "Scatter plots encode two continuous axes directly, revealing linear/nonlinear trends, clusters, and bivariate outliers."
+  },
+  {
+    "id": "q_ml_sql_1",
+    "skillId": "ml_sql_db",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "What is the key difference between WHERE and HAVING in a SQL SELECT query?",
+    "options": [
+      "WHERE filters individual rows before GROUP BY aggregation, whereas HAVING filters grouped aggregate results after GROUP BY",
+      "HAVING runs before FROM and WHERE runs after ORDER BY",
+      "WHERE can only filter numeric columns and HAVING only strings",
+      "They are identical aliases in ANSI SQL"
+    ],
+    "correctIndex": 0,
+    "explanation": "WHERE filters pre-aggregation rows; HAVING filters groups produced by GROUP BY using aggregate predicates like COUNT(*) > 5."
+  },
+  {
+    "id": "q_ml_fund_1",
+    "skillId": "ml_fundamentals",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "A supervised classification model achieves 99% accuracy on the training set but only 64% accuracy on the validation set. Which diagnosis and remedy apply best?",
+    "options": [
+      "High variance (overfitting): add regularization, simplify model capacity, gather more training data, or constrain tree depth",
+      "High bias (underfitting): increase polynomial degree further without regularization",
+      "Zero variance: remove the validation set",
+      "Data imbalance fixed by lowering the learning rate to 0"
+    ],
+    "correctIndex": 0,
+    "explanation": "A large gap between training performance (99%) and validation performance (64%) is classic overfitting (high variance)."
+  },
+  {
+    "id": "q_ml_fund_2",
+    "skillId": "ml_fundamentals",
+    "difficultyLevel": 3,
+    "questionType": "short_answer",
+    "prompt": "Briefly explain the bias-variance tradeoff in supervised machine learning (mention bias, variance, overfitting, or generalization).",
+    "options": [],
+    "correctIndex": 0,
+    "acceptedKeywords": ["bias", "variance", "overfit", "underfit", "generaliz", "complexity"],
+    "explanation": "Model error decomposes into bias (systematic error from overly simple assumptions/underfitting), variance (sensitivity to training noise/overfitting), and irreducible noise; balancing complexity improves generalization."
+  },
+  {
+    "id": "q_ml_feat_1",
+    "skillId": "ml_feature_eval",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "When evaluating a fraud detector where only 0.4% of transactions are fraudulent, why is raw accuracy misleading and what metrics are preferred?",
+    "options": [
+      "A trivial all-negative classifier gets 99.6% accuracy; Precision-Recall (PR-AUC), Recall, F1, and cost-weighted confusion matrices are much more informative",
+      "Raw accuracy automatically balances minority classes",
+      "Mean Squared Error should replace classification metrics",
+      "Only training loss matters when classes are imbalanced"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under severe class imbalance, accuracy rewards predicting the majority class; Precision, Recall, F1, and PR-AUC capture minority-class detection."
+  },
+  {
+    "id": "q_ml_dl_1",
+    "skillId": "ml_deep_learning",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "What core problem do residual skip connections (x + F(x)) in ResNet and Transformer blocks solve during deep network training?",
+    "options": [
+      "Vanishing gradients and degradation in deep architectures by providing a direct identity gradient path",
+      "Converting unsupervised clustering into SQL queries",
+      "Eliminating the need for activation functions or normalization",
+      "Guaranteeing zero inference latency"
+    ],
+    "correctIndex": 0,
+    "explanation": "Skip connections allow gradients to flow cleanly backward across many layers, stabilizing deep optimization."
+  },
+  {
+    "id": "q_ml_llm_1",
+    "skillId": "ml_llm_genai",
+    "difficultyLevel": 4,
+    "questionType": "multi_select",
+    "prompt": "Select ALL components that belong to a Retrieval-Augmented Generation (RAG) architecture:",
+    "options": [
+      "Document chunking and dense/sparse embedding indexing",
+      "Top-k semantic/hybrid retrieval of grounded context passages at query time",
+      "Prompt grounding with source citations and refusal behavior for unsupported claims",
+      "Overwriting model weights on every single user prompt"
+    ],
+    "correctIndex": 0,
+    "correctIndices": [0, 1, 2],
+    "explanation": "RAG chunks and indexes source knowledge, retrieves relevant passages at inference time, and grounds answers with citations without retraining weights per request."
+  },
+  {
+    "id": "q_ml_ops_1",
+    "skillId": "ml_mlops_deploy",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "Once an ML model is deployed behind a REST inference service, what is 'covariate / data drift' and why must MLOps pipelines monitor it?",
+    "options": [
+      "A shift in the distribution of live incoming input features compared to the training distribution, which can silently degrade prediction reliability",
+      "A CSS layout shift in the frontend UI",
+      "An intentional increase in container CPU limits",
+      "A SQL primary key collision"
+    ],
+    "correctIndex": 0,
+    "explanation": "Feature distribution drift degrades model accuracy even when infrastructure uptime is 100%, triggering alert thresholds and retraining workflows."
+  },
+  {
+    "id": "q_swe_dsa_1",
+    "skillId": "ml_oop_dsa_git",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "Which data structure provides O(1) average-case lookup by key and is typically used to index canonical skill IDs in memory?",
+    "options": ["Singly linked list", "Hash table / Map", "Bubble-sorted array", "Binary max-heap"],
+    "correctIndex": 1,
+    "explanation": "Hash maps compute hash buckets for keys to achieve O(1) expected lookup, insert, and membership tests."
+  },
+  {
+    "id": "q_swe_web_1",
+    "skillId": "swe_html_css_js",
+    "difficultyLevel": 2,
+    "questionType": "mcq",
+    "prompt": "Why should interactive actions in HTML use semantic <button type='button'> elements instead of clickable <div> elements?",
+    "options": [
+      "Buttons provide built-in keyboard focusability, Enter/Space activation, and screen-reader accessibility semantics",
+      "<div> elements cannot receive CSS classes",
+      "Buttons automatically bypass CORS checks",
+      "HTML5 forbids click handlers on non-button elements"
+    ],
+    "correctIndex": 0,
+    "explanation": "Native <button> elements preserve keyboard navigation and assistive technology roles by default."
+  },
+  {
+    "id": "q_swe_react_1",
+    "skillId": "swe_frontend_react",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "In React, why should list items use stable unique IDs as the `key` prop rather than array index when items can be filtered or reordered?",
+    "options": [
+      "Stable IDs allow React's reconciliation diffing to preserve component identity and avoid mismatched state across reordered items",
+      "React refuses to compile JSX when array indices are used",
+      "Keys encrypt component props in the browser",
+      "Using IDs removes the need for TypeScript interfaces"
+    ],
+    "correctIndex": 0,
+    "explanation": "Index keys break state association when list order changes or elements are inserted/removed at the front."
+  },
+  {
+    "id": "q_swe_api_1",
+    "skillId": "swe_backend_apis",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "What HTTP status codes distinguish 'unauthenticated (missing/invalid token)' from 'authenticated but forbidden by role permissions'?",
+    "options": [
+      "401 Unauthorized vs 403 Forbidden",
+      "200 OK vs 201 Created",
+      "404 Not Found vs 500 Internal Server Error",
+      "301 Moved Permanently vs 400 Bad Request"
+    ],
+    "correctIndex": 0,
+    "explanation": "401 indicates missing/invalid authentication credentials; 403 indicates valid identity that lacks authorization for the requested resource."
+  },
+  {
+    "id": "q_swe_test_1",
+    "skillId": "swe_testing_cicd",
+    "difficultyLevel": 3,
+    "questionType": "true_false",
+    "prompt": "True or False: Integration tests that exercise real API endpoints and roll back or restore fixture data verify cross-module contracts better than mocking every collaborator.",
+    "options": ["True", "False"],
+    "correctIndex": 0,
+    "explanation": "True. Integration tests catch schema mismatches, serialization bugs, and RBAC wiring defects that isolated unit mocks miss."
+  },
+  {
+    "id": "q_cloud_docker_1",
+    "skillId": "cloud_linux_docker",
+    "difficultyLevel": 3,
+    "questionType": "mcq",
+    "prompt": "What is a primary benefit of multi-stage Docker builds for production Node.js or Python ML services?",
+    "options": [
+      "Separating build-time compilers/dev dependencies from the minimal runtime image reduces image size and attack surface",
+      "It automatically provisions a PostgreSQL cluster",
+      "It disables Linux user permissions",
+      "It replaces HTTPS with plain HTTP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multi-stage Dockerfiles copy only compiled artifacts and runtime dependencies into the final slim image."
+  },
+  {
+    "id": "q_sec_auth_1",
+    "skillId": "sec_network_auth",
+    "difficultyLevel": 4,
+    "questionType": "mcq",
+    "prompt": "Why must user passwords be hashed with a per-user random salt using memory-hard/slow KDFs (like scrypt, Argon2, or bcrypt) rather than fast plain SHA-256?",
+    "options": [
+      "Salts defeat precomputed rainbow tables, and slow/memory-hard KDFs resist high-speed GPU brute-force guessing",
+      "Fast hashes cannot encode ASCII characters",
+      "Scrypt allows reversing the password back to plaintext for admin recovery",
+      "SHA-256 only works on GET requests"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salted slow KDFs dramatically raise the cost of offline brute-force attacks compared to fast unsalted hashes."
+  }
+]

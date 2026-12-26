@@ -1,0 +1,22 @@
+[
+  {
+    "id": "act_seed_1",
+    "userId": "user_demo_1",
+    "actorName": "Aarav Sharma",
+    "role": "student",
+    "action": "Assessment Completed",
+    "details": "Scored diagnostic baseline for Lockout/Tagout & Equipment Identification (Rotating Equipment Maintenance).",
+    "timestamp": "2026-11-28T10:10:00.000Z",
+    "readByUserIds": []
+  },
+  {
+    "id": "act_seed_2",
+    "userId": "user_demo_1",
+    "actorName": "Aarav Sharma",
+    "role": "student",
+    "action": "Roadmap Stage Started",
+    "details": "Marked Equipment Parts and Operation as In progress.",
+    "timestamp": "2026-11-28T10:15:00.000Z",
+    "readByUserIds": []
+  }
+]

@@ -1,0 +1,454 @@
+{
+  "aptitudeQuestions": [
+    {
+      "id": "apt_quant_1",
+      "topic": "Quantitative Engineering Numeracy",
+      "skillIds": ["rem_equip_id", "rem_parts_ops"],
+      "difficulty": "Beginner",
+      "prompt": "A centrifugal pump delivers 120 m3/h at 1,450 RPM. Using pump affinity laws (Q proportional to N), approximately what flow rate will it deliver if speed is increased to 1,740 RPM?",
+      "options": ["132 m3/h", "144 m3/h", "156 m3/h", "172.8 m3/h"],
+      "correctIndex": 1,
+      "explanation": "By the first affinity law, Q2 = Q1 * (N2 / N1) = 120 * (1740 / 1450) = 120 * 1.2 = 144 m3/h."
+    },
+    {
+      "id": "apt_quant_2",
+      "topic": "Quantitative Engineering Numeracy",
+      "skillIds": ["rem_maintenance", "rem_parts_ops"],
+      "difficulty": "Intermediate",
+      "prompt": "A pump consumes 45 kW shaft power while delivering hydraulic power of 33.75 kW. What is the overall pump hydraulic efficiency?",
+      "options": ["68%", "72%", "75%", "82%"],
+      "correctIndex": 2,
+      "explanation": "Efficiency = (Hydraulic Power / Shaft Power) * 100 = (33.75 / 45) * 100 = 75%."
+    },
+    {
+      "id": "apt_quant_3",
+      "topic": "Reliability & Maintenance Math",
+      "skillIds": ["rem_maintenance", "rem_abnormal_perf"],
+      "difficulty": "Intermediate",
+      "prompt": "A critical centrifugal pump operated for 2,340 hours in a 2,400-hour quarter with 60 hours of corrective downtime across 3 repair events. What is its Mean Time Between Failures (MTBF)?",
+      "options": ["720 hours", "780 hours", "800 hours", "940 hours"],
+      "correctIndex": 1,
+      "explanation": "MTBF = Total operating uptime / Number of failures = 2,340 / 3 = 780 hours."
+    },
+    {
+      "id": "apt_logic_1",
+      "topic": "Logical & Fault-Tree Reasoning",
+      "skillIds": ["rem_troubleshooting", "rem_safety_loto"],
+      "difficulty": "Beginner",
+      "prompt": "All pumps inspected inside the guard require LOTO verification. Pump P-108 had its coupling guard removed for alignment. What conclusion follows logically?",
+      "options": [
+        "Pump P-108 requires LOTO verification",
+        "Pump P-108 is running at Best Efficiency Point",
+        "Pump P-108 has failed its mechanical seal",
+        "Pump P-108 does not need alignment"
+      ],
+      "correctIndex": 0,
+      "explanation": "Removing the guard for work falls inside the universal rule requiring LOTO energy-isolation verification."
+    },
+    {
+      "id": "apt_logic_2",
+      "topic": "Logical & Fault-Tree Reasoning",
+      "skillIds": ["rem_abnormal_perf", "rem_troubleshooting"],
+      "difficulty": "Intermediate",
+      "prompt": "During plant rounds, Pump A shows high 1x radial vibration only; Pump B shows high 1x & 2x axial vibration plus coupling heat; Pump C emits crackling gravel noise with swinging discharge pressure. Which sequence correctly identifies A, B, and C?",
+      "options": [
+        "A: Cavitation, B: Unbalance, C: Misalignment",
+        "A: Unbalance, B: Misalignment, C: Cavitation",
+        "A: Misalignment, B: Cavitation, C: Unbalance",
+        "A: Reverse Rotation, B: Cavitation, C: Soft Foot"
+      ],
+      "correctIndex": 1,
+      "explanation": "Radial 1x dominance indicates unbalance (A); axial 1x/2x with coupling heat indicates misalignment (B); gravel noise + pressure swings indicate cavitation (C)."
+    },
+    {
+      "id": "apt_data_1",
+      "topic": "Maintenance Data Interpretation",
+      "skillIds": ["pda_sensor_data", "pda_signal_proc", "rem_vibration_basics"],
+      "difficulty": "Intermediate",
+      "prompt": "A bearing housing RMS velocity log rises across 4 weekly checks: 1.8 mm/s -> 2.4 mm/s -> 4.1 mm/s -> 6.9 mm/s (ISO alarm limit: 4.5 mm/s). Which maintenance classification applies in Week 4?",
+      "options": [
+        "Nominal baseline — extend inspection to 6 months",
+        "Alarm threshold exceeded — schedule immediate diagnostic & overhaul intervention",
+        "Sensor disconnection — readings dropped to zero",
+        "Steady laminar operation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vibration escalated monotonically and exceeded the 4.5 mm/s alarm threshold at 6.9 mm/s, requiring urgent fault diagnosis."
+    },
+    {
+      "id": "apt_ml_prob_1",
+      "topic": "Probability & ML Numeracy",
+      "skillIds": ["ml_stats_prob", "ml_feature_eval", "ml_fundamentals"],
+      "difficulty": "Intermediate",
+      "prompt": "A binary classifier outputs 40 True Positives, 10 False Positives, 10 False Negatives, and 140 True Negatives. What is its Precision and Recall?",
+      "options": [
+        "Precision = 80%, Recall = 80%",
+        "Precision = 90%, Recall = 70%",
+        "Precision = 70%, Recall = 90%",
+        "Precision = 50%, Recall = 85%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Precision = TP / (TP + FP) = 40 / 50 = 80%. Recall = TP / (TP + FN) = 40 / 50 = 80%."
+    },
+    {
+      "id": "apt_ml_complexity_1",
+      "topic": "Algorithmic & Data Complexity",
+      "skillIds": ["ml_python", "ml_oop_dsa_git", "swe_backend_apis"],
+      "difficulty": "Intermediate",
+      "prompt": "If checking membership in an unsorted Python list of N = 100,000 skill records takes O(N) per lookup, how does switching to a Python set/dict improve lookup complexity?",
+      "options": [
+        "Improves average lookup to O(1) constant time",
+        "Increases lookup to O(N^2)",
+        "Forces O(N log N) sorting on every lookup",
+        "Makes lookups impossible for strings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hash-backed Python sets and dictionaries provide O(1) average lookup time."
+    }
+  ],
+  "technicalRounds": [
+    {
+      "id": "tech_round_rot_core",
+      "title": "Round 1 · Rotating Machinery Core & Safety",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "skillIds": ["rem_safety_loto", "rem_equip_id", "rem_parts_ops"],
+      "difficulty": "Intermediate",
+      "durationMinutes": 15,
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "tr_1_q1",
+          "skillId": "rem_safety_loto",
+          "prompt": "While isolating a steam-turbine-driven backup boiler feed pump for bearing work, which energy sources must be isolated and verified before opening the housing?",
+          "options": [
+            "Only the local start/stop push button",
+            "Inlet/exhaust steam isolation valves, process suction/discharge valves, drain/bleed lines, and electric turning gear/auxiliaries",
+            "Suction strainer vent only",
+            "Control room HMI alarm mute"
+          ],
+          "correctIndex": 1,
+          "explanation": "Multi-energy isolation covers thermal/steam pressure, process hydraulic pressure, and auxiliary electrical drives."
+        },
+        {
+          "id": "tr_1_q2",
+          "skillId": "rem_equip_id",
+          "prompt": "Why do multi-stage boiler feed pumps use diffuser rings or opposing impellers rather than a single large volute?",
+          "options": [
+            "To generate very high discharge head efficiently while balancing axial and radial hydraulic forces",
+            "To eliminate the need for any shaft bearings",
+            "To operate without prime or liquid fill",
+            "To allow dry running indefinitely"
+          ],
+          "correctIndex": 0,
+          "explanation": "Multi-staging builds cumulative head per stage, and diffusers/opposed impellers stabilize hydraulic forces."
+        },
+        {
+          "id": "tr_1_q3",
+          "skillId": "rem_parts_ops",
+          "prompt": "In an API Plan 11 mechanical seal flush arrangement, where does the cooling/flushing stream originate?",
+          "options": [
+            "From an external nitrogen bottle",
+            "Recirculated from pump discharge through an orifice into the seal chamber",
+            "From bearing housing oil mist",
+            "From atmospheric drain"
+          ],
+          "correctIndex": 1,
+          "explanation": "API Plan 11 taps clean process fluid from pump discharge via a flow-control orifice to cool and vent the seal faces."
+        },
+        {
+          "id": "tr_1_q4",
+          "skillId": "rem_parts_ops",
+          "prompt": "What is the consequence of installing a double-row or back-to-back angular-contact bearing pair backwards on a pump thrust shaft?",
+          "options": [
+            "Excessive axial shaft endplay or immediate axial preload lockup and rapid bearing overheating",
+            "Higher pump Best Efficiency Point",
+            "Reduced suction NPSHr",
+            "Automatic laser alignment"
+          ],
+          "correctIndex": 0,
+          "explanation": "Incorrect orientation eliminates intended axial clearance/preload geometry, overloading rolling elements."
+        }
+      ]
+    },
+    {
+      "id": "tech_round_diag_maint",
+      "title": "Round 2 · Diagnostics, Troubleshooting & Predictive Analytics",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist", "career_predictive_analytics"],
+      "skillIds": ["rem_abnormal_perf", "rem_troubleshooting", "rem_maintenance", "pda_signal_proc", "pda_anomaly_ml"],
+      "difficulty": "Advanced",
+      "durationMinutes": 20,
+      "xpReward": 90,
+      "questions": [
+        {
+          "id": "tr_2_q1",
+          "skillId": "rem_abnormal_perf",
+          "prompt": "An oil-lubricated centrifugal pump bearing housing is running 22 C hotter than twin unit B, and the constant-level oiler bulb stays full while oil inside the housing appears darkened. What is a prime mechanical check?",
+          "options": [
+            "Check oil-ring tracking/wear, clogged oiler balance port, or excessive thrust load",
+            "Increase discharge valve throttling to 10%",
+            "Remove the mechanical seal spring",
+            "Paint the bearing housing white"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stuck oil rings, blocked constant-level oiler vent paths, or excessive axial load starve or overheat bearing lubrication."
+        },
+        {
+          "id": "tr_2_q2",
+          "skillId": "rem_troubleshooting",
+          "prompt": "A pump vibrates severely only when running near shutoff (low flow) and quiets down above 60% of BEP flow. What hydraulic fault is occurring?",
+          "options": [
+            "Internal suction/discharge recirculation instability from prolonged low-flow operation",
+            "Broken shaft key",
+            "Three-phase voltage unbalance",
+            "Missing foundation anchor bolt"
+          ],
+          "correctIndex": 0,
+          "explanation": "Operating far to the left of BEP triggers internal flow separation and hydraulic recirculation eddies that subside near BEP."
+        },
+        {
+          "id": "tr_2_q3",
+          "skillId": "rem_maintenance",
+          "prompt": "When commissioning a horizontal pump with a cartridge mechanical seal after a bearing overhaul, when must the orange/metal setting clips be removed?",
+          "options": [
+            "Before sliding the cartridge onto the shaft",
+            "After gland bolts are torqued and shaft axial position/coupling gap are locked",
+            "Only after running the pump for 30 minutes at full speed",
+            "Never remove setting clips on single seals"
+          ],
+          "correctIndex": 1,
+          "explanation": "Setting clips hold the seal at exact design compression until the shaft and gland are locked; leaving them in during startup destroys the seal faces."
+        },
+        {
+          "id": "tr_2_q4",
+          "skillId": "pda_signal_proc",
+          "prompt": "On an FFT spectrum of a 1,500 RPM (25 Hz) pump shaft, you observe narrowband sidebands spaced at 25 Hz around a high-frequency bearing defect peak (BPFO). What does this modulation indicate?",
+          "options": [
+            "Periodic load zone entry of a spalled outer race fault or shaft-speed modulation",
+            "Purely healthy baseline white noise",
+            "Anti-aliasing failure at 50 Hz mains hum",
+            "Static pressure gauge damping"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sidebands at 1x shaft speed around bearing fault harmonics indicate defect severity modulated once per revolution."
+        }
+      ]
+    },
+    {
+      "id": "tech_round_ml_systems",
+      "title": "Round 3 · Machine Learning Engineering & Production MLOps",
+      "targetCareerIds": ["career_ml_engineer", "career_data_scientist", "career_ai_engineer"],
+      "skillIds": ["ml_python", "ml_stats_prob", "ml_fundamentals", "ml_feature_eval", "ml_deep_learning", "ml_mlops_deploy"],
+      "difficulty": "Intermediate",
+      "durationMinutes": 20,
+      "xpReward": 90,
+      "questions": [
+        {
+          "id": "tr_ml_q1",
+          "skillId": "ml_feature_eval",
+          "prompt": "Why does fitting target encoding or feature scaling before splitting train/validation folds invalidate cross-validation metrics?",
+          "options": [
+            "Out-of-fold target labels and feature distributions leak into the training fold, inflating validation scores artificially",
+            "Cross-validation cannot accept floating-point arrays",
+            "Target encoding deletes test rows",
+            "It reduces training speed by 100x"
+          ],
+          "correctIndex": 0,
+          "explanation": "All fitted transformers must live inside the CV pipeline so they fit only on training folds."
+        },
+        {
+          "id": "tr_ml_q2",
+          "skillId": "ml_fundamentals",
+          "prompt": "What distinguishes L1 (Lasso) regularization from L2 (Ridge) regularization in linear models?",
+          "options": [
+            "L1 penalizes absolute weight magnitudes and drives irrelevant weights to exact zero (sparse feature selection), whereas L2 shrinks weights smoothly",
+            "L2 forces all weights to zero simultaneously",
+            "L1 works only on image inputs",
+            "L2 eliminates the bias term automatically"
+          ],
+          "correctIndex": 0,
+          "explanation": "The L1 diamond constraint geometry produces sparse solutions, zeroing weak feature coefficients."
+        },
+        {
+          "id": "tr_ml_q3",
+          "skillId": "ml_deep_learning",
+          "prompt": "Why is Layer Normalization preferred over Batch Normalization in Transformer sequence architectures?",
+          "options": [
+            "LayerNorm normalizes across feature dimensions per token independently of batch size or variable sequence padding",
+            "BatchNorm cannot run on GPUs",
+            "LayerNorm removes attention weights completely",
+            "LayerNorm requires zero parameters"
+          ],
+          "correctIndex": 0,
+          "explanation": "Transformers process variable-length sequences and small batches cleanly with per-token LayerNorm."
+        },
+        {
+          "id": "tr_ml_q4",
+          "skillId": "ml_mlops_deploy",
+          "prompt": "During a shadow deployment of a new ML ranking model, what is validated before routing live user decisions to it?",
+          "options": [
+            "Production inference latency, error rate, prediction distribution drift, and parity against baseline logs without impacting users",
+            "Only unit test coverage on mock strings",
+            "Whether CSS dark mode renders properly",
+            "Dropping the production database index"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shadow traffic compares latency and live prediction stability safely before full cutover."
+        }
+      ]
+    },
+    {
+      "id": "tech_round_swe_cloud",
+      "title": "Round 4 · Software Engineering, APIs & Cloud Security",
+      "targetCareerIds": ["career_software_engineer", "career_web_developer", "career_cloud_engineer", "career_cybersecurity_analyst", "career_data_analyst"],
+      "skillIds": ["ml_sql_db", "swe_backend_apis", "swe_testing_cicd", "cloud_linux_docker", "sec_network_auth"],
+      "difficulty": "Intermediate",
+      "durationMinutes": 15,
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "tr_swe_q1",
+          "skillId": "ml_sql_db",
+          "prompt": "Why do parameterized SQL queries prevent SQL injection vulnerabilities?",
+          "options": [
+            "The database driver binds user input strictly as literal parameter values rather than executable SQL syntax",
+            "They encrypt the entire table on disk",
+            "They convert SELECT into UPDATE automatically",
+            "They strip all spaces from strings"
+          ],
+          "correctIndex": 0,
+          "explanation": "Prepared statements separate SQL query structure from untrusted parameter data."
+        },
+        {
+          "id": "tr_swe_q2",
+          "skillId": "swe_backend_apis",
+          "prompt": "Why should idempotent POST/PUT handlers (such as awarding XP or processing payments) track a unique completion or idempotency key?",
+          "options": [
+            "So network retries or duplicate client clicks do not apply the same reward or charge multiple times",
+            "To make every request fail with 404",
+            "To bypass TLS encryption",
+            "To skip schema validation"
+          ],
+          "correctIndex": 0,
+          "explanation": "Idempotency keys ensure repeated requests produce the exact same state without duplicate side effects."
+        },
+        {
+          "id": "tr_swe_q3",
+          "skillId": "sec_network_auth",
+          "prompt": "What is the primary security risk of relying solely on frontend React route hiding without server-side RBAC checks?",
+          "options": [
+            "Attackers can still invoke backend API endpoints directly with curl or modified requests and bypass UI-only restrictions",
+            "React components fail to render CSS borders",
+            "The browser rejects all GET requests",
+            "TypeScript strips enum types"
+          ],
+          "correctIndex": 0,
+          "explanation": "Authorization must always be enforced on the server API layer; frontend hiding is purely UX."
+        }
+      ]
+    }
+  ],
+  "mockInterviews": [
+    {
+      "id": "mock_loto_field_walkdown",
+      "title": "Technical Panel Question 1 · Safety & LOTO Verification",
+      "skillId": "rem_safety_loto",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "difficulty": "Beginner",
+      "xpReward": 60,
+      "prompt": "A plant supervisor asks you to inspect a noisy coupling inside the guard of a standby centrifugal pump that is currently stopped on auto-standby. Explain the exact safety and LOTO steps you take before touching the guard.",
+      "expectedKeywords": ["loto", "lock", "tag", "breaker", "isolate", "auto", "try-start", "zero energy", "drain", "guard"],
+      "rubricPoints": [
+        "Switch pump out of auto-standby / remote DCS control",
+        "Isolate electrical motor breaker and apply personal lock and tag",
+        "Close and isolate process suction/discharge valves and bleed residual pressure",
+        "Perform physical try-start verification to prove zero energy before guard removal"
+      ],
+      "modelAnswer": "Never inspect a standby pump under auto-start control. First obtain permit-to-work, switch DCS/local control to off, rack out/open the motor breaker and apply a personal LOTO lock and tag, isolate suction/discharge valves and bleed casing pressure to safe drain, and execute a try-start test to confirm zero energy before removing the coupling guard."
+    },
+    {
+      "id": "mock_cavitation_diagnosis",
+      "title": "Technical Panel Question 2 · Field Cavitation & Troubleshooting",
+      "skillId": "rem_abnormal_perf",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist", "career_predictive_analytics"],
+      "difficulty": "Intermediate",
+      "xpReward": 75,
+      "prompt": "During a shift handover, an operator reports a centrifugal cooling water pump sounds like it is pumping gravel and discharge pressure is oscillating. Walk the interviewer through how you confirm cavitation and identify root causes.",
+      "expectedKeywords": ["cavitation", "npsha", "npshr", "suction", "strainer", "vapor", "bubble", "temperature", "valve", "impeller"],
+      "rubricPoints": [
+        "Identify the gravel sound and fluctuating discharge pressure as classic vapor-bubble cavitation symptoms",
+        "Compare Net Positive Suction Head available (NPSHa) vs required (NPSHr)",
+        "Check immediate suction causes: clogged suction strainer, partially closed suction valve, low tank level, or elevated fluid temperature",
+        "Inspect impeller eye for pitting erosion and avoid prolonged operation away from BEP"
+      ],
+      "modelAnswer": "The gravel-pumping acoustic signature and fluctuating discharge gauge point to suction cavitation caused by NPSHa dropping below NPSHr. I would verify suction pressure, tank level, fluid temperature (vapor pressure rise), inspect the suction strainer for blockage, confirm the suction isolation valve is fully open, and check whether excessive discharge flow pushed the pump past BEP. Left uncorrected, vapor implosions pit the impeller eye and damage mechanical seals."
+    },
+    {
+      "id": "mock_overhaul_alignment",
+      "title": "Technical Panel Question 3 · Overhaul, Alignment & Reliability",
+      "skillId": "rem_maintenance",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "difficulty": "Advanced",
+      "xpReward": 85,
+      "prompt": "You have rebuilt a pump bearing housing and fitted a new cartridge mechanical seal. Describe the critical precision checks required before handing the pump back to operations.",
+      "expectedKeywords": ["runout", "soft foot", "pipe strain", "alignment", "laser", "clip", "rotation", "vent", "lubrication", "torque"],
+      "rubricPoints": [
+        "Verify shaft runout (TIR) and clean bearing/seal housing fits",
+        "Check and correct soft foot and pipe strain prior to final laser shaft alignment",
+        "Fill bearing housing oil / proper grease volume and vent process air from seal chamber",
+        "Torque fasteners to spec, lock coupling/shaft, remove cartridge seal setting clips, and bump-check motor rotation"
+      ],
+      "modelAnswer": "Before commissioning: measure shaft TIR within tolerance, mount bearings cleanly (e.g., controlled induction heating), verify lubrication oil level/breather, check baseplate soft foot and flange pipe strain, perform precision laser shaft alignment to cold targets, torque coupling/gland bolts, remove cartridge mechanical seal setting clips only after axial lockup, vent air from the casing/seal chamber, and bump-test three-phase rotation before coupling final run-up."
+    },
+    {
+      "id": "mock_predictive_fft",
+      "title": "Technical Panel Question 4 · Predictive Analytics & Anomaly Modeling",
+      "skillId": "pda_anomaly_ml",
+      "targetCareerIds": ["career_predictive_analytics", "career_reliability_specialist"],
+      "difficulty": "Intermediate",
+      "xpReward": 80,
+      "prompt": "Why would you combine FFT spectral features with an unsupervised Isolation Forest model when monitoring plant pumps that have very few historical failure logs?",
+      "expectedKeywords": ["fft", "frequency", "bearing", "unsupervised", "isolation forest", "labeled", "baseline", "leakage", "window", "nyquist"],
+      "rubricPoints": [
+        "Explain Nyquist sampling and Hann-windowed FFT to isolate narrowband shaft/bearing frequencies",
+        "Note that plants maintain machines before failure, creating scarce labeled failure samples",
+        "Explain how unsupervised Isolation Forest models healthy operating baselines to flag early drift",
+        "Connect anomaly alerts back to physical inspection or RUL scheduling"
+      ],
+      "modelAnswer": "Because industrial plants intervene before catastrophic failure, labeled run-to-failure datasets are sparse. We sample accelerometer telemetry above Nyquist, apply Hann-windowed FFT and statistical kurtosis/RMS features to capture bearing and misalignment harmonics, and train an unsupervised Isolation Forest on healthy BEP baseline data so early structural anomalies can be flagged without needing full failure labels."
+    },
+    {
+      "id": "mock_ml_leakage_eval",
+      "title": "Technical Panel Question 5 · ML Pipeline Leakage & Imbalanced Deployment",
+      "skillId": "ml_feature_eval",
+      "targetCareerIds": ["career_ml_engineer", "career_data_scientist", "career_ai_engineer"],
+      "difficulty": "Intermediate",
+      "xpReward": 80,
+      "prompt": "An engineer notices their fraud classifier hits 99.4% accuracy offline but fails badly in production. Explain how you diagnose data leakage, class imbalance metrics, and live feature drift.",
+      "expectedKeywords": ["leakage", "split", "imbalance", "precision", "recall", "f1", "drift", "cross-validation", "pipeline", "baseline"],
+      "rubricPoints": [
+        "Audit train/test preprocessing pipelines for feature or target leakage across splits",
+        "Replace raw accuracy with Precision-Recall AUC, Recall, F1, and calibrated thresholds",
+        "Check temporal split consistency rather than random shuffling on time-ordered events",
+        "Set up production covariate drift and shadow monitoring alerts"
+      ],
+      "modelAnswer": "High offline accuracy paired with poor production performance usually points to target/preprocessing leakage, random splits ignoring temporal order, or accuracy misleading on rare positives. I would isolate all scalers and encoders inside time-aware cross-validation pipelines, evaluate PR-AUC/Recall/F1 against a simple baseline, and deploy drift monitoring to detect feature distribution shifts in live traffic."
+    },
+    {
+      "id": "mock_swe_system_design",
+      "title": "Technical Panel Question 6 · Secure Backend API & Reliability",
+      "skillId": "swe_backend_apis",
+      "targetCareerIds": ["career_software_engineer", "career_web_developer", "career_cloud_engineer", "career_cybersecurity_analyst"],
+      "difficulty": "Intermediate",
+      "xpReward": 75,
+      "prompt": "Explain how you secure an adaptive learning backend API covering password storage, token verification, RBAC permissions, and idempotent progress rewards.",
+      "expectedKeywords": ["salt", "scrypt", "token", "401", "403", "rbac", "idempotent", "validation", "sql", "parameter"],
+      "rubricPoints": [
+        "Hash credentials with per-user random salts and slow memory-hard KDFs (scrypt/Argon2)",
+        "Enforce 401 token authentication and 403 server-side role/resource ownership checks",
+        "Validate request inputs and parameterize queries to prevent injection",
+        "Use idempotent reward keys so duplicate retries do not double-grant XP"
+      ],
+      "modelAnswer": "Passwords are salted and hashed via scrypt on the backend. Protected routes verify bearer tokens (returning 401 when missing/expired) and enforce server-side RBAC ownership checks (returning 403 for unauthorized roles). All inputs are strictly validated, queries parameterized, and XP/progress updates keyed idempotently so duplicate submissions never double-credit."
+    }
+  ]
+}

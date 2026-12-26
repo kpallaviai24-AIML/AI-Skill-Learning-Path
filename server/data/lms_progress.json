@@ -1,0 +1,97 @@
+[
+  {
+    "learnerId": "learner_demo_1",
+    "xp": 60,
+    "awardedXpKeys": [
+      "lesson:les_rem_1_1",
+      "lesson:les_rem_1_2",
+      "onboarding:profile_setup"
+    ],
+    "enrolledCourseIds": [
+      "crs_rem_fundamentals",
+      "crs_diag_troubleshooting"
+    ],
+    "completedLessonIds": [
+      "les_rem_1_1",
+      "les_rem_1_2"
+    ],
+    "activeCourseId": "crs_rem_fundamentals",
+    "weeklyGoalLessons": 5,
+    "streakDays": 2,
+    "longestStreak": 4,
+    "streakStartedAt": "2026-12-01",
+    "activeDates": [
+      "2026-12-01",
+      "2026-12-02"
+    ],
+    "assignmentSubmissions": [],
+    "attendedSessionIds": [],
+    "completedDailyChallengeIds": [],
+    "aptitudeAttempts": [],
+    "technicalRoundAttempts": [],
+    "mockInterviewAttempts": []
+  },
+  {
+    "learnerId": "learner_demo_ml_a",
+    "xp": 0,
+    "awardedXpKeys": [],
+    "enrolledCourseIds": [
+      "crs_ml_python_data"
+    ],
+    "completedLessonIds": [],
+    "activeCourseId": "crs_ml_python_data",
+    "weeklyGoalLessons": 5,
+    "streakDays": 0,
+    "longestStreak": 0,
+    "streakStartedAt": null,
+    "activeDates": [],
+    "assignmentSubmissions": [],
+    "attendedSessionIds": [],
+    "completedDailyChallengeIds": [],
+    "aptitudeAttempts": [],
+    "technicalRoundAttempts": [],
+    "mockInterviewAttempts": []
+  },
+  {
+    "learnerId": "learner_demo_ml_b",
+    "xp": 0,
+    "awardedXpKeys": [],
+    "enrolledCourseIds": [
+      "crs_ml_python_data"
+    ],
+    "completedLessonIds": [],
+    "activeCourseId": "crs_ml_python_data",
+    "weeklyGoalLessons": 5,
+    "streakDays": 0,
+    "longestStreak": 0,
+    "streakStartedAt": null,
+    "activeDates": [],
+    "assignmentSubmissions": [],
+    "attendedSessionIds": [],
+    "completedDailyChallengeIds": [],
+    "aptitudeAttempts": [],
+    "technicalRoundAttempts": [],
+    "mockInterviewAttempts": []
+  },
+  {
+    "learnerId": "learner_demo_rot_c",
+    "xp": 0,
+    "awardedXpKeys": [],
+    "enrolledCourseIds": [
+      "crs_rem_fundamentals"
+    ],
+    "completedLessonIds": [],
+    "activeCourseId": "crs_rem_fundamentals",
+    "weeklyGoalLessons": 5,
+    "streakDays": 0,
+    "longestStreak": 0,
+    "streakStartedAt": null,
+    "activeDates": [],
+    "assignmentSubmissions": [],
+    "attendedSessionIds": [],
+    "completedDailyChallengeIds": [],
+    "aptitudeAttempts": [],
+    "technicalRoundAttempts": [],
+    "mockInterviewAttempts": []
+  }
+]

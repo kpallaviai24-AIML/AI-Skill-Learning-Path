@@ -1,0 +1,76 @@
+[
+  {
+    "learnerId": "learner_03e0bb6b",
+    "userId": "user_a2d8663a",
+    "weeklyHours": 6,
+    "preferredDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "preferredTime": "Evening (19:00)",
+    "careerGoalId": "career_ml_engineer",
+    "priorities": [],
+    "schedule": [
+      {
+        "id": "slot_monday_0",
+        "day": "Monday",
+        "title": "Diagnostic quiz: Python Programming",
+        "skillId": "ml_python",
+        "durationMinutes": 60,
+        "activityType": "assessment",
+        "completed": false
+      },
+      {
+        "id": "slot_tuesday_1",
+        "day": "Tuesday",
+        "title": "Diagnostic quiz: Statistics and Probability",
+        "skillId": "ml_stats_prob",
+        "durationMinutes": 60,
+        "activityType": "assessment",
+        "completed": false
+      },
+      {
+        "id": "slot_wednesday_2",
+        "day": "Wednesday",
+        "title": "Diagnostic quiz: Mathematics for Machine Learning (Calculus & Optimization)",
+        "skillId": "ml_math_calculus",
+        "durationMinutes": 60,
+        "activityType": "assessment",
+        "completed": false
+      },
+      {
+        "id": "slot_thursday_3",
+        "day": "Thursday",
+        "title": "Diagnostic quiz: Linear Algebra",
+        "skillId": "ml_linear_algebra",
+        "durationMinutes": 60,
+        "activityType": "assessment",
+        "completed": false
+      },
+      {
+        "id": "slot_friday_4",
+        "day": "Friday",
+        "title": "Diagnostic quiz: SQL and Data Management",
+        "skillId": "ml_sql_db",
+        "durationMinutes": 60,
+        "activityType": "assessment",
+        "completed": false
+      },
+      {
+        "id": "slot_saturday_5",
+        "day": "Saturday",
+        "title": "Diagnostic quiz: Linux, Containers & Cloud Infrastructure",
+        "skillId": "cloud_linux_docker",
+        "durationMinutes": 60,
+        "activityType": "project",
+        "completed": false
+      }
+    ],
+    "adaptedReason": "Tailored to Machine Learning Engineer with 14 remaining roadmap skill(s) across 6 day(s)/week.",
+    "updatedAt": "2026-12-26T05:13:29.310Z"
+  }
+]

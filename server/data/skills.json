@@ -1,0 +1,332 @@
+[
+  {
+    "id": "rem_safety_loto",
+    "name": "Lockout/Tagout & Rotating Safety",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Safety & Compliance",
+    "sourceDataset": "O*NET Maintenance Safety Standard",
+    "description": "Isolating mechanical, electrical, and hydraulic energy sources, verifying zero-energy state, and applying machine guarding protocols prior to inspecting rotating machinery.",
+    "aliases": ["LOTO", "lockout tagout", "energy isolation", "rotating machinery safety", "machine guarding"],
+    "relatedOccupations": ["Industrial Machinery Mechanic", "Millwright", "Plant Reliability Technician"]
+  },
+  {
+    "id": "rem_equip_id",
+    "name": "Equipment Identification",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Foundational Asset Knowledge",
+    "sourceDataset": "ESCO / Rotating Equipment Competency Corpus",
+    "description": "Identifying rotating equipment classes (centrifugal pumps, positive-displacement pumps, axial and centrifugal compressors, steam/gas turbines, industrial fans, gearboxes), nameplate ratings, and P&ID tag symbols.",
+    "aliases": ["machinery identification", "equipment classification", "pump and compressor identification", "nameplate reading", "P&ID equipment recognition"],
+    "relatedOccupations": ["Industrial Machinery Mechanic", "Maintenance Technician", "Rotating Equipment Engineer"]
+  },
+  {
+    "id": "rem_parts_ops",
+    "name": "Equipment Parts and Operation",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Mechanical Systems",
+    "sourceDataset": "ESCO / Rotating Equipment Competency Corpus",
+    "description": "Understanding internal sub-assemblies and operating principles including impellers, volute casings, mechanical seals, rolling-element and journal bearings, couplings, wear rings, and lubrication circuits.",
+    "aliases": ["component operation", "impeller and casing mechanics", "mechanical seals and bearings", "rotating assembly operation", "pump internals"],
+    "relatedOccupations": ["Industrial Machinery Mechanic", "Millwright", "Rotating Equipment Specialist"]
+  },
+  {
+    "id": "rem_abnormal_perf",
+    "name": "Abnormal Performance Recognition",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Condition Assessment",
+    "sourceDataset": "O*NET / Maintenance Diagnostics Reference",
+    "description": "Detecting deviations from baseline operating envelopes such as cavitation noise, excessive radial/axial vibration, bearing temperature rise, seal leakage, discharge pressure drop, and surging.",
+    "aliases": ["anomaly recognition", "cavitation detection", "abnormal vibration recognition", "fault symptom detection", "performance deviation"],
+    "relatedOccupations": ["Reliability Technician", "Condition Monitoring Analyst", "Industrial Machinery Mechanic"]
+  },
+  {
+    "id": "rem_troubleshooting",
+    "name": "Troubleshooting",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Fault Diagnostics",
+    "sourceDataset": "O*NET / ESCO Maintenance Operations",
+    "description": "Performing structured root-cause fault isolation on rotating machinery using symptom-to-cause matrices, clearance checks, shaft runout measurements, and process parameter correlation.",
+    "aliases": ["fault diagnosis", "root cause analysis", "machinery troubleshooting", "diagnostic isolation", "failure mode analysis"],
+    "relatedOccupations": ["Senior Maintenance Technician", "Rotating Equipment Engineer", "Reliability Specialist"]
+  },
+  {
+    "id": "rem_maintenance",
+    "name": "Equipment Maintenance",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Preventive & Corrective Execution",
+    "sourceDataset": "ESCO / Industrial Maintenance Curriculum",
+    "description": "Executing preventive and corrective maintenance procedures including safe disassembly, bearing and mechanical seal replacement, torque specification control, lubrication restoration, and post-repair commissioning.",
+    "aliases": ["preventive maintenance", "corrective overhaul", "pump overhaul", "machinery repair", "mechanical maintenance execution"],
+    "relatedOccupations": ["Millwright", "Lead Maintenance Technician", "Rotating Equipment Overhaul Specialist"]
+  },
+  {
+    "id": "rem_vibration_basics",
+    "name": "Vibration & Acoustic Monitoring",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Condition Monitoring",
+    "sourceDataset": "ISO 10816 / Condition Monitoring Syllabus",
+    "description": "Collecting overall RMS vibration velocity, acceleration envelope readings, and ultrasonic bearing signatures to quantify mechanical looseness, unbalance, or misalignment.",
+    "aliases": ["vibration analysis", "condition monitoring", "RMS velocity measurement", "ultrasonic inspection"],
+    "relatedOccupations": ["Condition Monitoring Technician", "Vibration Analyst Level I"]
+  },
+  {
+    "id": "rem_laser_alignment",
+    "name": "Shaft Alignment & Balancing",
+    "domain": "Rotating Equipment Maintenance",
+    "category": "Precision Maintenance",
+    "sourceDataset": "Precision Maintenance Field Reference",
+    "description": "Correcting angular and parallel offset between driver and driven shafts using dial indicators or laser alignment systems, and performing single/two-plane rotor balancing.",
+    "aliases": ["laser shaft alignment", "rotor balancing", "soft foot correction", "coupling alignment"],
+    "relatedOccupations": ["Millwright", "Precision Maintenance Technician"]
+  },
+  {
+    "id": "pda_sensor_data",
+    "name": "Industrial Sensor Telemetry",
+    "domain": "Predictive Maintenance & Analytics",
+    "category": "Data Acquisition",
+    "sourceDataset": "Industrial IoT & ESCO Data Corpus",
+    "description": "Acquiring, validating, and calibrating time-stamped accelerometer, thermocouple, and pressure transducer streams from SCADA/historian pipelines.",
+    "aliases": ["telemetry ingestion", "SCADA sensor data", "IIoT sensor acquisition", "historian data extraction"],
+    "relatedOccupations": ["Industrial Data Engineer", "Reliability Data Analyst"]
+  },
+  {
+    "id": "pda_signal_proc",
+    "name": "Time-Series & FFT Signal Processing",
+    "domain": "Predictive Maintenance & Analytics",
+    "category": "Feature Engineering",
+    "sourceDataset": "Coursera / Signal Processing Reference",
+    "description": "Applying windowing, Fast Fourier Transform (FFT) spectral decomposition, and RMS/kurtosis feature extraction to high-frequency machinery waveforms.",
+    "aliases": ["FFT analysis", "spectral feature extraction", "vibration signal processing", "time-series filtering"],
+    "relatedOccupations": ["Predictive Maintenance Engineer", "Signal Processing Analyst"]
+  },
+  {
+    "id": "pda_anomaly_ml",
+    "name": "Anomaly Detection Modeling",
+    "domain": "Predictive Maintenance & Analytics",
+    "category": "Machine Learning",
+    "sourceDataset": "Scikit-Learn / Industrial ML Reference",
+    "description": "Training unsupervised and semi-supervised models (Isolation Forest, One-Class SVM, autoencoders) to flag early mechanical degradation without labeled failure histories.",
+    "aliases": ["unsupervised anomaly detection", "degradation modeling", "condition indicator ML"],
+    "relatedOccupations": ["Predictive Maintenance Engineer", "Applied ML Engineer"]
+  },
+  {
+    "id": "pda_rul_forecast",
+    "name": "Remaining Useful Life (RUL) Forecasting",
+    "domain": "Predictive Maintenance & Analytics",
+    "category": "Prognostics",
+    "sourceDataset": "PHM Prognostics Reference",
+    "description": "Estimating time-to-failure distributions and confidence intervals to schedule maintenance interventions before functional failure.",
+    "aliases": ["RUL estimation", "prognostics health management", "survival modeling"],
+    "relatedOccupations": ["Reliability Data Scientist", "PHM Engineer"]
+  },
+  {
+    "id": "iso_technical_writing",
+    "name": "Technical Documentation & CMMS Logging",
+    "domain": "Cross-Domain Operations",
+    "category": "Work Management",
+    "sourceDataset": "O*NET Industrial Work Order Standard",
+    "description": "Recording structured failure codes, parts consumption, as-found/as-left tolerances, and work order closeout notes in Computerized Maintenance Management Systems.",
+    "aliases": ["CMMS reporting", "maintenance work order logging", "as-found as-left documentation"],
+    "relatedOccupations": ["Maintenance Planner", "Industrial Machinery Mechanic"]
+  },
+  {
+    "id": "ml_python",
+    "name": "Python Programming",
+    "domain": "AI & Machine Learning",
+    "category": "Programming & Scripting",
+    "sourceDataset": "ESCO / O*NET Software & ML Competency Taxonomy",
+    "description": "Writing clean, modular Python code using functions, comprehensions, virtual environments, object-oriented constructs, and scientific libraries for data and machine learning workflows.",
+    "aliases": ["Python", "python scripting", "python 3", "py", "object-oriented python"],
+    "relatedOccupations": ["Machine Learning Engineer", "Data Scientist", "AI Engineer", "Software Engineer"]
+  },
+  {
+    "id": "ml_oop_dsa_git",
+    "name": "Data Structures, Algorithms & Git",
+    "domain": "Software & Web Engineering",
+    "category": "Core Computer Science",
+    "sourceDataset": "ACM / O*NET Software Engineering Standard",
+    "description": "Designing efficient algorithms and data structures (hash maps, trees, graphs, sorting), applying OOP principles, and managing collaborative codebases with Git branching and reviews.",
+    "aliases": ["data structures", "algorithms", "OOP", "Git", "version control", "complexity analysis"],
+    "relatedOccupations": ["Software Engineer", "Machine Learning Engineer", "Backend Developer"]
+  },
+  {
+    "id": "ml_math_calculus",
+    "name": "Mathematics for Machine Learning (Calculus & Optimization)",
+    "domain": "AI & Machine Learning",
+    "category": "Mathematics & Foundations",
+    "sourceDataset": "ESCO / Applied Mathematics for ML Corpus",
+    "description": "Applying derivatives, partial gradients, Jacobians, chain rule backpropagation, and convex/gradient-descent optimization to train and tune predictive models.",
+    "aliases": ["mathematics for machine learning", "calculus", "gradient descent", "optimization", "partial derivatives"],
+    "relatedOccupations": ["Machine Learning Engineer", "AI Engineer", "Research Engineer"]
+  },
+  {
+    "id": "ml_linear_algebra",
+    "name": "Linear Algebra",
+    "domain": "AI & Machine Learning",
+    "category": "Mathematics & Foundations",
+    "sourceDataset": "ESCO / Applied Mathematics for ML Corpus",
+    "description": "Working with vectors, matrices, dot products, matrix decompositions (SVD, eigendecomposition), projections, and tensor operations underpinning ML and neural networks.",
+    "aliases": ["linear algebra", "matrices", "eigenvalues", "SVD", "vector spaces", "matrix multiplication"],
+    "relatedOccupations": ["Machine Learning Engineer", "Data Scientist", "AI Engineer"]
+  },
+  {
+    "id": "ml_stats_prob",
+    "name": "Statistics and Probability",
+    "domain": "AI & Machine Learning",
+    "category": "Mathematics & Foundations",
+    "sourceDataset": "O*NET / Statistical Learning Curriculum",
+    "description": "Modeling uncertainty with probability distributions, Bayes' theorem, hypothesis testing, confidence intervals, p-values, A/B experimentation, and maximum likelihood estimation.",
+    "aliases": ["statistics", "probability", "hypothesis testing", "bayesian probability", "A/B testing", "distributions"],
+    "relatedOccupations": ["Data Scientist", "Machine Learning Engineer", "Data Analyst"]
+  },
+  {
+    "id": "ml_numpy_pandas",
+    "name": "Data Analysis with NumPy and Pandas",
+    "domain": "Data & Analytics",
+    "category": "Data Processing",
+    "sourceDataset": "Curated Python Data Science Curriculum",
+    "description": "Performing vectorized array computing in NumPy and tabular filtering, joins, groupby aggregations, and missing-value imputation in Pandas DataFrames.",
+    "aliases": ["NumPy", "Pandas", "dataframes", "vectorized computing", "tabular data manipulation"],
+    "relatedOccupations": ["Machine Learning Engineer", "Data Scientist", "Data Analyst"]
+  },
+  {
+    "id": "ml_data_cleaning_eda",
+    "name": "Data Cleaning & Exploratory Data Analysis",
+    "domain": "Data & Analytics",
+    "category": "Data Processing",
+    "sourceDataset": "ESCO / Applied Data Analytics Corpus",
+    "description": "Auditing dataset distributions, handling missing values, outliers, encoding leakage, and formulating statistical hypotheses during exploratory data analysis (EDA).",
+    "aliases": ["EDA", "exploratory data analysis", "data cleaning", "data wrangling", "outlier detection"],
+    "relatedOccupations": ["Data Analyst", "Data Scientist", "Machine Learning Engineer"]
+  },
+  {
+    "id": "ml_data_viz",
+    "name": "Data Visualisation & BI Reporting",
+    "domain": "Data & Analytics",
+    "category": "Analytics & Visualization",
+    "sourceDataset": "O*NET Business Intelligence Standard",
+    "description": "Designing clear visual analytics with Matplotlib, Seaborn, Power BI, or Tableau—selecting appropriate charts, avoiding misleading scales, and communicating KPI insights.",
+    "aliases": ["data visualization", "data visualisation", "Power BI", "Tableau", "Matplotlib", "dashboards", "reporting"],
+    "relatedOccupations": ["Data Analyst", "Data Scientist", "Business Intelligence Developer"]
+  },
+  {
+    "id": "ml_sql_db",
+    "name": "SQL and Data Management",
+    "domain": "Data & Analytics",
+    "category": "Data Engineering",
+    "sourceDataset": "ESCO / Relational Data Management Standard",
+    "description": "Writing complex SQL joins, window functions, CTEs, schema normalization, indexing, and transactional queries across relational data warehouses.",
+    "aliases": ["SQL", "PostgreSQL", "database design", "window functions", "CTEs", "data management"],
+    "relatedOccupations": ["Data Analyst", "Data Scientist", "Software Engineer", "Machine Learning Engineer"]
+  },
+  {
+    "id": "ml_fundamentals",
+    "name": "Machine Learning Fundamentals (Supervised & Unsupervised)",
+    "domain": "AI & Machine Learning",
+    "category": "Machine Learning",
+    "sourceDataset": "Scikit-Learn / Stanford ML Curriculum Reference",
+    "description": "Building regression, classification, tree ensembles, clustering (k-means), and dimensionality reduction (PCA) pipelines with bias-variance control and regularization.",
+    "aliases": ["machine learning", "supervised learning", "unsupervised learning", "scikit-learn", "random forest", "regression", "classification"],
+    "relatedOccupations": ["Machine Learning Engineer", "Data Scientist", "AI Engineer"]
+  },
+  {
+    "id": "ml_feature_eval",
+    "name": "Feature Engineering & Model Evaluation",
+    "domain": "AI & Machine Learning",
+    "category": "Machine Learning",
+    "sourceDataset": "Applied ML Engineering Curriculum",
+    "description": "Preventing data leakage via pipeline-scoped preprocessing, crafting domain features, and selecting cross-validation, ROC-AUC, precision/recall, F1, and calibration metrics.",
+    "aliases": ["feature engineering", "model evaluation", "cross-validation", "ROC-AUC", "precision recall", "hyperparameter tuning"],
+    "relatedOccupations": ["Machine Learning Engineer", "Data Scientist"]
+  },
+  {
+    "id": "ml_deep_learning",
+    "name": "Deep Learning & Neural Networks",
+    "domain": "AI & Machine Learning",
+    "category": "Deep Learning",
+    "sourceDataset": "PyTorch / Deep Learning Specialization Reference",
+    "description": "Training multi-layer perceptrons, CNNs, RNNs, and Transformer architectures using PyTorch/TensorFlow, residual connections, normalization, and GPU batch optimization.",
+    "aliases": ["deep learning", "neural networks", "PyTorch", "TensorFlow", "transformers", "CNN", "backpropagation"],
+    "relatedOccupations": ["Machine Learning Engineer", "AI Engineer", "Computer Vision Engineer"]
+  },
+  {
+    "id": "ml_llm_genai",
+    "name": "LLM Applications, RAG & Prompt Engineering",
+    "domain": "AI & Machine Learning",
+    "category": "Generative AI",
+    "sourceDataset": "Applied Generative AI Engineering Corpus",
+    "description": "Architecting retrieval-augmented generation (RAG) pipelines, vector embeddings, structured tool calling, prompt evaluation harnesses, and hallucination guardrails.",
+    "aliases": ["LLM", "RAG", "retrieval augmented generation", "prompt engineering", "vector database", "generative AI"],
+    "relatedOccupations": ["AI Engineer", "Applied ML Engineer"]
+  },
+  {
+    "id": "ml_mlops_deploy",
+    "name": "Model Deployment and MLOps",
+    "domain": "AI & Machine Learning",
+    "category": "MLOps & Deployment",
+    "sourceDataset": "Cloud & MLOps Production Standard",
+    "description": "Packaging ML models into versioned APIs and containers, tracking experiments, automating training/serving pipelines, and monitoring data drift and latency in production.",
+    "aliases": ["MLOps", "model deployment", "model serving", "drift monitoring", "experiment tracking", "FastAPI ML"],
+    "relatedOccupations": ["Machine Learning Engineer", "MLOps Engineer", "AI Engineer"]
+  },
+  {
+    "id": "swe_html_css_js",
+    "name": "HTML, CSS & Modern JavaScript",
+    "domain": "Software & Web Engineering",
+    "category": "Frontend Development",
+    "sourceDataset": "W3C / MDN Web Engineering Corpus",
+    "description": "Building accessible semantic HTML5 interfaces, responsive CSS Grid/Flexbox layouts, and asynchronous ES6+ JavaScript DOM and fetch workflows.",
+    "aliases": ["HTML", "CSS", "JavaScript", "ES6", "DOM", "responsive web design"],
+    "relatedOccupations": ["Web Developer", "Frontend Engineer", "Software Engineer"]
+  },
+  {
+    "id": "swe_frontend_react",
+    "name": "Frontend Frameworks & TypeScript",
+    "domain": "Software & Web Engineering",
+    "category": "Frontend Development",
+    "sourceDataset": "Modern Web Engineering Curriculum",
+    "description": "Architecting component-driven web applications using React, TypeScript strict typing, predictable state management, routing, and accessibility standards.",
+    "aliases": ["React", "TypeScript", "frontend framework", "SPA", "state management"],
+    "relatedOccupations": ["Web Developer", "Frontend Engineer", "Full-Stack Developer"]
+  },
+  {
+    "id": "swe_backend_apis",
+    "name": "Backend APIs & System Architecture",
+    "domain": "Software & Web Engineering",
+    "category": "Backend & Systems",
+    "sourceDataset": "O*NET / Distributed Systems Curriculum",
+    "description": "Designing RESTful and event-driven APIs, authentication middleware, rate limiting, caching, and scalable service boundaries across relational and object stores.",
+    "aliases": ["REST API", "backend engineering", "system design", "Node.js", "Express", "FastAPI", "authentication"],
+    "relatedOccupations": ["Software Engineer", "Web Developer", "Backend Engineer"]
+  },
+  {
+    "id": "swe_testing_cicd",
+    "name": "Automated Testing & CI/CD Pipelines",
+    "domain": "Software & Web Engineering",
+    "category": "Engineering Quality",
+    "sourceDataset": "DevOps & Quality Engineering Standard",
+    "description": "Writing unit, integration, and end-to-end automated test suites alongside continuous integration/deployment gates for safe production releases.",
+    "aliases": ["unit testing", "integration testing", "CI/CD", "GitHub Actions", "automated testing"],
+    "relatedOccupations": ["Software Engineer", "Cloud Engineer", "Web Developer"]
+  },
+  {
+    "id": "cloud_linux_docker",
+    "name": "Linux, Containers & Cloud Infrastructure",
+    "domain": "Cloud & Cybersecurity",
+    "category": "Cloud Engineering",
+    "sourceDataset": "CNCF / Cloud Engineering Curriculum",
+    "description": "Operating Linux systems, containerizing services with Docker, provisioning Infrastructure-as-Code (Terraform), and managing cloud IAM, VPC networking, and Kubernetes workloads.",
+    "aliases": ["Docker", "Kubernetes", "Linux", "Terraform", "AWS", "GCP", "cloud infrastructure", "containers"],
+    "relatedOccupations": ["Cloud Engineer", "MLOps Engineer", "Software Engineer", "Cybersecurity Analyst"]
+  },
+  {
+    "id": "sec_network_auth",
+    "name": "Network Security, Auth & Threat Modeling",
+    "domain": "Cloud & Cybersecurity",
+    "category": "Cybersecurity",
+    "sourceDataset": "NIST / OWASP Security Framework",
+    "description": "Analyzing TCP/IP traffic, hardening OWASP Top 10 vulnerabilities, enforcing least-privilege IAM, TLS/cryptographic hashing, SIEM alert triage, and incident response.",
+    "aliases": ["network security", "OWASP", "threat modeling", "SIEM", "incident response", "cryptography", "cybersecurity"],
+    "relatedOccupations": ["Cybersecurity Analyst", "Security Engineer", "Cloud Engineer"]
+  }
+]

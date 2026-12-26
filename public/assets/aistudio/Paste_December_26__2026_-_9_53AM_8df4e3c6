@@ -1,0 +1,1589 @@
+# MASTER PRODUCT DEVELOPMENT PROMPT
+# SkillPath AI — Intelligent Career & Adaptive Learning Platform
+
+## YOUR ROLE
+
+Act as a principal software architect, senior full-stack engineer, AI/ML engineer, product designer, database architect, cybersecurity specialist and EdTech product strategist.
+
+Design and build a production-oriented, real-world intelligent learning platform called **SkillPath AI**.
+
+This must be a complete, scalable and professional software product, not a college project, prototype-only interface, static dashboard or simple course recommendation website.
+
+The product should combine:
+
+- Adaptive learning.
+- AI-powered skill intelligence.
+- Career competency analysis.
+- Skill dependency mapping.
+- Personalised learning paths.
+- Intelligent course recommendations.
+- Online learning management.
+- Assessments and competency verification.
+- Learner analytics.
+- Organisational skill development.
+
+Do not use the terms "college project", "academic project", "Member 1", "Member 2", "Member 3", "project member", or similar internal development descriptions anywhere in the application UI, navigation, dashboard, reports or user-facing documentation.
+
+The product must look and behave like a professional commercial SaaS platform.
+
+---
+
+# 1. PRODUCT VISION
+
+Product name: SkillPath AI
+
+Product category: AI-powered adaptive learning and career development platform.
+
+Core purpose:
+
+Help people understand their current skills, identify the competencies needed for their desired career, discover their knowledge gaps and follow a personalised learning journey that adapts as they improve.
+
+The platform must answer five important questions for every learner:
+
+1. What skills do I currently have?
+2. How strong is my knowledge in each skill?
+3. What skills am I missing for my target career?
+4. What should I learn next, and in what order?
+5. Which courses, assessments and practical activities will help me achieve my goal?
+
+The platform must support individual learners, instructors, training providers and organisations.
+
+## Target users
+
+- Students and graduates.
+- Working professionals.
+- Career changers.
+- Independent learners.
+- Instructors.
+- Corporate learning and development teams.
+- Training organisations.
+- Platform administrators.
+
+---
+
+# 2. PRODUCT DESIGN AND USER EXPERIENCE
+
+Use the uploaded LMS screenshots as visual inspiration for a polished, structured learning dashboard.
+
+Reference:
+https://lms.bmsce.in/dashboard
+
+Create an original SkillPath AI design. Do not copy another organisation's logo, branding, private assets or exact identity.
+
+## Visual direction
+
+Create a premium SaaS interface with:
+
+- Modern typography.
+- Professional navy, blue and indigo accents.
+- White and soft-neutral surfaces.
+- Consistent spacing.
+- Rounded cards.
+- Subtle shadows and borders.
+- Clean data visualisations.
+- Professional icons.
+- Clear information hierarchy.
+- Smooth and restrained transitions.
+- Responsive layouts.
+- Accessible contrast.
+- Light and dark modes.
+
+The design must feel like a combination of a modern LMS, career intelligence platform and professional analytics dashboard.
+
+Do not overcrowd the screen.
+
+Use reusable components and a consistent design system.
+
+## Main application layout
+
+After authentication, use:
+
+- Collapsible left navigation.
+- Fixed top navigation.
+- Main content area.
+- Responsive cards and grids.
+- Breadcrumb navigation where appropriate.
+- Search.
+- Notification centre.
+- User profile menu.
+- Theme selector.
+
+---
+
+# 3. AUTHENTICATION — FIRST SCREEN
+
+The login page must be the first page displayed to unauthenticated visitors.
+
+Create a premium authentication experience.
+
+## Login page
+
+Include:
+
+- SkillPath AI branding.
+- Professional welcome message.
+- Email.
+- Password.
+- Show/hide password.
+- Remember me.
+- Forgot password.
+- Login button.
+- Create account.
+- Validation.
+- Loading state.
+- Useful error messages.
+
+## Registration
+
+Collect:
+
+- Full name.
+- Email.
+- Password.
+- Confirm password.
+- Country.
+- Professional or education background.
+- Current occupation or status.
+- Learning interests.
+
+Allow the user to select an account type where appropriate:
+
+- Individual learner.
+- Instructor.
+- Organisation administrator.
+
+Use secure authentication, password hashing, session management and protected routes.
+
+Implement password reset and email verification when the configured authentication provider supports them.
+
+Never create a fake login system that accepts arbitrary credentials.
+
+---
+
+# 4. MAIN NAVIGATION
+
+Organise the platform into these sections.
+
+## OVERVIEW
+- Dashboard.
+- My Learning.
+- Notifications.
+
+## CAREER INTELLIGENCE
+- Career Explorer.
+- Career Goals.
+- My Competencies.
+- Skill Assessment.
+- Skill Gap Analysis.
+- Career Readiness.
+
+## SKILL INTELLIGENCE
+- Skill Catalogue.
+- Skill Explorer.
+- Skill Extraction.
+- Skill Dependency Map.
+- Competency Analytics.
+
+## LEARNING
+- Browse Courses.
+- My Courses.
+- Learning Modules.
+- Lessons.
+- Assessments.
+- Assignments.
+- Learning Resources.
+- Learning Roadmap.
+
+## PERFORMANCE
+- Learning Analytics.
+- Progress Tracking.
+- Achievements.
+- Certificates.
+- Learning History.
+
+## PROFESSIONAL DEVELOPMENT
+- Portfolio.
+- Projects.
+- Certifications.
+- Career Development Plan.
+
+## INSTRUCTOR WORKSPACE
+- Course Management.
+- Learner Management.
+- Assessments.
+- Learning Reports.
+
+## ORGANISATION WORKSPACE
+- Teams.
+- Workforce Skills.
+- Skills Inventory.
+- Training Plans.
+- Organisation Analytics.
+
+## ADMINISTRATION
+- User Management.
+- Career Management.
+- Skill Management.
+- Course Management.
+- Resource Management.
+- Dependency Management.
+- Platform Settings.
+
+Only show sections that the authenticated user's permissions allow.
+
+---
+
+# 5. PERSONALIZED ONBOARDING
+
+After registration, guide the learner through an interactive onboarding process.
+
+Step 1: Personal profile.
+
+Step 2: Current education or employment status.
+
+Step 3: Current occupation or professional background.
+
+Step 4: Target career.
+
+Step 5: Existing knowledge and skills.
+
+Step 6: Previous courses, certificates and projects.
+
+Step 7: Preferred learning style.
+
+Step 8: Weekly learning availability.
+
+Step 9: Target completion date.
+
+Step 10: Initial skill assessment.
+
+At the end, generate an initial learner profile.
+
+Allow users to skip optional questions and complete them later.
+
+Do not assume that an unanswered question means the learner has no knowledge.
+
+---
+
+# 6. INTELLIGENT LEARNER PROFILE
+
+Build a continuously updated learner profile.
+
+## Profile information
+
+- Personal information.
+- Professional background.
+- Education.
+- Work experience.
+- Career interests.
+- Target occupation.
+- Existing skills.
+- Technical skills.
+- Soft skills.
+- Tools and technologies.
+- Certifications.
+- Projects.
+- Completed courses.
+- Assessment history.
+- Learning preferences.
+- Available study time.
+
+## Skill evidence
+
+For every skill, store:
+
+- Skill ID.
+- Skill name.
+- Skill category.
+- Proficiency level.
+- Assessment status.
+- Evidence type.
+- Last assessed date.
+- Assessment score where applicable.
+- Confidence or evidence quality, if calculated.
+- Related career requirements.
+
+Distinguish:
+
+- Self-reported.
+- Assessment-verified.
+- Project-verified.
+- Certificate-verified.
+- Instructor-verified.
+- Not assessed.
+
+Never present an unverified self-reported skill as independently verified expertise.
+
+## Proficiency scale
+
+1 — No prior knowledge.
+
+2 — Beginner.
+
+3 — Intermediate.
+
+4 — Advanced.
+
+5 — Expert.
+
+Allow the learner to update skills, but preserve assessment history.
+
+---
+
+# 7. DYNAMIC CAREER INTELLIGENCE ENGINE
+
+Create a career knowledge base that can expand over time.
+
+Each career should contain:
+
+- Career ID.
+- Title.
+- Description.
+- Industry.
+- Career level.
+- Required competencies.
+- Recommended competencies.
+- Optional competencies.
+- Target proficiency for each skill.
+- Skill importance weight.
+- Prerequisite requirements.
+- Associated learning resources.
+- Learning objectives.
+- Source and evidence.
+
+Support career families such as:
+
+- Artificial Intelligence.
+- Machine Learning.
+- Data Science.
+- Data Analytics.
+- Software Engineering.
+- Web Development.
+- Cybersecurity.
+- Cloud Computing.
+- DevOps.
+- Business Analytics.
+- Mechanical Engineering.
+- Industrial Maintenance.
+- Electrical Engineering.
+- Project Management.
+- Digital Marketing.
+
+Allow administrators to create new careers without modifying the core application.
+
+Use reliable career and occupational datasets such as ESCO and O*NET where appropriate.
+
+Treat external occupational data as source material requiring mapping and validation, not as an unquestionable definition of every job.
+
+Separate career skill requirements from skill prerequisite relationships.
+
+---
+
+# 8. CAREER SKILL LIBRARY
+
+Build structured career templates that can be extended.
+
+## Machine Learning Engineer
+
+Programming:
+- Python.
+- Object-oriented programming.
+- Data structures.
+- Algorithms.
+- Git.
+
+Mathematics:
+- Algebra.
+- Calculus fundamentals.
+- Linear algebra.
+- Probability.
+- Statistics.
+- Optimisation.
+
+Data:
+- NumPy.
+- Pandas.
+- Data cleaning.
+- Exploratory data analysis.
+- Data visualisation.
+- SQL.
+
+Machine learning:
+- Supervised learning.
+- Unsupervised learning.
+- Feature engineering.
+- Model training.
+- Model evaluation.
+- Cross-validation.
+- Hyperparameter tuning.
+
+Advanced:
+- Neural networks.
+- Deep learning.
+- NLP.
+- Computer vision.
+- Transformers.
+
+Deployment:
+- APIs.
+- Model serving.
+- Docker.
+- Cloud deployment.
+- Model monitoring.
+- MLOps.
+
+## Data Scientist
+
+- Python or R.
+- Mathematics.
+- Statistics.
+- Probability.
+- SQL.
+- Data preparation.
+- Exploratory analysis.
+- Visualisation.
+- Hypothesis testing.
+- Experimental design.
+- Machine learning.
+- Feature engineering.
+- Model evaluation.
+- Communication.
+
+## Data Analyst
+
+- Excel.
+- SQL.
+- Data cleaning.
+- Descriptive statistics.
+- Data visualisation.
+- Power BI.
+- Tableau.
+- Reporting.
+- Business analysis.
+
+## Software Engineer
+
+- Programming.
+- Object-oriented programming.
+- Data structures.
+- Algorithms.
+- Git.
+- Databases.
+- APIs.
+- Software testing.
+- Debugging.
+- Software design.
+- Security.
+- Deployment.
+
+## AI Engineer
+
+- Python.
+- Linear algebra.
+- Probability.
+- Statistics.
+- Machine learning.
+- Deep learning.
+- NLP.
+- Transformers.
+- LLM fundamentals.
+- Embeddings.
+- Vector databases.
+- RAG.
+- Model evaluation.
+- AI deployment.
+
+## Cybersecurity Analyst
+
+- Networking.
+- Operating systems.
+- Linux.
+- Security fundamentals.
+- Authentication.
+- Access control.
+- Vulnerability assessment.
+- Threat analysis.
+- Security monitoring.
+- Incident response.
+
+## Cloud Engineer
+
+- Linux.
+- Networking.
+- Scripting.
+- Cloud fundamentals.
+- Virtualisation.
+- Cloud storage.
+- Identity and access management.
+- Containers.
+- Docker.
+- Infrastructure as code.
+- Monitoring.
+- Security.
+
+## Rotating Equipment Maintenance Technician
+
+- Industrial safety.
+- Lockout/Tagout.
+- Equipment identification.
+- Pump classification.
+- Compressor classification.
+- Equipment components and operation.
+- Bearings.
+- Lubrication.
+- Mechanical seals.
+- Abnormal performance recognition.
+- Vibration fundamentals.
+- Cavitation.
+- Troubleshooting.
+- Root-cause analysis.
+- Preventive maintenance.
+- Corrective maintenance.
+- Condition monitoring.
+
+These are initial career templates, not a fixed list for every learner.
+
+The platform must dynamically select relevant skills according to the learner's target career and existing knowledge.
+
+---
+
+# 9. NLP-POWERED SKILL EXTRACTION
+
+Implement an actual skill extraction service.
+
+It should process:
+
+- Job descriptions.
+- CVs and resumes.
+- Course descriptions.
+- Professional profiles.
+- Learning objectives.
+- Uploaded text documents.
+
+Use the existing NLP implementation where available.
+
+Preserve the actual spaCy PhraseMatcher and skill catalogue matching functionality.
+
+Provide a modular extraction architecture that can later support more advanced NLP or language models.
+
+## Skill extraction interface
+
+Provide:
+
+- Text input.
+- Document upload.
+- Extraction action.
+- Extracted skills.
+- Matched text.
+- Skill catalogue match.
+- Source document.
+- Character positions where available.
+- Matching method.
+- Confidence only when meaningfully calculated.
+
+Allow users to review and approve extracted skills before adding them to their profile.
+
+Do not automatically claim that a skill was mastered merely because it appears in a resume or job description.
+
+---
+
+# 10. SKILL DEPENDENCY INTELLIGENCE
+
+Build an interactive directed skill dependency graph using NetworkX.
+
+Represent:
+
+- Foundational skills.
+- Intermediate skills.
+- Advanced skills.
+- Prerequisite relationships.
+- Dependent skills.
+
+Direction:
+
+Prerequisite skill → dependent skill.
+
+## Graph features
+
+- Interactive zoom and pan.
+- Node selection.
+- Directed edges.
+- Search.
+- Skill category filters.
+- Foundational/advanced filters.
+- Node information.
+- Relationship information.
+- Graph statistics.
+- Cycle detection.
+- Topological sorting.
+- Export options.
+
+Use approved relationships as confirmed graph edges.
+
+Show pending relationships separately and allow authorised reviewers to approve or reject them.
+
+Do not invent prerequisite relationships.
+
+If a relationship is inferred, label it as inferred and show its evidence and confidence only where calculated.
+
+If the graph has missing nodes or incomplete relationships, explain that limitation.
+
+Never claim an incomplete graph is comprehensive.
+
+---
+
+# 11. COMPETENCY ASSESSMENT ENGINE
+
+Build a skill-specific assessment system.
+
+Question types:
+
+- Single-choice.
+- Multiple-select.
+- True/false.
+- Short-answer.
+- Scenario-based questions.
+- Practical exercises.
+- Project-based assessments.
+
+Each assessment must map to one or more skills.
+
+Include:
+
+- Assessment instructions.
+- Difficulty.
+- Questions.
+- Time limit where appropriate.
+- Answer submission.
+- Automatic scoring where suitable.
+- Feedback.
+- Correct answer explanations.
+- Assessment history.
+- Proficiency evidence.
+
+Use an appropriate scoring rubric.
+
+Do not claim that a single basic quiz proves expert-level knowledge.
+
+Support multiple evidence sources.
+
+Allow instructors to review practical assessments.
+
+---
+
+# 12. SKILL GAP ANALYSIS
+
+Build a dynamic competency comparison engine.
+
+Compare:
+
+- Current learner proficiency.
+- Target career proficiency.
+- Importance of each skill.
+
+Use:
+
+Gap = max(Required Proficiency - Current Proficiency, 0)
+
+Weighted Gap = Gap × Importance Weight
+
+When current proficiency is unknown, mark the skill as Not Assessed rather than treating it as zero without explanation.
+
+## Skill-gap report
+
+Display:
+
+| Skill | Category | Current Level | Required Level | Gap | Weight | Weighted Gap | Status |
+
+Statuses:
+
+- Missing.
+- Needs Improvement.
+- Already Acquired.
+- Not Assessed.
+
+Provide:
+
+- Skill-gap summary.
+- Career readiness overview.
+- Competency coverage.
+- Priority skills.
+- Missing foundations.
+- Skill improvement recommendations.
+
+Each recommendation must include a reason.
+
+Use charts and detailed tables.
+
+---
+
+# 13. ADAPTIVE LEARNING RECOMMENDATION ENGINE
+
+This is the core product intelligence.
+
+The platform must not recommend the same courses to everyone with the same career title.
+
+It must consider:
+
+- Target career.
+- Existing skills.
+- Verified proficiency.
+- Missing competencies.
+- Insufficient competencies.
+- Unassessed competencies.
+- Skill importance.
+- Prerequisite relationships.
+- Learning preferences.
+- Available study hours.
+- Course difficulty.
+- Course content.
+- Course skill coverage.
+- Learner progress.
+
+## Processing workflow
+
+1. Retrieve the learner profile.
+2. Retrieve the career requirements.
+3. Retrieve existing skill evidence.
+4. Identify skill gaps.
+5. Identify unassessed skills.
+6. Retrieve approved prerequisites.
+7. Determine the valid learning order.
+8. Identify the highest-priority actionable skills.
+9. Search the resource catalogue.
+10. Rank suitable courses.
+11. Generate a personalised learning path.
+12. Explain every recommendation.
+13. Update the path after new learning evidence.
+
+Do not recommend unnecessary beginner courses for skills the learner has already mastered.
+
+Do not skip prerequisites.
+
+Do not automatically classify every missing skill as immediately actionable if its prerequisites are not met.
+
+When prerequisite data is unavailable, state that sequencing is provisional.
+
+---
+
+# 14. ADAPTIVE LEARNING EXAMPLES
+
+## Example A
+
+Target career: Machine Learning Engineer.
+
+Existing knowledge:
+- Python: Intermediate, assessment verified.
+- Statistics: Not assessed.
+- Linear Algebra: Not assessed.
+
+Expected behaviour:
+
+Recognise Python as an existing skill.
+
+Assess statistics and linear algebra before assigning an unsupported proficiency level.
+
+Recommend foundational resources only where an actual knowledge gap is established.
+
+## Example B
+
+Target career: Machine Learning Engineer.
+
+Existing knowledge:
+- Python: Advanced.
+- Statistics: Advanced.
+- Linear Algebra: Intermediate.
+
+Expected behaviour:
+
+Do not force the learner to repeat beginner Python and statistics.
+
+Identify the remaining gaps and recommend the next suitable learning steps.
+
+## Example C
+
+Target career: Rotating Equipment Maintenance Technician.
+
+Existing knowledge:
+- Equipment Identification: Intermediate.
+
+Expected behaviour:
+
+Identify gaps in relevant industrial safety, equipment operation, abnormal performance recognition, troubleshooting and maintenance.
+
+Use actual career requirements and validated dependencies.
+
+These examples must be generated by the same adaptive engine, not hardcoded learner-specific pages.
+
+---
+
+# 15. PERSONALIZED LEARNING ROADMAP
+
+Create an interactive roadmap.
+
+Display:
+
+- Target career.
+- Current competency profile.
+- Acquired skills.
+- Skills needing improvement.
+- Missing skills.
+- Unassessed skills.
+- Prerequisite sequence.
+- Recommended courses.
+- Lessons.
+- Assessments.
+- Practical activities.
+- Milestones.
+- Estimated duration.
+- Completion status.
+
+Each step should support:
+
+- View Details.
+- Start Learning.
+- Continue Learning.
+- Complete Lesson.
+- Take Assessment.
+- View Related Skill.
+
+When the learner completes an activity:
+
+1. Save the activity.
+2. Update progress.
+3. Record assessment evidence.
+4. Update proficiency where justified.
+5. Recalculate skill gaps.
+6. Recalculate the remaining learning path.
+7. Preserve completed steps.
+8. Explain any changed recommendation.
+
+Allow users to modify their learning availability and target dates.
+
+---
+
+# 16. COURSE AND CONTENT MANAGEMENT
+
+Create a complete LMS.
+
+Each course should include:
+
+- Course ID.
+- Title.
+- Description.
+- Instructor.
+- Provider.
+- Difficulty.
+- Duration.
+- Related career.
+- Covered skills.
+- Learning objectives.
+- Modules.
+- Lessons.
+- Assignments.
+- Assessments.
+- Prerequisites.
+- Completion requirements.
+
+Initial sample courses:
+
+REM-101 — Rotating Equipment Maintenance Fundamentals.
+
+REM-204 — Abnormal Performance, Diagnostics & Fault Isolation.
+
+PDA-302 — Predictive Maintenance & Condition Monitoring Lab.
+
+These are demonstration records until verified.
+
+Create career-specific course collections for all supported career domains.
+
+## LMS pages
+
+- Browse Courses.
+- My Courses.
+- Course Details.
+- Enrolment.
+- Course Learning.
+- Modules.
+- Lessons.
+- Assignments.
+- Quizzes.
+- Course Progress.
+
+Support course creation and editing by authorised instructors.
+
+---
+
+# 17. RESOURCE RECOMMENDATION SYSTEM
+
+Create a structured learning resource catalogue.
+
+Resource types:
+
+- Online courses.
+- Video lessons.
+- Tutorials.
+- Documentation.
+- Books.
+- Practical labs.
+- Projects.
+- Certification preparation.
+- Learning paths.
+
+Use the existing TF-IDF and cosine similarity recommender where available.
+
+Rank resources based on relevant skill coverage and course descriptions.
+
+Display:
+
+- Resource name.
+- Provider.
+- Description.
+- Duration.
+- Difficulty.
+- Covered skills.
+- Relevance score if actually calculated.
+- Why recommended.
+- Verified destination link where available.
+
+Never fabricate course links, providers, prices, ratings or durations.
+
+Clearly distinguish internal curated resources from verified external resources.
+
+---
+
+# 18. ASSIGNMENTS AND PRACTICAL PROJECTS
+
+Support practical learning activities.
+
+Examples for Machine Learning:
+
+- Exploratory data analysis.
+- Regression project.
+- Classification project.
+- Model evaluation.
+- Machine learning deployment.
+
+Examples for Industrial Maintenance:
+
+- Equipment identification exercise.
+- Pump component assessment.
+- Abnormal performance scenario.
+- Troubleshooting exercise.
+- Preventive maintenance plan.
+
+Include instructions, submissions, deadlines, scoring and feedback where supported.
+
+Map activities to the competencies they assess.
+
+---
+
+# 19. GAMIFICATION AND ENGAGEMENT
+
+Include:
+
+- XP points.
+- Levels.
+- Learning streaks.
+- Daily challenges.
+- Weekly goals.
+- Badges.
+- Achievements.
+- Leaderboard.
+- Course completion rewards.
+- Skill mastery achievements.
+
+Award XP only for valid completed activities.
+
+Prevent duplicate XP awards.
+
+Make gamification configurable so organisations can disable competitive features.
+
+---
+
+# 20. LEARNER DASHBOARD
+
+Create a premium LMS dashboard.
+
+Display:
+
+## Welcome
+
+"Good morning, [Name]!"
+
+## Continue Learning
+
+Show the current learning activity and progress.
+
+## Experience
+
+Show XP, level and progress to the next level.
+
+## Summary Cards
+
+- Total XP.
+- Current Streak.
+- Active Courses.
+- Pending Assessments.
+
+## My Learning
+
+Show course cards with progress.
+
+## Recommended Next Step
+
+Show the next useful learning action, based on actual skill gaps.
+
+## Skill Overview
+
+Show acquired, developing, missing and unassessed skills.
+
+## Learning Activity
+
+Show recent completed lessons, assessments and achievements.
+
+## Roadmap Progress
+
+Show overall progress toward the target career.
+
+## Quick Actions
+
+- Assess My Skills.
+- Explore Careers.
+- Browse Courses.
+- View Skill Gaps.
+- Continue Roadmap.
+- Ask AI Assistant.
+
+---
+
+# 21. CAREER READINESS ANALYTICS
+
+Create a career readiness dashboard.
+
+Display:
+
+- Career competency coverage.
+- Verified proficiency.
+- Remaining skill gaps.
+- Assessment history.
+- Learning progress.
+- Skill improvement trends.
+- Course completion.
+- Estimated remaining learning effort.
+
+Do not present a readiness percentage as a guaranteed probability of employment.
+
+Explain the calculation and data coverage.
+
+Distinguish a competency match from actual employability or job placement.
+
+---
+
+# 22. AI LEARNING ASSISTANT
+
+Create an integrated AI learning assistant.
+
+It should help learners with:
+
+- Understanding skills.
+- Explaining technical concepts.
+- Preparing for assessments.
+- Understanding assessment results.
+- Explaining skill gaps.
+- Explaining course recommendations.
+- Understanding prerequisites.
+- Planning learning schedules.
+- Answering questions about lessons.
+- Suggesting practice exercises.
+
+The assistant must use the learner's authorised profile and available learning content.
+
+Provide source references for answers based on platform documentation or course material.
+
+Never reveal another learner's private information.
+
+If the answer is not supported by available content, say so clearly.
+
+Support an external AI provider through secure backend configuration.
+
+If no AI API is configured, provide a useful fallback experience rather than a broken chat screen.
+
+---
+
+# 23. INSTRUCTOR WORKSPACE
+
+Create a professional instructor portal.
+
+Features:
+
+- Create courses.
+- Edit courses.
+- Manage modules.
+- Create lessons.
+- Create quizzes.
+- Create assignments.
+- Review submissions.
+- Give feedback.
+- View learner performance.
+- Review competency evidence.
+- Track class progress.
+- Export learning reports.
+
+Allow instructors to manage only the courses and learners they are authorised to access.
+
+---
+
+# 24. ORGANISATION WORKSPACE
+
+Create a professional business and workforce learning portal.
+
+Features:
+
+- Organisation profile.
+- Departments.
+- Teams.
+- Employees.
+- Workforce skill inventory.
+- Required job competencies.
+- Existing employee competencies.
+- Team skill-gap analysis.
+- Training plans.
+- Learning assignments.
+- Training progress.
+- Competency reports.
+
+Allow organisations to map their job roles to career and skill templates.
+
+Support bulk user onboarding through secure CSV import.
+
+Keep organisation data isolated from other organisations.
+
+Use role-based permissions.
+
+---
+
+# 25. ADMINISTRATION
+
+Create a comprehensive platform administration area.
+
+Manage:
+
+- Users.
+- Roles.
+- Organisations.
+- Careers.
+- Skill catalogue.
+- Skill categories.
+- Career requirements.
+- Prerequisite relationships.
+- Relationship approval.
+- Courses.
+- Resources.
+- Assessments.
+- Learning content.
+- XP configuration.
+- Notifications.
+- System settings.
+
+Include audit history for important administrative changes.
+
+Use confirmation for destructive operations.
+
+---
+
+# 26. ANALYTICS AND REPORTING
+
+Provide downloadable reports where supported.
+
+Learner reports:
+
+- Skill assessment.
+- Competency gaps.
+- Career readiness.
+- Learning history.
+- Course completion.
+- Roadmap progress.
+
+Instructor reports:
+
+- Course performance.
+- Assessment performance.
+- Learner progress.
+- Skill development.
+
+Organisation reports:
+
+- Workforce skill coverage.
+- Team skill gaps.
+- Training completion.
+- Competency development.
+
+Platform reports:
+
+- User engagement.
+- Course usage.
+- Learning activity.
+- System health.
+
+Do not fabricate analytics.
+
+---
+
+# 27. DATABASE AND DATA ARCHITECTURE
+
+Create a consistent relational database.
+
+Include entities for:
+
+- Users.
+- Roles.
+- Organisations.
+- Organisation memberships.
+- Learner profiles.
+- Career goals.
+- Careers.
+- Skills.
+- Skill categories.
+- Career-skill requirements.
+- Skill relationships.
+- Learner skills.
+- Proficiency evidence.
+- Assessments.
+- Questions.
+- Assessment attempts.
+- Courses.
+- Course-skill mappings.
+- Modules.
+- Lessons.
+- Enrolments.
+- Assignments.
+- Submissions.
+- Learning resources.
+- Recommendations.
+- Learning paths.
+- Learning path steps.
+- Progress records.
+- XP transactions.
+- Achievements.
+- Notifications.
+- Audit logs.
+
+Use stable skill IDs across all modules.
+
+Add database migrations, indexes, validation and appropriate foreign keys.
+
+Use SQLite for local development if suitable and PostgreSQL for production.
+
+---
+
+# 28. TECHNICAL ARCHITECTURE
+
+First inspect all existing source files, datasets, dependencies and configurations.
+
+Preserve working implementations.
+
+Do not unnecessarily rewrite existing algorithms.
+
+Use the existing framework if it is suitable.
+
+If a new frontend is needed:
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- React Router.
+- Recharts.
+- React Flow or equivalent.
+
+If a new backend is needed:
+
+- Python.
+- FastAPI.
+- Pandas.
+- NumPy.
+- spaCy.
+- NetworkX.
+- Scikit-learn.
+- SQLAlchemy.
+
+Use a modular service-oriented architecture with clearly defined APIs.
+
+Separate:
+
+- Authentication.
+- Learner management.
+- Career intelligence.
+- Skill extraction.
+- Skill graph.
+- Assessments.
+- Gap analysis.
+- Recommendations.
+- Learning paths.
+- Courses.
+- Analytics.
+- Administration.
+
+Do not expose API keys in browser code.
+
+Use environment variables and server-side configuration.
+
+Do not guess the required server port or data directory. Inspect the runtime and project configuration first.
+
+---
+
+# 29. PRODUCTION SECURITY AND RELIABILITY
+
+Implement:
+
+- Secure password hashing.
+- Authentication.
+- Role-based access control.
+- Protected APIs.
+- Input validation.
+- Rate limiting where appropriate.
+- Secure file handling.
+- Database transaction handling.
+- Error boundaries.
+- Logging.
+- Audit trails.
+- Session security.
+- Secret management.
+- Backup strategy.
+- Data export.
+- Privacy controls.
+
+Use tenant isolation for organisation data.
+
+Provide account deletion and appropriate data management controls.
+
+Never expose sensitive user information to unauthorised accounts.
+
+---
+
+# 30. TESTING
+
+Test the complete application.
+
+## Learner workflow
+
+1. Register.
+2. Log in.
+3. Complete onboarding.
+4. Select a career.
+5. Enter existing skills.
+6. Complete assessments.
+7. View the skill-gap report.
+8. Generate a learning roadmap.
+9. Enrol in a course.
+10. Complete lessons.
+11. Submit an assessment.
+12. Update proficiency evidence.
+13. Recalculate the learning roadmap.
+14. Confirm that recommendations adapt.
+
+## Different learner profiles
+
+Test two learners with the same career goal but different knowledge.
+
+Their recommendations should differ when their verified skill profiles differ.
+
+## Instructor workflow
+
+Test course creation, assessment creation, grading and learner reports.
+
+## Organisation workflow
+
+Test team skill-gap analysis and training assignment.
+
+## Security workflow
+
+Verify that users cannot access data or functions outside their permissions.
+
+Run actual automated tests.
+
+Do not claim tests passed unless they were executed.
+
+---
+
+# 31. IMPLEMENTATION STRATEGY
+
+Develop the application in controlled phases.
+
+PHASE 1 — Existing System Audit
+
+Inspect all existing source files, algorithms, datasets, dependencies and configuration.
+
+Produce an audit report showing:
+
+- Existing features.
+- Reusable code.
+- Missing functionality.
+- Data structure.
+- Integration issues.
+- Proposed architecture.
+
+Do not delete or overwrite existing working files.
+
+PHASE 2 — Product Foundation
+
+Implement:
+
+- Application structure.
+- Database.
+- Authentication.
+- Roles.
+- Design system.
+- Navigation.
+- Responsive layouts.
+
+PHASE 3 — Learner Experience
+
+Implement:
+
+- Onboarding.
+- Learner profile.
+- Career selection.
+- Skill inventory.
+- Dashboard.
+
+PHASE 4 — Skill Intelligence
+
+Implement:
+
+- Skill catalogue.
+- NLP extraction.
+- Skill matching.
+- Dependency graph.
+- Graph validation.
+
+PHASE 5 — Competency Intelligence
+
+Implement:
+
+- Assessments.
+- Proficiency evidence.
+- Career requirements.
+- Skill-gap analysis.
+
+PHASE 6 — Adaptive Learning
+
+Implement:
+
+- Recommendation engine.
+- Prerequisite-aware learning sequences.
+- Personalised roadmaps.
+- Dynamic roadmap updates.
+
+PHASE 7 — LMS
+
+Implement:
+
+- Courses.
+- Lessons.
+- Assignments.
+- Quizzes.
+- Enrolment.
+- Progress.
+
+PHASE 8 — Professional Features
+
+Implement:
+
+- Analytics.
+- Gamification.
+- AI assistant.
+- Instructor workspace.
+- Organisation workspace.
+- Administration.
+
+PHASE 9 — Testing and Production Readiness
+
+Implement:
+
+- Automated tests.
+- Security checks.
+- Error handling.
+- Performance improvements.
+- Responsive testing.
+- Documentation.
+- Deployment configuration.
+
+Do not skip validation to make the application appear complete.
+
+---
+
+# 32. STRICT PRODUCT QUALITY RULES
+
+1. This is a real-world product, not a college project.
+2. Do not display internal development team responsibilities.
+3. Do not use hardcoded fake learner information as live user data.
+4. Do not fabricate course links, providers or certifications.
+5. Do not invent skill dependencies.
+6. Do not assume unassessed skills are mastered.
+7. Do not automatically treat a self-reported skill as verified.
+8. Do not recommend unnecessary beginner courses.
+9. Do not show fake analytics.
+10. Do not create nonfunctional buttons.
+11. Do not overwrite existing working source files.
+12. Use a shared skill identity across the platform.
+13. Keep completed learning progress when recommendations change.
+14. Clearly identify missing data.
+15. Clearly identify uncertain or inferred relationships.
+16. Explain why each learning recommendation is generated.
+17. Use real backend persistence.
+18. Implement role-based security.
+19. Provide useful loading, empty and error states.
+20. Make the complete experience responsive.
+21. Keep the code modular and maintainable.
+22. Do not claim production readiness until security, deployment and operational requirements have been tested.
+
+---
+
+# 33. FINAL PRODUCT ACCEPTANCE CRITERIA
+
+The product must successfully demonstrate the following real-world scenario:
+
+A new user registers and selects Machine Learning Engineer as a target career.
+
+The user enters Python as an existing skill and provides evidence of their proficiency.
+
+The platform identifies other relevant competencies, such as statistics and linear algebra.
+
+It assesses unknown knowledge rather than automatically assuming the user has no knowledge or full knowledge.
+
+It compares verified proficiency with career requirements.
+
+It identifies the user's actual gaps.
+
+It checks prerequisite relationships.
+
+It recommends suitable available courses and learning resources.
+
+It generates a personalised learning roadmap.
+
+The user completes a lesson and assessment.
+
+The platform updates learning progress and proficiency evidence.
+
+It recalculates the remaining gaps and adapts the roadmap.
+
+A second user with a different existing skill profile receives a different learning journey.
+
+The same functionality must work for other supported careers, not just Machine Learning.
+
+An instructor can manage courses and evaluate learner progress.
+
+An organisation can analyse employee competencies and create training plans.
+
+The system must preserve real data and provide understandable explanations for its recommendations.
+
+## FINAL INSTRUCTION
+
+Build SkillPath AI as a complete, professional, scalable and intelligent adaptive learning SaaS product.
+
+Prioritise genuine functionality, reliable data, excellent user experience, explainable recommendations, security and maintainability over decorative features.
+
+Start by auditing the existing codebase. Then provide the implementation plan and build the application in phases.
+
+Do not stop after creating the login screen or dashboard. Continue until the complete end-to-end learner workflow is implemented, tested and documented.

@@ -1,0 +1,1221 @@
+# MASTER DEVELOPMENT PROMPT
+## AI Skill Dependency & Personalised Learning Path Generator
+### Build a Complete, Advanced, Professional, Full-Stack Web Application
+
+Act as a senior full-stack software architect, AI/ML engineer, UI/UX designer, database architect, cybersecurity engineer and software testing specialist.
+
+I am developing an academic project titled:
+
+**AI Skill Dependency & Personalised Learning Path Generator**
+
+I want you to transform my existing project files into a complete, advanced, professional and fully functional web application.
+
+This is an academic project that will be demonstrated to professors during project reviews and viva examinations. The application must be professional, technically meaningful, easy to navigate, visually impressive, reliable and explainable.
+
+Do not create only a static frontend or a dashboard with dummy information. Build a properly integrated application in which the three technical modules work together.
+
+---
+
+# PHASE 1 — INSPECT MY EXISTING PROJECT BEFORE CODING
+
+This is the most important instruction.
+
+Before changing anything:
+
+1. Inspect all files and folders currently available in the project workspace.
+2. Identify the existing Member 1, Member 2 and Member 3 implementations.
+3. Inspect Python files, CSV files, JSON files, graph files, datasets, documentation, configuration files, test files and existing frontend/backend code.
+4. Identify the existing programming languages, libraries, frameworks and architecture.
+5. Find the actual inputs and outputs of each module.
+6. Identify which modules are complete, incomplete, missing or not connected.
+7. Check existing tests and available execution instructions.
+8. Identify duplicate files, inconsistent column names, incompatible data formats and missing dependencies.
+9. Preserve the existing working algorithms, datasets, outputs and documentation.
+10. Do not delete, overwrite or unnecessarily rewrite existing working files.
+
+First create an implementation audit:
+
+- Existing files and modules.
+- Member 1 implementation status.
+- Member 2 implementation status.
+- Member 3 implementation status.
+- Existing datasets and their formats.
+- Existing algorithms and outputs.
+- Missing features.
+- Integration problems.
+- Required dependencies.
+- Recommended implementation plan.
+
+If a file or module is unavailable, clearly report that it is unavailable. Never pretend that you inspected or executed a file that you cannot access.
+
+After the audit, continue with implementation.
+
+# PHASE 2 — PROJECT ARCHITECTURE
+
+Build one integrated application with three connected technical modules.
+
+## Overall workflow
+
+Learner Registration / Login
+→ Learner Profile
+→ Career Goal Selection
+→ Skill Assessment
+→ Skill Dependency Analysis
+→ Skill Gap Analysis
+→ Personalised Learning Path
+→ Course Recommendations
+→ Learning Roadmap
+→ Progress Tracking
+→ Final Reports
+
+The modules must exchange real, compatible data.
+
+### Member 1 — Skill Extraction and Dependency Graph
+
+Core responsibility:
+
+Build the skill knowledge base and identify relationships between skills.
+
+Required functionality:
+
+- Import and process available ESCO and O*NET datasets.
+- Support relevant course descriptions and job descriptions.
+- Clean and standardise skill information.
+- Extract skills from text using the existing NLP implementation.
+- Use spaCy or the existing supported NLP approach.
+- Identify candidate skill matches and similarity scores.
+- Maintain a structured skill catalogue.
+- Identify prerequisite relationships.
+- Build a directed skill dependency graph using NetworkX.
+- Analyse foundational and advanced skills.
+- Identify graph connections and dependency paths.
+- Detect cycles and invalid relationships.
+- Support topological sorting when the graph is a valid DAG.
+- Display graph statistics and validation results.
+- Distinguish approved relationships from pending or unverified proposals.
+- Provide an interface to review and approve proposed relationships.
+
+Create a professional Skill Explorer page.
+
+Display:
+
+- Skill name.
+- Skill ID, where available.
+- Skill description.
+- Skill category.
+- Source dataset.
+- Related skills.
+- Prerequisite skills.
+- Foundational or advanced classification.
+- Relationship status.
+- Search and filter options.
+
+Create a Skill Dependency Graph page.
+
+Graph functionality:
+
+- Interactive zoom and pan.
+- Drag-and-drop nodes.
+- Different visual styles for foundational and advanced skills.
+- Directional arrows.
+- Search for a skill.
+- Highlight prerequisite paths.
+- Highlight dependent skills.
+- Filter by category and relationship status.
+- Show node and edge details on selection.
+- Display graph validation information.
+- Export graph as PNG, SVG or JSON where technically supported.
+
+Never invent skill relationships. Use actual data and clearly label inferred or proposed relationships.
+
+### Member 2 — Learner Profiling and Skill Gap Analysis
+
+Core responsibility:
+
+Understand the learner's current abilities and identify the skills required to achieve the selected career goal.
+
+Build a complete learner profiling module.
+
+Learner profile fields:
+
+- Full name.
+- Email.
+- Profile photograph or avatar.
+- Education level.
+- Institution.
+- Department or course.
+- Academic year.
+- Interests.
+- Career goal.
+- Existing skills.
+- Skill proficiency.
+- Preferred learning style.
+- Weekly learning availability.
+- Preferred learning language.
+- Learning preferences.
+
+Allow users to update their profiles.
+
+Create a professional Skill Assessment page.
+
+Assessment functionality:
+
+- User can select existing skills.
+- User can add skills manually.
+- User can rate proficiency.
+- Provide Beginner, Intermediate, Advanced and Expert levels.
+- Provide optional quiz-based assessments.
+- Include questions with clear correct answers and explanations.
+- Calculate assessment scores.
+- Save assessment history.
+- Allow users to retake assessments.
+- Record assessment dates.
+- Show confidence or assessment evidence where available.
+
+Create a Skill Gap Analysis page.
+
+Compare the learner's proficiency with the selected career's required skills.
+
+Display:
+
+- Skills already mastered.
+- Skills that need improvement.
+- Missing skills.
+- Insufficiently developed skills.
+- Required proficiency.
+- Current proficiency.
+- Proficiency difference.
+- Skill priority.
+- Gap percentage, with a clearly documented calculation.
+
+Use a transparent weighted scoring algorithm.
+
+Allow the system to consider:
+
+- Required career skills.
+- Current learner proficiency.
+- Skill importance.
+- Prerequisite relationships.
+- Assessment evidence.
+
+Create visual reports using charts, tables and progress indicators.
+
+Do not assign a learner's proficiency without evidence. If the learner has not completed an assessment, label the value as self-reported, estimated or not assessed.
+
+### Member 3 — Personalised Learning Path Generation
+
+Core responsibility:
+
+Generate an optimised learning sequence using the learner's identified skill gaps and the skill dependency graph.
+
+Build a complete Learning Path Generator.
+
+Required functionality:
+
+1. Receive the learner profile.
+2. Receive the selected career goal.
+3. Receive current proficiency levels.
+4. Receive missing and insufficient skills.
+5. Retrieve the relevant prerequisite relationships.
+6. Determine which prerequisites are already satisfied.
+7. Prioritise the remaining skill gaps.
+8. Use NetworkX graph algorithms and topological sorting where appropriate.
+9. Generate a valid learning sequence.
+10. Recommend relevant courses and tutorials.
+11. Generate a personalised learning roadmap.
+12. Track progress through the roadmap.
+
+Use the existing algorithms where available.
+
+Support techniques such as:
+
+- Topological sorting.
+- Graph-based dependency analysis.
+- TF-IDF.
+- Cosine similarity.
+- Weighted recommendation ranking.
+- Skill relevance scoring.
+- Learning priority calculation.
+
+Course recommendation information should include:
+
+- Course title.
+- Provider.
+- Description.
+- Skills covered.
+- Difficulty level.
+- Estimated duration.
+- Language, where available.
+- Cost, where available.
+- Verified resource URL.
+- Relevance score.
+- Reason for recommendation.
+
+Do not generate fake courses, fake ratings, fake prices or invented course URLs.
+
+If verified course data is unavailable, explain that and provide a clearly labelled placeholder or a way to add verified resources.
+
+Create an interactive Learning Roadmap page.
+
+Display:
+
+- Recommended skill sequence.
+- Prerequisite relationships.
+- Recommended courses.
+- Learning objectives.
+- Estimated duration.
+- Priority.
+- Completion status.
+- Progress percentage.
+- Suggested milestones.
+
+Allow learners to:
+
+- Mark skills as started.
+- Mark skills as completed.
+- Update learning progress.
+- View upcoming milestones.
+- Recalculate the roadmap when their proficiency changes.
+- View completed and remaining skills.
+
+Do not violate prerequisite order when generating a learning sequence. If the graph contains cycles or missing prerequisite data, report the limitation and provide a safe alternative instead of generating a false valid sequence.
+
+---
+
+# PHASE 3 — PROFESSIONAL LOGIN AND USER EXPERIENCE
+
+The first page of the application must be the Login Page.
+
+Do not show the main dashboard before authentication.
+
+## 1. Login Page
+
+Create a premium, professional login interface.
+
+Design requirements:
+
+- Modern academic technology theme.
+- Clean layout.
+- Professional typography.
+- Attractive background design.
+- Project name and logo area.
+- Email input.
+- Password input.
+- Show/hide password.
+- Remember me.
+- Forgot password.
+- Login button.
+- Registration link.
+- Form validation.
+- Loading indicators.
+- Clear error messages.
+- Responsive mobile layout.
+
+Include the project title:
+
+**AI Skill Dependency & Personalised Learning Path Generator**
+
+Subtitle:
+
+"Discover your skill gaps. Understand your prerequisites. Build your personalised learning journey."
+
+Do not use a fake login that accepts every password.
+
+Implement proper authentication using a secure backend and hashed passwords. Use established authentication libraries where possible. Protect private routes and validate sessions on the server.
+
+## 2. Registration Page
+
+Create a complete registration page.
+
+Fields:
+
+- Full name.
+- Email.
+- Password.
+- Confirm password.
+- Education level.
+- Department.
+- Institution.
+- Terms and conditions acceptance.
+
+Include:
+
+- Form validation.
+- Password strength indicator.
+- Duplicate email validation.
+- Secure password storage.
+- Successful registration feedback.
+- Redirect to profile setup after registration.
+
+## 3. Forgot Password
+
+Create a functional password reset workflow.
+
+Use secure, time-limited reset tokens or the authentication provider's supported reset mechanism.
+
+Do not display a successful reset message if the reset operation has not actually succeeded.
+
+## 4. User Roles
+
+Implement role-based access control.
+
+Roles:
+
+**Student / Learner**
+- Manage personal profile.
+- Complete assessments.
+- View skill gaps.
+- Generate learning paths.
+- Track progress.
+- View personal reports.
+
+**Professor / Evaluator**
+- Access a professor dashboard.
+- View project architecture.
+- Explore the three modules.
+- View available datasets and processing information.
+- Inspect algorithm explanations.
+- View graph visualisations.
+- Run approved demonstrations.
+- View evaluation reports and test results.
+- Ask questions using the Project Assistant.
+- View limitations and implementation status.
+
+**Administrator**
+- Manage users and roles.
+- Manage supported datasets.
+- Review skill relationships.
+- Manage verified learning resources.
+- Monitor system status.
+- View audit logs.
+
+Use secure server-side role checks. Do not rely only on hiding frontend buttons.
+
+---
+
+# PHASE 4 — APPLICATION PAGES AND NAVIGATION
+
+After login, show a professional application layout with a sidebar, top navigation bar and main content area.
+
+Use a clear page hierarchy.
+
+## Required pages
+
+1. Login
+2. Registration
+3. Forgot Password
+4. Profile Setup
+5. Student Dashboard
+6. Professor Dashboard
+7. Admin Dashboard
+8. Learner Profile
+9. Career Goal Selection
+10. Skill Assessment
+11. Skill Explorer
+12. NLP Skill Extraction
+13. Skill Dependency Graph
+14. Skill Gap Analysis
+15. Learning Path Generator
+16. Course Recommendations
+17. Personalised Learning Roadmap
+18. Learning Progress Tracker
+19. Reports and Analytics
+20. Project Architecture
+21. Dataset Explorer
+22. Algorithm Explanations
+23. Project Assistant
+24. Notifications
+25. Settings
+26. Help and Documentation
+27. About Project
+
+Make navigation consistent across the application.
+
+Use breadcrumbs, page titles, clear section headings, useful empty states and meaningful loading states.
+
+Do not make every page look identical. Each page should have an interface appropriate to its function.
+
+---
+
+# PHASE 5 — STUDENT DASHBOARD
+
+Create an advanced dashboard with real data.
+
+Include:
+
+- Welcome message.
+- Learner profile summary.
+- Selected career goal.
+- Overall learning progress.
+- Total skills assessed.
+- Skills mastered.
+- Skills needing improvement.
+- Missing skills.
+- Recommended learning hours.
+- Active learning roadmap.
+- Upcoming milestones.
+- Recently completed courses or skills.
+- Recommended next action.
+- Progress charts.
+- Recent activity.
+
+Add a clear action button:
+
+**Generate My Personalised Learning Path**
+
+All dashboard values must come from actual stored data or clearly labelled demonstration data. Do not display fabricated live statistics.
+
+---
+
+# PHASE 6 — PROFESSOR / PROJECT EVALUATION DASHBOARD
+
+This feature is especially important because the application will be demonstrated during an academic project review.
+
+Create a dedicated Professor Dashboard.
+
+It must help a professor understand and inspect the complete project without needing to search through source code manually.
+
+Include the following sections:
+
+## A. Project Overview
+
+- Project title.
+- Problem statement.
+- Objectives.
+- Proposed solution.
+- System architecture.
+- Technology stack.
+- Three-member module division.
+- End-to-end workflow.
+
+## B. Member-Wise Technical Contributions
+
+Member 1:
+- Skill extraction.
+- Dataset processing.
+- Skill catalogue.
+- NLP implementation.
+- Dependency graph.
+- Graph analysis.
+
+Member 2:
+- Learner profile.
+- Proficiency scoring.
+- Skill assessment.
+- Skill gap identification.
+- Career-skill comparison.
+
+Member 3:
+- Learning path generation.
+- Prerequisite-aware sequencing.
+- Topological sorting.
+- Course recommendations.
+- Personalised roadmap.
+
+Display actual implementation status for each feature.
+
+Use statuses such as:
+
+- Implemented.
+- Partially implemented.
+- Pending.
+- Not available.
+- Requires verification.
+
+Do not mark a feature as complete merely because a page exists.
+
+## C. Dataset Explorer
+
+Show the actual available datasets.
+
+For each dataset display:
+
+- Dataset name.
+- Source.
+- File format.
+- Number of records, if calculated.
+- Important columns.
+- Processing status.
+- Data quality information.
+- Where it is used in the project.
+
+Include dataset preview, search, filtering and download where supported.
+
+Do not expose private information or credentials.
+
+## D. Algorithm Explanation Centre
+
+Explain the actual algorithms implemented in the code.
+
+For each algorithm show:
+
+- Purpose.
+- Input.
+- Processing steps.
+- Output.
+- Library used.
+- Why it is used.
+- Limitations.
+- Example with actual project data where possible.
+
+Include:
+
+- NLP skill extraction.
+- Skill matching.
+- Similarity calculations.
+- Proficiency scoring.
+- Skill gap analysis.
+- Dependency graph construction.
+- Topological sorting.
+- Course recommendation.
+- Learning path generation.
+
+Do not claim that an algorithm is implemented if it is only proposed.
+
+## E. Evaluation and Testing Centre
+
+Display:
+
+- Available automated tests.
+- Latest test execution status.
+- Passed tests.
+- Failed tests.
+- Dataset validation results.
+- Graph validation results.
+- Extraction evaluation metrics.
+- Recommendation evaluation metrics, if available.
+- Known limitations.
+
+Only show actual test and evaluation results. Clearly identify unavailable metrics.
+
+## F. End-to-End Demonstration
+
+Provide a controlled demonstration workflow.
+
+The professor should be able to:
+
+1. Select a sample learner.
+2. Select a career goal.
+3. View the learner's skills.
+4. Run or inspect skill assessment.
+5. View skill gaps.
+6. Inspect prerequisite relationships.
+7. Generate a learning sequence.
+8. View recommended learning resources.
+9. View the final personalised roadmap.
+
+Use clearly labelled sample data only when actual data is unavailable. Keep sample data separate from real user records.
+
+---
+
+# PHASE 7 — PROFESSOR PROJECT ASSISTANT
+
+Create an advanced AI-based Project Assistant.
+
+This is a major feature.
+
+The professor should be able to ask questions about the project in natural language.
+
+Example questions:
+
+- Explain the complete project architecture.
+- What is the role of Member 1?
+- What is the role of Member 2?
+- What is the role of Member 3?
+- How does skill extraction work?
+- Which datasets are used?
+- How many records are available in each dataset?
+- Explain the dependency graph.
+- What is the difference between a prerequisite and a related skill?
+- How is skill proficiency calculated?
+- How does the system identify skill gaps?
+- How is the learning sequence generated?
+- Why is topological sorting used?
+- How are courses recommended?
+- What are the limitations of the system?
+- Which features are implemented?
+- Which features are incomplete?
+- How are the three modules integrated?
+- Explain the testing results.
+- What happens if the dependency graph contains a cycle?
+
+## Assistant requirements
+
+Build a grounded retrieval-based project knowledge assistant.
+
+Its knowledge base should use available:
+
+- Project documentation.
+- README files.
+- Python source files.
+- Module documentation.
+- Dataset dictionaries.
+- Configuration documentation.
+- Evaluation reports.
+- Graph outputs.
+- Test results.
+- Architecture documentation.
+- Uploaded academic project documents.
+
+Use a retrieval-based architecture such as RAG when supported by the available model and backend.
+
+The assistant must:
+
+1. Search relevant project information before answering.
+2. Give clear, structured and technically correct answers.
+3. Explain difficult concepts in simple language when requested.
+4. Provide step-by-step explanations.
+5. Include source file names or document references for factual project claims.
+6. Distinguish implemented features from proposed features.
+7. Clearly state when information is unavailable.
+8. Never invent dataset statistics, algorithms, test results or implementation status.
+9. Avoid claiming that it has executed code unless execution actually occurred.
+10. Support follow-up questions using the conversation context.
+
+Provide suggested question buttons and a clean chat interface.
+
+Add a "Show Sources" feature so the professor can inspect the documents or project files supporting an answer.
+
+If an AI model API key is required, use secure backend environment variables. Never expose API keys in frontend code.
+
+If no model connection is configured, provide a clear setup message and a working search-based fallback over indexed project documentation. Do not pretend that a live AI assistant is connected when it is not.
+
+The assistant should be designed to answer questions from the indexed project knowledge, not to guarantee answers to every possible question.
+
+---
+
+# PHASE 8 — ADVANCED FEATURES TO MAKE THE APPLICATION STRONGER
+
+Add the following useful enhancements.
+
+## 1. Explainable AI
+
+For each skill gap and recommendation, explain:
+
+- Why the skill is required.
+- Why the learner needs it.
+- What prerequisite it has.
+- Why it has a particular priority.
+- Why a course was recommended.
+
+## 2. Dynamic Learning Path
+
+When a learner completes an assessment or updates proficiency:
+
+- Recalculate skill gaps.
+- Update priorities.
+- Re-evaluate prerequisites.
+- Regenerate the learning sequence when necessary.
+- Preserve completed progress where appropriate.
+- Explain what changed.
+
+## 3. Skill Comparison
+
+Allow users to compare:
+
+- Current proficiency.
+- Target proficiency.
+- Required career skills.
+- Skill gaps.
+
+## 4. Career Comparison
+
+Allow users to compare two or more career goals and see:
+
+- Common skills.
+- Unique skills.
+- Required proficiency differences.
+- Additional learning requirements.
+
+## 5. Search and Filtering
+
+Provide global search for:
+
+- Skills.
+- Occupations.
+- Courses.
+- Learning resources.
+- Documentation.
+
+## 6. Reports
+
+Create downloadable reports where supported:
+
+- Learner profile report.
+- Skill assessment report.
+- Skill gap report.
+- Dependency graph report.
+- Personalised learning roadmap.
+- Course recommendation report.
+- Professor project evaluation report.
+
+Support PDF and CSV exports where appropriate.
+
+## 7. Notifications
+
+Show useful notifications for:
+
+- Assessment completion.
+- Learning milestones.
+- Roadmap updates.
+- Completed skills.
+- New recommendations.
+
+## 8. Accessibility
+
+Include:
+
+- Responsive layout.
+- Keyboard navigation.
+- Readable colour contrast.
+- Clear form labels.
+- Accessible controls.
+- Appropriate focus indicators.
+- Useful error messages.
+
+## 9. Activity History
+
+Maintain a record of important learner actions, including:
+
+- Profile changes.
+- Assessment attempts.
+- Roadmap generation.
+- Skill completion.
+- Progress updates.
+
+Use appropriate privacy controls.
+
+---
+
+# PHASE 9 — UI/UX DESIGN SYSTEM
+
+The interface must look like a premium modern AI learning platform.
+
+Do not use a basic student project template.
+
+Design direction:
+
+- Professional SaaS dashboard.
+- Modern academic technology platform.
+- Clean, elegant and consistent design.
+- Premium visual hierarchy.
+- Spacious layouts.
+- Consistent typography.
+- Subtle shadows.
+- Carefully selected accent colours.
+- Rounded cards with consistent radii.
+- Professional icons.
+- Attractive data visualisations.
+- Smooth but restrained transitions.
+
+Suggested visual direction:
+
+- Deep navy or charcoal navigation.
+- White or soft neutral content surfaces.
+- Blue or indigo primary accent.
+- Teal or green success indicators.
+- Amber warning indicators.
+- Red error indicators.
+
+Use colours consistently and do not overuse gradients.
+
+The application must be responsive on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Avoid:
+
+- Overcrowded dashboards.
+- Excessive animations.
+- Unnecessary decorative elements.
+- Tiny text.
+- Inconsistent buttons.
+- Fake statistics.
+- Broken charts.
+- Empty pages that appear complete.
+- Dead buttons.
+- Placeholder links presented as real resources.
+
+Create a cohesive visual design across all pages.
+
+---
+
+# PHASE 10 — TECHNICAL ARCHITECTURE
+
+First inspect the existing technology stack.
+
+Preserve it where it is functional.
+
+If the current project has no suitable architecture, use the following as a recommended stack:
+
+Backend:
+- Python.
+- FastAPI.
+- Pydantic.
+- Pandas.
+- NumPy.
+- spaCy.
+- NetworkX.
+- Scikit-learn.
+- SQLAlchemy.
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- A consistent component library.
+- Recharts or an equivalent chart library.
+- React Flow or an equivalent graph visualisation library.
+
+Database:
+- SQLite for a local academic demonstration if appropriate.
+- PostgreSQL for a production-style deployment if supported.
+
+Authentication:
+- Secure password hashing.
+- Session or token-based authentication.
+- Server-side role-based access control.
+- Protected routes.
+- Secure password reset.
+
+Use a clean modular folder structure.
+
+Separate:
+
+- Authentication.
+- Users.
+- Learner profiles.
+- Skill catalogue.
+- NLP extraction.
+- Dependency graph.
+- Assessment.
+- Skill gap analysis.
+- Learning path generation.
+- Course recommendations.
+- Progress tracking.
+- Reporting.
+- Project assistant.
+- Dataset management.
+
+Create documented API endpoints for the major workflows.
+
+Use consistent database IDs and data contracts between modules.
+
+Do not duplicate the same skill catalogue in different modules.
+
+Create a shared integration layer so that:
+
+Member 1 output → Member 2 input → Member 3 input → Final roadmap.
+
+If existing modules use different column names or identifiers, create explicit mappings and document them.
+
+---
+
+# PHASE 11 — DATABASE DESIGN
+
+Design a suitable database schema.
+
+Include appropriate entities such as:
+
+- Users.
+- Roles.
+- Learner profiles.
+- Skills.
+- Occupations.
+- Occupation-skill mappings.
+- Skill relationships.
+- Assessment questions.
+- Assessment attempts.
+- Learner skill proficiency.
+- Skill gap records.
+- Courses.
+- Course-skill mappings.
+- Learning paths.
+- Learning path steps.
+- Learning progress.
+- Notifications.
+- Activity logs.
+- Project knowledge documents.
+
+Use proper primary keys, foreign keys, validation and timestamps.
+
+Do not create unnecessary duplicate records.
+
+Protect user data and enforce access permissions.
+
+---
+
+# PHASE 12 — API AND INTEGRATION
+
+Create APIs appropriate to the existing backend.
+
+At minimum, plan endpoints for:
+
+Authentication:
+- Register.
+- Login.
+- Logout.
+- Current user.
+- Password reset.
+
+Learner:
+- Create profile.
+- Read profile.
+- Update profile.
+
+Skills:
+- List skills.
+- Search skills.
+- Skill details.
+- Extract skills from text.
+- View dependency graph.
+- Validate graph.
+
+Assessment:
+- Get questions.
+- Submit assessment.
+- Get assessment history.
+
+Skill gaps:
+- Generate gap report.
+- Get learner skill gaps.
+
+Learning paths:
+- Generate roadmap.
+- Get roadmap.
+- Update roadmap progress.
+- Recalculate roadmap.
+
+Resources:
+- Search courses.
+- Recommend courses.
+- Get resource details.
+
+Professor:
+- Project overview.
+- Module status.
+- Dataset information.
+- Algorithm documentation.
+- Evaluation results.
+- Project assistant questions.
+
+Use request validation, consistent error responses and suitable HTTP status codes.
+
+Document the API endpoints.
+
+---
+
+# PHASE 13 — SECURITY, RELIABILITY AND DATA QUALITY
+
+Implement:
+
+- Password hashing.
+- Input validation.
+- Authentication checks.
+- Role-based authorisation.
+- Safe file uploads.
+- File type and size validation.
+- Protection against common web vulnerabilities.
+- Secure secret management.
+- Environment variable configuration.
+- Appropriate error handling.
+- Database integrity.
+- Logging.
+- Backup guidance.
+- Privacy-conscious data handling.
+
+Never put passwords, API keys or secret tokens in frontend source code.
+
+Do not expose private project files to ordinary users.
+
+Do not execute arbitrary uploaded code.
+
+Do not trust user-uploaded datasets without validation.
+
+---
+
+# PHASE 14 — TESTING AND VALIDATION
+
+Do not finish after creating the UI.
+
+Test the complete application.
+
+Include:
+
+1. Authentication tests.
+2. Registration tests.
+3. Role permission tests.
+4. Learner profile tests.
+5. NLP extraction tests.
+6. Skill matching tests.
+7. Dependency graph tests.
+8. Cycle detection tests.
+9. Skill proficiency tests.
+10. Skill gap tests.
+11. Topological sorting tests.
+12. Learning path generation tests.
+13. Course recommendation tests.
+14. Database integration tests.
+15. API tests.
+16. Frontend component tests.
+17. End-to-end workflow tests.
+18. Responsive layout checks.
+
+Test realistic scenarios:
+
+Scenario A:
+A new learner registers, creates a profile, chooses a career and completes an assessment.
+
+Scenario B:
+A learner has some existing skills and needs to identify missing skills.
+
+Scenario C:
+A learner has a prerequisite skill gap. The generated path must account for the prerequisite.
+
+Scenario D:
+A learner improves proficiency and regenerates the learning roadmap.
+
+Scenario E:
+A professor logs in and explores all three modules.
+
+Scenario F:
+A professor asks the Project Assistant a question about the actual code or dataset.
+
+Scenario G:
+The dependency graph contains a cycle or incomplete relationships.
+
+Scenario H:
+A user attempts to access a page outside their permissions.
+
+Fix errors discovered during testing.
+
+Do not report tests as passed unless they have actually been executed and passed.
+
+---
+
+# PHASE 15 — FINAL DELIVERY REQUIREMENTS
+
+The final application must include:
+
+1. Professional login page as the first page.
+2. Secure registration and authentication.
+3. Student dashboard.
+4. Professor dashboard.
+5. Admin dashboard.
+6. Learner profile management.
+7. Skill assessment.
+8. Member 1 skill extraction module.
+9. Skill explorer.
+10. Interactive dependency graph.
+11. Member 2 skill gap analysis.
+12. Member 3 learning path generator.
+13. Course recommendation module.
+14. Personalised learning roadmap.
+15. Learning progress tracker.
+16. Project Assistant.
+17. Dataset explorer.
+18. Algorithm explanation centre.
+19. Testing and evaluation centre.
+20. Downloadable reports.
+21. Responsive and professional UI/UX.
+22. Proper backend and database integration.
+23. Complete setup instructions.
+24. Clear documentation.
+25. Automated tests.
+
+Create:
+
+- README.md.
+- Architecture documentation.
+- Database documentation.
+- API documentation.
+- Environment variable example file.
+- Installation instructions.
+- Run instructions.
+- Testing instructions.
+- Known limitations document.
+- Module integration documentation.
+
+Provide a final implementation report containing:
+
+- Features completed.
+- Features partially completed.
+- Features still pending.
+- Files created.
+- Files modified.
+- Dependencies installed.
+- Database setup status.
+- APIs implemented.
+- Tests actually executed.
+- Test results.
+- How to start the application.
+- Any external API keys or configuration still required.
+
+---
+
+# DEVELOPMENT RULES — MUST FOLLOW
+
+1. Do not replace existing working Member 1, Member 2 or Member 3 code without a documented reason.
+2. Do not assume all modules are complete.
+3. Do not create fake dataset results.
+4. Do not create fake graph relationships.
+5. Do not invent course information or URLs.
+6. Do not fabricate test results.
+7. Do not use static frontend values when real backend data is available.
+8. Do not create nonfunctional buttons.
+9. Do not leave important navigation links broken.
+10. Do not claim an AI feature is working when its model or API is not configured.
+11. Use real data wherever available.
+12. Label demonstration data clearly.
+13. Explain missing data and limitations.
+14. Preserve existing project files.
+15. Keep the architecture modular and maintainable.
+16. Use reusable frontend components.
+17. Maintain consistent data formats across all three modules.
+18. Validate the entire workflow, not just individual pages.
+19. Make the interface easy for a professor to understand and evaluate.
+20. Prioritise correctness, explainability, security and functionality over decorative design.
+
+# IMPLEMENTATION ORDER
+
+Follow this order:
+
+Step 1: Inspect existing files and prepare the implementation audit.
+
+Step 2: Identify the current framework and preserve working code.
+
+Step 3: Design the shared architecture and data contracts.
+
+Step 4: Set up authentication, database and role permissions.
+
+Step 5: Build the professional login, registration and profile setup pages.
+
+Step 6: Integrate Member 1.
+
+Step 7: Integrate Member 2.
+
+Step 8: Integrate Member 3.
+
+Step 9: Connect all three modules through the backend.
+
+Step 10: Build the student dashboard and professor dashboard.
+
+Step 11: Build the graph, analytics and roadmap visualisations.
+
+Step 12: Build the grounded Project Assistant.
+
+Step 13: Implement reporting, progress tracking and notifications.
+
+Step 14: Test the entire application and fix errors.
+
+Step 15: Prepare final documentation and the implementation report.
+
+Do not stop after generating a plan or a set of UI mockups. Implement the application using the available project files and tools. If the workspace or platform cannot support a particular feature, explain the limitation and implement the best supported alternative.
+
+**FINAL GOAL:**
+
+Deliver a complete, professional, advanced and fully integrated AI Skill Dependency & Personalised Learning Path Generator that demonstrates the actual technical contributions of all three members, provides a personalised learning experience for students, and gives professors a clear way to inspect, test and understand the entire project.

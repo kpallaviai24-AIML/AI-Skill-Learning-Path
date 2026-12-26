@@ -1,0 +1,338 @@
+[
+  {
+    "id": "aud_2b4b347e",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T05:19:31.515Z"
+  },
+  {
+    "id": "aud_3c1b9976",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T05:19:31.511Z"
+  },
+  {
+    "id": "aud_f9218ead",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798262371256",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T05:19:31.256Z"
+  },
+  {
+    "id": "aud_82a04b1f",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T05:00:08.938Z"
+  },
+  {
+    "id": "aud_fc2ea33a",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T05:00:08.930Z"
+  },
+  {
+    "id": "aud_a4948683",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798261208580",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T05:00:08.581Z"
+  },
+  {
+    "id": "aud_0b18902f",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T04:59:38.506Z"
+  },
+  {
+    "id": "aud_1589c5a6",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T04:59:38.501Z"
+  },
+  {
+    "id": "aud_9017ac6f",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798261178273",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T04:59:38.274Z"
+  },
+  {
+    "id": "aud_99d632e1",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T04:59:08.181Z"
+  },
+  {
+    "id": "aud_bf05914b",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T04:59:08.175Z"
+  },
+  {
+    "id": "aud_8f9afb4d",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798261147907",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T04:59:07.908Z"
+  },
+  {
+    "id": "aud_d5e0f29e",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T04:58:10.861Z"
+  },
+  {
+    "id": "aud_e17dc2d2",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T04:58:10.857Z"
+  },
+  {
+    "id": "aud_0b782982",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798261090606",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T04:58:10.607Z"
+  },
+  {
+    "id": "aud_6d90f300",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T04:57:23.217Z"
+  },
+  {
+    "id": "aud_dfd30c49",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T04:57:23.213Z"
+  },
+  {
+    "id": "aud_ac398942",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798261042943",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T04:57:22.944Z"
+  },
+  {
+    "id": "aud_a2731603",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T04:35:07.854Z"
+  },
+  {
+    "id": "aud_ad35ec6e",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T04:35:07.850Z"
+  },
+  {
+    "id": "aud_7ff0c8b9",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798259707619",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T04:35:07.619Z"
+  },
+  {
+    "id": "aud_ef1432a4",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Created Career Template",
+    "resourceType": "career",
+    "resourceId": "career_mlops_test",
+    "updatedValue": {
+      "title": "MLOps Platform Engineer",
+      "skillsCount": 2
+    },
+    "timestamp": "2026-12-26T04:34:12.946Z"
+  },
+  {
+    "id": "aud_dab9b0a6",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Skill",
+    "resourceType": "skill",
+    "resourceId": "ml_test_feature_store",
+    "updatedValue": {
+      "name": "Feature Store Engineering",
+      "domain": "AI & Machine Learning"
+    },
+    "timestamp": "2026-12-26T04:34:12.943Z"
+  },
+  {
+    "id": "aud_98c77d82",
+    "actorUserId": "user_demo_admin",
+    "actorName": "System Administrator",
+    "actorRole": "admin",
+    "action": "Added Course Resource",
+    "resourceType": "course",
+    "resourceId": "crs_admin_1798259652718",
+    "updatedValue": {
+      "title": "API Verified Centrifugal Pump Reliability",
+      "provider": "Reliability Engineering OpenCourse"
+    },
+    "timestamp": "2026-12-26T04:34:12.719Z"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "AI Skill Dependency & Personalised Learning Path Generator",
+  "description": "Full-stack skill knowledge base, NLP skill extraction, directed dependency graph analysis, learner profiling, weighted skill gap analysis, and prerequisite-aware learning path generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

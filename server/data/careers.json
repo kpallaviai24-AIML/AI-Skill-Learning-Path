@@ -1,0 +1,188 @@
+[
+  {
+    "id": "career_rotating_maint_tech",
+    "title": "Rotating Equipment Maintenance Technician",
+    "domain": "Rotating Equipment Maintenance",
+    "level": "Technician / Associate",
+    "industry": "Industrial Manufacturing & Energy",
+    "description": "Inspects, diagnoses, and performs preventive and corrective maintenance on industrial centrifugal pumps, compressors, fans, and rotating drives.",
+    "requiredSkills": [
+      { "skillId": "rem_safety_loto", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "rem_equip_id", "requiredLevel": 4, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "rem_parts_ops", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "rem_abnormal_perf", "requiredLevel": 3, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "rem_troubleshooting", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "rem_maintenance", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" }
+    ]
+  },
+  {
+    "id": "career_reliability_specialist",
+    "title": "Rotating Machinery Reliability & Diagnostics Specialist",
+    "domain": "Rotating Equipment Maintenance",
+    "level": "Senior Specialist",
+    "industry": "Process Plants & Power Generation",
+    "description": "Leads root-cause failure analysis, vibration diagnostics, precision alignment, and reliability improvement programs across critical plant rotating assets.",
+    "requiredSkills": [
+      { "skillId": "rem_equip_id", "requiredLevel": 4, "weight": 0.75, "requirementType": "required" },
+      { "skillId": "rem_parts_ops", "requiredLevel": 5, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "rem_abnormal_perf", "requiredLevel": 5, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "rem_troubleshooting", "requiredLevel": 5, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "rem_vibration_basics", "requiredLevel": 4, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "rem_laser_alignment", "requiredLevel": 4, "weight": 0.85, "requirementType": "recommended" },
+      { "skillId": "rem_maintenance", "requiredLevel": 4, "weight": 0.8, "requirementType": "recommended" }
+    ]
+  },
+  {
+    "id": "career_predictive_analytics",
+    "title": "Predictive Maintenance & Industrial Analytics Engineer",
+    "domain": "Predictive Maintenance & Analytics",
+    "level": "Engineer",
+    "industry": "Industrial IoT & Smart Manufacturing",
+    "description": "Builds sensor telemetry pipelines, FFT signal-processing workflows, anomaly detection models, and RUL forecasting systems for rotating industrial equipment.",
+    "requiredSkills": [
+      { "skillId": "rem_equip_id", "requiredLevel": 3, "weight": 0.65, "requirementType": "recommended" },
+      { "skillId": "rem_abnormal_perf", "requiredLevel": 3, "weight": 0.75, "requirementType": "required" },
+      { "skillId": "pda_sensor_data", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "pda_signal_proc", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "pda_anomaly_ml", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "pda_rul_forecast", "requiredLevel": 4, "weight": 0.9, "requirementType": "recommended" }
+    ]
+  },
+  {
+    "id": "career_ml_engineer",
+    "title": "Machine Learning Engineer",
+    "domain": "AI & Machine Learning",
+    "level": "Engineer / Mid-Level",
+    "industry": "Technology & Applied AI",
+    "description": "Designs, validates, and deploys production machine learning and deep learning systems backed by strong Python engineering, mathematics, statistics, and MLOps practices.",
+    "requiredSkills": [
+      { "skillId": "ml_python", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "ml_math_calculus", "requiredLevel": 3, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "ml_linear_algebra", "requiredLevel": 3, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "ml_stats_prob", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "ml_numpy_pandas", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_data_viz", "requiredLevel": 3, "weight": 0.65, "requirementType": "recommended" },
+      { "skillId": "ml_sql_db", "requiredLevel": 3, "weight": 0.75, "requirementType": "recommended" },
+      { "skillId": "ml_fundamentals", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "ml_feature_eval", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "ml_deep_learning", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_mlops_deploy", "requiredLevel": 3, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "ml_oop_dsa_git", "requiredLevel": 3, "weight": 0.7, "requirementType": "optional" }
+    ]
+  },
+  {
+    "id": "career_data_scientist",
+    "title": "Data Scientist",
+    "domain": "Data & Analytics",
+    "level": "Analyst / Scientist",
+    "industry": "Product, Finance & Enterprise Analytics",
+    "description": "Turns noisy organizational datasets into rigorous statistical experiments, visual narratives, and predictive ML models to guide product and business decisions.",
+    "requiredSkills": [
+      { "skillId": "ml_python", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "ml_stats_prob", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "ml_sql_db", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_numpy_pandas", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_data_cleaning_eda", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "ml_data_viz", "requiredLevel": 4, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "ml_fundamentals", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_feature_eval", "requiredLevel": 3, "weight": 0.8, "requirementType": "recommended" }
+    ]
+  },
+  {
+    "id": "career_data_analyst",
+    "title": "Data Analyst",
+    "domain": "Data & Analytics",
+    "level": "Associate / Analyst",
+    "industry": "Business Operations & Analytics",
+    "description": "Queries relational warehouses with SQL, cleans operational datasets, builds statistical summaries, and delivers clear BI dashboards for decision-makers.",
+    "requiredSkills": [
+      { "skillId": "ml_sql_db", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "ml_stats_prob", "requiredLevel": 3, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "ml_data_cleaning_eda", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "ml_data_viz", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "ml_numpy_pandas", "requiredLevel": 3, "weight": 0.8, "requirementType": "recommended" },
+      { "skillId": "ml_python", "requiredLevel": 3, "weight": 0.7, "requirementType": "optional" }
+    ]
+  },
+  {
+    "id": "career_software_engineer",
+    "title": "Software Engineer",
+    "domain": "Software & Web Engineering",
+    "level": "Engineer",
+    "industry": "Software Platforms & Cloud Products",
+    "description": "Designs reliable backend APIs, efficient algorithms, relational persistence layers, and automated testing/CI/CD workflows across production software systems.",
+    "requiredSkills": [
+      { "skillId": "ml_python", "requiredLevel": 3, "weight": 0.8, "requirementType": "recommended" },
+      { "skillId": "ml_oop_dsa_git", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "ml_sql_db", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "swe_backend_apis", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "swe_testing_cicd", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "cloud_linux_docker", "requiredLevel": 3, "weight": 0.75, "requirementType": "recommended" }
+    ]
+  },
+  {
+    "id": "career_web_developer",
+    "title": "Web Developer (Full-Stack)",
+    "domain": "Software & Web Engineering",
+    "level": "Developer",
+    "industry": "Digital Products & Web SaaS",
+    "description": "Builds accessible, responsive frontend interfaces with TypeScript/React alongside secure backend APIs, database schemas, and CI/CD deployment pipelines.",
+    "requiredSkills": [
+      { "skillId": "swe_html_css_js", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "swe_frontend_react", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "swe_backend_apis", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_sql_db", "requiredLevel": 3, "weight": 0.8, "requirementType": "required" },
+      { "skillId": "swe_testing_cicd", "requiredLevel": 3, "weight": 0.75, "requirementType": "recommended" },
+      { "skillId": "cloud_linux_docker", "requiredLevel": 3, "weight": 0.7, "requirementType": "optional" }
+    ]
+  },
+  {
+    "id": "career_ai_engineer",
+    "title": "AI Engineer",
+    "domain": "AI & Machine Learning",
+    "level": "Engineer",
+    "industry": "Applied Generative AI & Agents",
+    "description": "Engineers end-to-end AI applications combining Python backend APIs, deep learning foundations, RAG/LLM pipelines, rigorous evaluation, and cloud deployment.",
+    "requiredSkills": [
+      { "skillId": "ml_python", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "ml_linear_algebra", "requiredLevel": 3, "weight": 0.75, "requirementType": "recommended" },
+      { "skillId": "ml_stats_prob", "requiredLevel": 3, "weight": 0.8, "requirementType": "required" },
+      { "skillId": "ml_fundamentals", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_deep_learning", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "ml_llm_genai", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "swe_backend_apis", "requiredLevel": 3, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "ml_mlops_deploy", "requiredLevel": 3, "weight": 0.85, "requirementType": "recommended" }
+    ]
+  },
+  {
+    "id": "career_cybersecurity_analyst",
+    "title": "Cybersecurity Analyst",
+    "domain": "Cloud & Cybersecurity",
+    "level": "Analyst",
+    "industry": "Enterprise Security & SOC Operations",
+    "description": "Monitors security telemetry, investigates network anomalies, hardens API authentication and OWASP attack surfaces, and coordinates incident response.",
+    "requiredSkills": [
+      { "skillId": "cloud_linux_docker", "requiredLevel": 4, "weight": 0.9, "requirementType": "required" },
+      { "skillId": "sec_network_auth", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "swe_backend_apis", "requiredLevel": 3, "weight": 0.8, "requirementType": "required" },
+      { "skillId": "ml_python", "requiredLevel": 3, "weight": 0.75, "requirementType": "recommended" },
+      { "skillId": "ml_sql_db", "requiredLevel": 3, "weight": 0.7, "requirementType": "optional" }
+    ]
+  },
+  {
+    "id": "career_cloud_engineer",
+    "title": "Cloud Engineer",
+    "domain": "Cloud & Cybersecurity",
+    "level": "Engineer",
+    "industry": "Cloud Infrastructure & DevOps",
+    "description": "Automates Linux container platforms, CI/CD release gates, scalable backend networking, and cloud security posture across multi-environment deployments.",
+    "requiredSkills": [
+      { "skillId": "cloud_linux_docker", "requiredLevel": 4, "weight": 1.0, "requirementType": "required" },
+      { "skillId": "swe_testing_cicd", "requiredLevel": 4, "weight": 0.95, "requirementType": "required" },
+      { "skillId": "swe_backend_apis", "requiredLevel": 3, "weight": 0.8, "requirementType": "required" },
+      { "skillId": "sec_network_auth", "requiredLevel": 3, "weight": 0.85, "requirementType": "required" },
+      { "skillId": "ml_python", "requiredLevel": 3, "weight": 0.75, "requirementType": "recommended" },
+      { "skillId": "ml_sql_db", "requiredLevel": 3, "weight": 0.7, "requirementType": "optional" }
+    ]
+  }
+]

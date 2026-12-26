@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Automatic Dark Mode parity for migrated card surfaces */
+.dark main .bg-white,
+.dark aside.bg-white,
+.dark header.bg-white {
+  background-color: #0f172a;
+}
+
+.dark main .bg-slate-50,
+.dark main .bg-slate-100 {
+  background-color: #1e293b;
+}
+
+.dark main .border-slate-200,
+.dark main .border-slate-100,
+.dark main .border-slate-300,
+.dark main .divide-slate-100 > :not(:last-child),
+.dark main .divide-slate-200 > :not(:last-child) {
+  border-color: #334155;
+}
+
+.dark main .text-slate-900,
+.dark main .text-slate-800 {
+  color: #f8fafc;
+}
+
+.dark main .text-slate-700,
+.dark main .text-slate-600 {
+  color: #cbd5e1;
+}
+
+.dark main .text-slate-500 {
+  color: #94a3b8;
+}
+
+.dark main input,
+.dark main select,
+.dark main textarea {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #475569;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  aside, header, .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+}

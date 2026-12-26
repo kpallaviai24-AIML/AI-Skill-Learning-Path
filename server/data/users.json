@@ -1,0 +1,47 @@
+[
+  {
+    "id": "user_demo_1",
+    "email": "demo.student@academic.local",
+    "displayName": "Aarav Sharma",
+    "role": "student",
+    "educationLevel": "Diploma in Mechanical Engineering",
+    "department": "Mechanical Engineering",
+    "institution": "Academic Demonstration Institute",
+    "passwordHash": "",
+    "learnerId": "learner_demo_1",
+    "isDemo": true,
+    "createdAt": "2026-11-28T10:00:00.000Z",
+    "lastLoginAt": "2026-12-26T05:19:31.656Z",
+    "lastActiveAt": "2026-12-26T05:19:31.656Z"
+  },
+  {
+    "id": "user_demo_prof",
+    "email": "demo.professor@academic.local",
+    "displayName": "Prof. Meera Krishnan",
+    "role": "professor",
+    "educationLevel": "Ph.D. Mechanical & Reliability Engineering",
+    "department": "AI/ML & Industrial Engineering",
+    "institution": "Academic Demonstration Institute",
+    "passwordHash": "",
+    "learnerId": "learner_demo_1",
+    "isDemo": true,
+    "createdAt": "2026-11-28T10:00:00.000Z",
+    "lastLoginAt": "2026-12-26T05:19:31.157Z",
+    "lastActiveAt": "2026-12-26T05:19:31.157Z"
+  },
+  {
+    "id": "user_demo_admin",
+    "email": "demo.admin@academic.local",
+    "displayName": "System Administrator",
+    "role": "admin",
+    "educationLevel": "System Operations",
+    "department": "Platform Governance",
+    "institution": "Academic Demonstration Institute",
+    "passwordHash": "",
+    "learnerId": "learner_demo_1",
+    "isDemo": true,
+    "createdAt": "2026-11-28T10:00:00.000Z",
+    "lastLoginAt": "2026-12-26T05:19:31.494Z",
+    "lastActiveAt": "2026-12-26T05:19:31.494Z"
+  }
+]

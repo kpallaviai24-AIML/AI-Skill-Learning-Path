@@ -1,0 +1,848 @@
+{
+  "dailyChallenge": {
+    "id": "daily_centrifugal_pump_parts",
+    "title": "Identify the main components of a centrifugal pump",
+    "difficulty": "INTERMEDIATE",
+    "xpReward": 100,
+    "skillId": "rem_parts_ops",
+    "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist", "career_predictive_analytics"],
+    "domain": "Rotating Equipment Maintenance",
+    "description": "Diagnose internal centrifugal pump components and seal/bearing assembly roles in this quick 3-step engineering check.",
+    "questions": [
+      {
+        "id": "dc_q1",
+        "prompt": "Which rotating component imparts kinetic velocity to the entering suction fluid before the volute converts it to pressure?",
+        "options": [
+          "Stuffing box lantern ring",
+          "Impeller",
+          "Coupling spacer",
+          "Deflector slinger"
+        ],
+        "correctIndex": 1,
+        "explanation": "The impeller blades accelerate fluid radially outward, supplying velocity energy that the stationary volute casing converts into discharge head."
+      },
+      {
+        "id": "dc_q2",
+        "prompt": "Which stationary close-clearance ring limits high-pressure discharge fluid from leaking back into the suction eye?",
+        "options": [
+          "Casing wear ring",
+          "Shaft keyway",
+          "Oil sight glass",
+          "Bearing housing breather"
+        ],
+        "correctIndex": 0,
+        "explanation": "Casing and impeller wear rings form a narrow sacrificial annular gap that curbs internal hydraulic recirculation."
+      },
+      {
+        "id": "dc_q3",
+        "prompt": "What assembly prevents pumped process liquid from escaping along the rotating shaft where it exits the casing?",
+        "options": [
+          "Baseplate anchor bolt",
+          "Mechanical seal",
+          "Discharge check valve",
+          "Suction strainer basket"
+        ],
+        "correctIndex": 1,
+        "explanation": "A mechanical seal creates a precision lapped interface between rotating and stationary faces to contain process fluid safely."
+      }
+    ]
+  },
+  "dailyChallenges": [
+    {
+      "id": "daily_centrifugal_pump_parts",
+      "title": "Identify the main components of a centrifugal pump",
+      "difficulty": "INTERMEDIATE",
+      "xpReward": 100,
+      "skillId": "rem_parts_ops",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist", "career_predictive_analytics"],
+      "domain": "Rotating Equipment Maintenance",
+      "description": "Diagnose internal centrifugal pump components and seal/bearing assembly roles in this quick 3-step engineering check.",
+      "questions": [
+        {
+          "id": "dc_q1",
+          "prompt": "Which rotating component imparts kinetic velocity to the entering suction fluid before the volute converts it to pressure?",
+          "options": ["Stuffing box lantern ring", "Impeller", "Coupling spacer", "Deflector slinger"],
+          "correctIndex": 1,
+          "explanation": "The impeller blades accelerate fluid radially outward, supplying velocity energy that the stationary volute casing converts into discharge head."
+        },
+        {
+          "id": "dc_q2",
+          "prompt": "Which stationary close-clearance ring limits high-pressure discharge fluid from leaking back into the suction eye?",
+          "options": ["Casing wear ring", "Shaft keyway", "Oil sight glass", "Bearing housing breather"],
+          "correctIndex": 0,
+          "explanation": "Casing and impeller wear rings form a narrow sacrificial annular gap that curbs internal hydraulic recirculation."
+        },
+        {
+          "id": "dc_q3",
+          "prompt": "What assembly prevents pumped process liquid from escaping along the rotating shaft where it exits the casing?",
+          "options": ["Baseplate anchor bolt", "Mechanical seal", "Discharge check valve", "Suction strainer basket"],
+          "correctIndex": 1,
+          "explanation": "A mechanical seal creates a precision lapped interface between rotating and stationary faces to contain process fluid safely."
+        }
+      ]
+    },
+    {
+      "id": "daily_ml_pipeline_sanity",
+      "title": "ML Pipeline Leakage, Matrix Shapes & Evaluation Check",
+      "difficulty": "INTERMEDIATE",
+      "xpReward": 100,
+      "skillId": "ml_fundamentals",
+      "targetCareerIds": ["career_ml_engineer", "career_data_scientist", "career_ai_engineer"],
+      "domain": "AI & Machine Learning",
+      "description": "Spot data leakage, verify matrix dimensions, and pick the right metric for imbalanced ML models in 3 quick engineering checks.",
+      "questions": [
+        {
+          "id": "dc_ml_q1",
+          "prompt": "When scaling numerical features with StandardScaler before cross-validation, when must fit() be called?",
+          "options": [
+            "Once on the entire dataset before splitting",
+            "Inside each fold on the training partition only, then transform() on validation/test",
+            "Only on the test set",
+            "On target labels y instead of features X"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fitting scalers inside each fold on training data only prevents validation/test distribution leakage."
+        },
+        {
+          "id": "dc_ml_q2",
+          "prompt": "For a mini-batch of 32 samples with 128 features passed through a dense layer W of shape (128, 64), what is the output activation shape?",
+          "options": ["(128, 32)", "(32, 64)", "(64, 128)", "(32, 128)"],
+          "correctIndex": 1,
+          "explanation": "(32 x 128) @ (128 x 64) produces (32 x 64)."
+        },
+        {
+          "id": "dc_ml_q3",
+          "prompt": "In a binary fraud classifier where 99.5% of cases are non-fraud, which metric avoids misleadingly high scores from predicting only the majority class?",
+          "options": ["Raw Accuracy", "Precision-Recall AUC / F1", "R-squared", "Mean Absolute Error"],
+          "correctIndex": 1,
+          "explanation": "Precision, Recall, F1, and PR-AUC evaluate detection quality on the rare positive class."
+        }
+      ]
+    },
+    {
+      "id": "daily_data_sql_eda",
+      "title": "SQL Aggregation & Exploratory Data Analysis Challenge",
+      "difficulty": "INTERMEDIATE",
+      "xpReward": 100,
+      "skillId": "ml_sql_db",
+      "targetCareerIds": ["career_data_analyst"],
+      "domain": "Data & Analytics",
+      "description": "Test SQL window logic, GROUP BY filtering, and exploratory distribution analysis.",
+      "questions": [
+        {
+          "id": "dc_da_q1",
+          "prompt": "Which SQL clause filters groups AFTER COUNT(*) or SUM() aggregations are computed?",
+          "options": ["WHERE", "HAVING", "ORDER BY", "DISTINCT"],
+          "correctIndex": 1,
+          "explanation": "HAVING evaluates aggregate predicates after GROUP BY."
+        },
+        {
+          "id": "dc_da_q2",
+          "prompt": "Why does a window function (SUM(sales) OVER (PARTITION BY region)) differ from GROUP BY?",
+          "options": [
+            "It preserves every individual row while appending the group-level calculation",
+            "It deletes duplicate primary keys",
+            "It disables sorting",
+            "It only works on boolean columns"
+          ],
+          "correctIndex": 0,
+          "explanation": "Window functions compute aggregates across partitions without collapsing rows."
+        },
+        {
+          "id": "dc_da_q3",
+          "prompt": "When income data has extreme high-end outliers, which measure of center is more robust than the arithmetic mean?",
+          "options": ["Median", "Range", "Maximum", "Sum"],
+          "correctIndex": 0,
+          "explanation": "The median is resistant to extreme skewed outliers."
+        }
+      ]
+    },
+    {
+      "id": "daily_swe_api_security",
+      "title": "Full-Stack API Contracts, RBAC & CI Verification",
+      "difficulty": "INTERMEDIATE",
+      "xpReward": 100,
+      "skillId": "swe_backend_apis",
+      "targetCareerIds": ["career_software_engineer", "career_web_developer", "career_cloud_engineer", "career_cybersecurity_analyst"],
+      "domain": "Software & Web Engineering",
+      "description": "Validate HTTP auth status codes, React key stability, and salted password KDFs in 3 quick checks.",
+      "questions": [
+        {
+          "id": "dc_swe_q1",
+          "prompt": "A logged-in student sends a valid bearer token to an Admin-only endpoint. Which HTTP status code should the server return?",
+          "options": ["200 OK", "401 Unauthorized", "403 Forbidden", "302 Found"],
+          "correctIndex": 2,
+          "explanation": "403 Forbidden signifies authenticated identity lacking the required role authorization."
+        },
+        {
+          "id": "dc_swe_q2",
+          "prompt": "Why should React list components avoid using array indices as keys when items can be reordered or deleted?",
+          "options": [
+            "Index keys can attach stale component state to the wrong item after reordering",
+            "Array indices throw TypeScript syntax errors",
+            "React removes CSS styles on indexed items",
+            "Keys are only allowed on <button> tags"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stable unique item IDs keep component state bound to the right entity during reconciliation."
+        },
+        {
+          "id": "dc_swe_q3",
+          "prompt": "What protects stored user passwords against rainbow tables and high-speed GPU guessing?",
+          "options": [
+            "Base64 encoding",
+            "Per-user random salt with a slow KDF like scrypt or Argon2",
+            "Plain MD5 hex digests",
+            "Client-side localStorage caching"
+          ],
+          "correctIndex": 1,
+          "explanation": "Random salts + slow/memory-hard KDFs prevent precomputed table lookups and slow down brute force."
+        }
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs_rem_fundamentals",
+      "linkedCourseResourceId": "crs_02",
+      "title": "Rotating Equipment Maintenance Fundamentals",
+      "code": "REM-101",
+      "instructor": "Prof. Meera Krishnan",
+      "category": "Rotating Equipment Maintenance",
+      "domain": "Rotating Equipment Maintenance",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "difficulty": "Beginner",
+      "description": "Core industrial foundation covering energy isolation (LOTO), pump/compressor classification, internal components, and safe inspection walkdowns.",
+      "skillsCovered": ["rem_safety_loto", "rem_equip_id", "rem_parts_ops"],
+      "modules": [
+        {
+          "id": "mod_rem_1",
+          "title": "Module 1 · Energy Isolation & Equipment Classification",
+          "lessons": [
+            {
+              "id": "les_rem_1_1",
+              "title": "Lockout/Tagout & Zero-Energy Verification",
+              "durationMinutes": 18,
+              "skillId": "rem_safety_loto",
+              "xpReward": 25,
+              "summary": "Step-by-step electrical breaker isolation, valve blinding, hydraulic bleed verification, and try-start testing on rotating drives.",
+              "keyPoints": [
+                "Always verify zero stored energy with a physical try-start test after applying personal locks.",
+                "Drain trapped pressure from volute casings before loosening flange or seal gland fasteners.",
+                "Inspect coupling guards and grounding straps before returning equipment to service."
+              ],
+              "checkQuestion": "What must be performed immediately after locking out a pump breaker and bleeding line pressure?",
+              "checkOptions": [
+                "Try-start verification to prove zero energy",
+                "Remove coupling guard immediately",
+                "Open discharge valve fully"
+              ],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_rem_1_2",
+              "title": "Centrifugal vs Positive-Displacement Machinery",
+              "durationMinutes": 22,
+              "skillId": "rem_equip_id",
+              "xpReward": 25,
+              "summary": "Classifying dynamic centrifugal pumps, axial/centrifugal compressors, reciprocating plunger pumps, and industrial gearboxes.",
+              "keyPoints": [
+                "Centrifugal machines impart velocity via an impeller and convert it to pressure in a volute or diffuser.",
+                "Positive-displacement pumps trap fixed volumes and deliver nearly constant flow against varying head.",
+                "Never throttle or deadhead a positive-displacement pump without a relief valve."
+              ],
+              "checkQuestion": "Which machine generates head primarily via kinetic velocity conversion rather than trapping fixed fluid cavities?",
+              "checkOptions": [
+                "Centrifugal pump",
+                "Reciprocating plunger pump",
+                "Rotary gear pump"
+              ],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_rem_1_3",
+              "title": "Reading Equipment Nameplates & P&ID Tags",
+              "durationMinutes": 20,
+              "skillId": "rem_equip_id",
+              "xpReward": 25,
+              "summary": "Extracting rated flow, Total Dynamic Head (TDH), Best Efficiency Point (BEP), RPM, and P&ID tag conventions.",
+              "keyPoints": [
+                "BEP indicates the flow/head intersection with peak hydraulic efficiency and lowest radial shaft deflection.",
+                "Nameplate RPM and frame designation anchor vibration order calculations (1x, 2x, vane pass).",
+                "P&ID tags connect field asset tags (e.g., P-104A/B) to isolation and relief boundaries."
+              ],
+              "checkQuestion": "Why is operating near the Best Efficiency Point (BEP) critical for pump reliability?",
+              "checkOptions": [
+                "Minimizes radial hydraulic loads, recirculation, and bearing fatigue",
+                "Eliminates the need for shaft alignment",
+                "Doubles motor synchronous speed"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "mod_rem_2",
+          "title": "Module 2 · Internal Sub-Assemblies & Mechanical Seals",
+          "lessons": [
+            {
+              "id": "les_rem_2_1",
+              "title": "Impellers, Volute Casings & Wear Rings",
+              "durationMinutes": 25,
+              "skillId": "rem_parts_ops",
+              "xpReward": 30,
+              "summary": "Understanding open, semi-open, and closed impellers, volute tongue geometry, and sacrificial casing wear rings.",
+              "keyPoints": [
+                "Wear rings control internal recirculation between high-pressure discharge and low-pressure suction.",
+                "Excessive wear ring clearance drops discharge head and efficiency without changing motor speed.",
+                "Radial balance vanes or balance holes mitigate axial thrust on closed impellers."
+              ],
+              "checkQuestion": "What happens when centrifugal pump casing wear rings exceed allowable diametral clearance?",
+              "checkOptions": [
+                "Internal recirculation increases and delivered flow/head drop",
+                "Motor RPM rises above synchronous speed",
+                "Suction pressure climbs above discharge pressure"
+              ],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_rem_2_2",
+              "title": "Mechanical Seals, Bearings & Lubrication Circuits",
+              "durationMinutes": 28,
+              "skillId": "rem_parts_ops",
+              "xpReward": 30,
+              "summary": "Cartridge single/dual mechanical seals, API flush plans, radial deep-groove vs angular-contact thrust bearings, and oil-ring lubrication.",
+              "keyPoints": [
+                "Static compression springs preload seal faces before hydraulic pressure builds.",
+                "Angular-contact ball bearings installed back-to-back carry bidirectional axial thrust loads.",
+                "Over-greasing rolling-element bearings causes churning heat and premature seal blow-out."
+              ],
+              "checkQuestion": "Which bearing arrangement typically carries axial thrust in a horizontal end-suction centrifugal pump?",
+              "checkOptions": [
+                "Duplex angular-contact ball bearings at the thrust end",
+                "Needle roller bearing without axial shoulder",
+                "Sheet-metal coupling sleeve"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crs_diag_troubleshooting",
+      "linkedCourseResourceId": "crs_05",
+      "title": "Abnormal Performance, Diagnostics & Fault Isolation",
+      "code": "REM-204",
+      "instructor": "Eng. Vikram Kulkarni",
+      "category": "Condition Assessment & Diagnostics",
+      "domain": "Rotating Equipment Maintenance",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "difficulty": "Intermediate",
+      "description": "Recognize cavitation, misalignment, bearing distress, and execute structured root-cause troubleshooting and corrective maintenance.",
+      "skillsCovered": ["rem_abnormal_perf", "rem_troubleshooting", "rem_maintenance"],
+      "modules": [
+        {
+          "id": "mod_diag_1",
+          "title": "Module 1 · Abnormal Operating Signatures",
+          "lessons": [
+            {
+              "id": "les_diag_1_1",
+              "title": "Cavitation, NPSHa Margin & Hydraulic Surging",
+              "durationMinutes": 24,
+              "skillId": "rem_abnormal_perf",
+              "xpReward": 30,
+              "summary": "Distinguishing suction cavitation, discharge recirculation, and compressor surge using acoustic, pressure, and vibration clues.",
+              "keyPoints": [
+                "Cavitation sounds like pumping gravel and pits impeller vane inlets near the eye.",
+                "Ensure NPSHa exceeds NPSHr by the plant safety margin to prevent vapor implosion.",
+                "Check clogged suction strainers or hot process fluid vapor pressure spikes first."
+              ],
+              "checkQuestion": "Which acoustic and pressure pattern strongly indicates pump cavitation?",
+              "checkOptions": [
+                "Crackling gravel sound with fluctuating discharge pressure",
+                "Silent operation with elevated oil sight-glass level",
+                "Steady pressure at zero vibration"
+              ],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_diag_1_2",
+              "title": "Vibration & Thermal Clues for Misalignment vs Unbalance",
+              "durationMinutes": 26,
+              "skillId": "rem_abnormal_perf",
+              "xpReward": 30,
+              "summary": "Separating 1x radial rotor unbalance from 1x/2x axial coupling misalignment and soft foot.",
+              "keyPoints": [
+                "Pure mass unbalance shows dominant 1x radial vibration in phase-shifted planes.",
+                "Misalignment generates strong axial 1x/2x vibration and heats coupling elastomers.",
+                "Correct soft foot and pipe strain before final shimming."
+              ],
+              "checkQuestion": "Which symptom points more strongly to shaft misalignment than pure rotor unbalance?",
+              "checkOptions": [
+                "High axial 1x and 2x vibration with coupling heating",
+                "Low suction pressure on start-up",
+                "Slight paint discoloration on baseplate"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "mod_diag_2",
+          "title": "Module 2 · Structured Troubleshooting & Overhaul Execution",
+          "lessons": [
+            {
+              "id": "les_diag_2_1",
+              "title": "Symptom-to-Cause Matrices & Commissioning Checks",
+              "durationMinutes": 28,
+              "skillId": "rem_troubleshooting",
+              "xpReward": 35,
+              "summary": "Systematic isolation of reverse three-phase rotation, blocked discharge, shaft runout, and post-overhaul startup failures.",
+              "keyPoints": [
+                "Reverse rotation delivers low flow/head AND low amp draw while running smoothly.",
+                "Verify shaft total indicated runout (TIR) within 0.05 mm before fitting a cartridge seal.",
+                "Document as-found and as-left clearances in CMMS closeout records."
+              ],
+              "checkQuestion": "A newly wired three-phase pump shows 35% below-curve flow and unusually low motor amps. What check comes first?",
+              "checkOptions": [
+                "Verify motor rotation direction and discharge valve lineup",
+                "Replace the outboard thrust bearing immediately",
+                "Inject extra grease into the bearing housing"
+              ],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_diag_2_2",
+              "title": "Precision Bearing Mounting & Preventive Overhaul",
+              "durationMinutes": 30,
+              "skillId": "rem_maintenance",
+              "xpReward": 35,
+              "summary": "Safe disassembly, induction bearing heating limits, cartridge seal clip removal, torque sequencing, and recommissioning.",
+              "keyPoints": [
+                "Induction heaters expand the inner race cleanly (<= 110 C) to avoid impact brinelling.",
+                "Remove cartridge seal setting tabs only AFTER tightening gland bolts and coupling spacer.",
+                "Vent casing air pockets prior to bumped-start motor rotation check."
+              ],
+              "checkQuestion": "Why should an induction heater be used instead of a hammer on the outer race during bearing mounting?",
+              "checkOptions": [
+                "It expands the inner race uniformly without transmitting impact loads through rolling elements",
+                "It permanently magnetizes the pump shaft",
+                "It eliminates the need for shaft shoulder inspection"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crs_predictive_analytics",
+      "linkedCourseResourceId": "crs_09",
+      "title": "Predictive Maintenance & Condition Monitoring Lab",
+      "code": "PDA-302",
+      "instructor": "Dr. Ananya Rao",
+      "category": "Predictive Maintenance & Analytics",
+      "domain": "Predictive Maintenance & Analytics",
+      "targetCareerIds": ["career_predictive_analytics", "career_reliability_specialist"],
+      "difficulty": "Intermediate",
+      "description": "Bridge mechanical condition monitoring with SCADA telemetry, FFT spectral analysis, Isolation Forest anomaly detection, and RUL forecasting.",
+      "skillsCovered": ["rem_vibration_basics", "pda_sensor_data", "pda_signal_proc", "pda_anomaly_ml"],
+      "modules": [
+        {
+          "id": "mod_pda_1",
+          "title": "Module 1 · Telemetry & Spectral Diagnostics",
+          "lessons": [
+            {
+              "id": "les_pda_1_1",
+              "title": "Accelerometer Placement & Nyquist Sampling Rules",
+              "durationMinutes": 22,
+              "skillId": "pda_sensor_data",
+              "xpReward": 30,
+              "summary": "Mounting piezoelectric sensors on bearing load zones and configuring anti-aliasing sampling rates.",
+              "keyPoints": [
+                "Mount accelerometers directly on clean, rigid bearing housings—never on thin guards.",
+                "Sample at least 2.56x the maximum fault frequency of interest to satisfy Nyquist.",
+                "Validate sensor bias voltage before trusting historian feeds."
+              ],
+              "checkQuestion": "Where should an accelerometer be mounted for repeatable rolling-element bearing measurements?",
+              "checkOptions": [
+                "Directly on the clean, rigid bearing housing load zone",
+                "On the sheet-metal coupling guard",
+                "On flexible rubber expansion joints"
+              ],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_pda_1_2",
+              "title": "Hann Windowing, FFT Spectra & Unsupervised Anomaly Detection",
+              "durationMinutes": 26,
+              "skillId": "pda_signal_proc",
+              "xpReward": 30,
+              "summary": "Preventing spectral leakage with Hann windows and spotting incipient bearing degradation with Isolation Forest.",
+              "keyPoints": [
+                "Hann windowing tapers block boundaries to minimize spectral leakage across FFT bins.",
+                "Kurtosis rises early during spalling impacts even before overall RMS climbs.",
+                "Unsupervised anomaly detectors handle scarce labeled plant failure data."
+              ],
+              "checkQuestion": "Why is a Hann window applied to vibration waveforms before computing an FFT?",
+              "checkOptions": [
+                "To taper block edges and reduce spectral leakage",
+                "To double the physical shaft RPM",
+                "To remove the need for bearing housing mounting"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crs_ml_python_data",
+      "linkedCourseResourceId": "crs_ml_04",
+      "title": "Mathematics, Statistics & Data Engineering for ML",
+      "code": "MLE-201",
+      "instructor": "Dr.Siddharth Menon",
+      "category": "AI & Machine Learning",
+      "domain": "AI & Machine Learning",
+      "targetCareerIds": ["career_ml_engineer", "career_data_scientist", "career_data_analyst", "career_ai_engineer"],
+      "difficulty": "Intermediate",
+      "description": "Master linear algebra, probability & hypothesis testing, vectorized NumPy/Pandas transformations, and SQL window analytics for production ML.",
+      "skillsCovered": ["ml_linear_algebra", "ml_stats_prob", "ml_numpy_pandas", "ml_sql_db"],
+      "modules": [
+        {
+          "id": "mod_ml_math_1",
+          "title": "Module 1 · Linear Algebra & Statistical Foundations",
+          "lessons": [
+            {
+              "id": "les_ml_1_1",
+              "title": "Matrix Operations, Projections & SVD Intuition",
+              "durationMinutes": 24,
+              "skillId": "ml_linear_algebra",
+              "xpReward": 30,
+              "summary": "Vector spaces, matrix multiplication shapes, covariance matrices, and principal components.",
+              "keyPoints": [
+                "Always verify inner dimensions match (m x n) @ (n x p) -> (m x p) when debugging neural or linear layers.",
+                "Eigenvectors of a centered covariance matrix reveal orthogonal directions of maximum variance.",
+                "SVD enables low-rank approximations and dimensionality reduction."
+              ],
+              "checkQuestion": "What are the dimensions of A @ B when A is (64, 32) and B is (32, 8)?",
+              "checkOptions": ["(64, 8)", "(32, 32)", "(8, 64)"],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_ml_1_2",
+              "title": "Bayesian Updating, Distributions & Hypothesis Testing",
+              "durationMinutes": 25,
+              "skillId": "ml_stats_prob",
+              "xpReward": 30,
+              "summary": "Combining priors with likelihoods, interpreting p-values accurately, and designing A/B experiments.",
+              "keyPoints": [
+                "Base rates strongly govern posterior probability even when detector sensitivity is high.",
+                "A p-value measures data extremeness under the null hypothesis—not P(H1 is true).",
+                "Check statistical power and minimum detectable effect before ending A/B tests early."
+              ],
+              "checkQuestion": "In Bayes' theorem, why can a rare disease test with 98% sensitivity still yield many false positives?",
+              "checkOptions": [
+                "Low prior prevalence means false positives from the large healthy group outnumber true positives",
+                "Sensitivity is subtracted from variance",
+                "Bayes' theorem ignores false-positive rates"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "mod_ml_data_2",
+          "title": "Module 2 · Vectorized Pandas & SQL Analytics",
+          "lessons": [
+            {
+              "id": "les_ml_1_3",
+              "title": "Vectorized NumPy, Pandas Pipelines & Leak-Free EDA",
+              "durationMinutes": 26,
+              "skillId": "ml_numpy_pandas",
+              "xpReward": 30,
+              "summary": "Replacing Python loops with NumPy/Pandas vectorization and isolating preprocessing statistics inside train splits.",
+              "keyPoints": [
+                "Contiguous C-backed NumPy arrays avoid per-element Python object dispatch overhead.",
+                "Compute imputation medians and scalers ONLY on training folds before transforming validation/test splits.",
+                "Inspect group aggregations and class balance early during EDA."
+              ],
+              "checkQuestion": "Why must imputation medians be learned solely from the training split?",
+              "checkOptions": [
+                "To avoid data leakage from validation/test distributions",
+                "Because Pandas cannot compute medians on test DataFrames",
+                "To speed up GPU memory allocation"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crs_ml_engineering_core",
+      "linkedCourseResourceId": "crs_ml_06",
+      "title": "Applied Machine Learning, Deep Learning & MLOps",
+      "code": "MLE-305",
+      "instructor": "Prof. Ananya Rao",
+      "category": "AI & Machine Learning",
+      "domain": "AI & Machine Learning",
+      "targetCareerIds": ["career_ml_engineer", "career_data_scientist", "career_ai_engineer"],
+      "difficulty": "Intermediate",
+      "description": "Build generalized supervised/unsupervised models, prevent leakage, train deep residual/transformer networks, and deploy monitored ML APIs.",
+      "skillsCovered": ["ml_fundamentals", "ml_feature_eval", "ml_deep_learning", "ml_mlops_deploy"],
+      "modules": [
+        {
+          "id": "mod_ml_eng_1",
+          "title": "Module 1 · ML Modeling, Bias-Variance & Evaluation",
+          "lessons": [
+            {
+              "id": "les_ml_2_1",
+              "title": "Bias-Variance Control, Cross-Validation & Imbalanced Metrics",
+              "durationMinutes": 28,
+              "skillId": "ml_fundamentals",
+              "xpReward": 35,
+              "summary": "Diagnosing underfitting vs overfitting and selecting Precision-Recall AUC and F1 for skewed datasets.",
+              "keyPoints": [
+                "99% train vs 64% validation accuracy signals high variance (overfitting)—regularize or reduce complexity.",
+                "Raw accuracy misleads under class imbalance; evaluate PR-AUC, Recall, and calibration.",
+                "Use stratified k-fold cross-validation for imbalanced classification."
+              ],
+              "checkQuestion": "When 0.4% of rows are positive fraud cases, which evaluation metrics are most informative?",
+              "checkOptions": [
+                "Precision-Recall AUC, Recall, and F1 score",
+                "Raw classification accuracy alone",
+                "Training loss only"
+              ],
+              "checkCorrectIndex": 0
+            },
+            {
+              "id": "les_ml_2_2",
+              "title": "Deep Residual Networks, RAG & Production Drift Monitoring",
+              "durationMinutes": 30,
+              "skillId": "ml_mlops_deploy",
+              "xpReward": 35,
+              "summary": "Stabilizing deep neural nets with residual skip connections and monitoring live feature drift in production.",
+              "keyPoints": [
+                "Residual connections (x + F(x)) mitigate vanishing gradients in deep architectures.",
+                "Monitor covariate/feature distribution drift in live inference traffic to trigger retraining.",
+                "Containerize reproducible model artifacts alongside pinned dependencies."
+              ],
+              "checkQuestion": "Why do MLOps pipelines monitor covariate / data drift after deployment?",
+              "checkOptions": [
+                "Shifts in live input feature distributions can silently degrade model accuracy over time",
+                "Drift monitoring compiles TypeScript files",
+                "It removes the need for training validation splits"
+              ],
+              "checkCorrectIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crs_swe_fullstack",
+      "linkedCourseResourceId": "crs_swe_02",
+      "title": "Full-Stack Software Systems, APIs & Cloud Security",
+      "code": "SWE-210",
+      "instructor": "Eng. Rohan Kulkarni",
+      "category": "Software & Web Engineering",
+      "domain": "Software & Web Engineering",
+      "targetCareerIds": ["career_software_engineer", "career_web_developer", "career_cloud_engineer", "career_cybersecurity_analyst"],
+      "difficulty": "Intermediate",
+      "description": "Design REST APIs with RBAC, build accessible React + TypeScript UIs, write integration tests, and containerize services securely.",
+      "skillsCovered": ["swe_frontend_react", "swe_backend_apis", "swe_testing_cicd", "cloud_linux_docker", "sec_network_auth"],
+      "modules": [
+        {
+          "id": "mod_swe_1",
+          "title": "Module 1 · Frontend Architecture, API Security & Containers",
+          "lessons": [
+            {
+              "id": "les_swe_1_1",
+              "title": "React Reconciliation, REST Auth & Salted KDFs",
+              "durationMinutes": 24,
+              "skillId": "swe_backend_apis",
+              "xpReward": 30,
+              "summary": "Enforcing 401 vs 403 RBAC status codes, scrypt/Argon2 password hashing, and multi-stage Docker builds.",
+              "keyPoints": [
+                "Return 401 for missing/invalid authentication and 403 when authenticated role lacks permission.",
+                "Hash passwords with per-user salts + slow memory-hard KDFs like scrypt.",
+                "Use multi-stage Docker builds to minimize container size and attack surface."
+              ],
+              "checkQuestion": "Which HTTP status code indicates valid authentication but insufficient role permission?",
+              "checkOptions": ["403 Forbidden", "401 Unauthorized", "204 No Content"],
+              "checkCorrectIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asg_loto_checklist",
+      "courseId": "crs_rem_fundamentals",
+      "title": "Pump Isolation & LOTO Verification Plan",
+      "skillId": "rem_safety_loto",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "dueDate": "2026-12-30",
+      "difficulty": "Beginner",
+      "xpReward": 50,
+      "maxScore": 100,
+      "instructions": "Write a concise field isolation sequence for replacing a leaking mechanical seal on electric centrifugal pump P-201A. Include breaker isolation, personal locks, hydraulic drain/bleed, and zero-energy verification.",
+      "expectedConcepts": ["breaker", "lock", "tag", "drain", "bleed", "try-start", "zero energy", "guard"]
+    },
+    {
+      "id": "asg_cavitation_rca",
+      "courseId": "crs_diag_troubleshooting",
+      "title": "Centrifugal Pump Cavitation & Misalignment Diagnostic Brief",
+      "skillId": "rem_abnormal_perf",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "dueDate": "2027-01-06",
+      "difficulty": "Intermediate",
+      "xpReward": 65,
+      "maxScore": 100,
+      "instructions": "Explain how you differentiate suction cavitation from flexible-coupling shaft misalignment using field noise, discharge pressure gauges, bearing temperature, and 1x/2x axial vs radial vibration indicators.",
+      "expectedConcepts": ["cavitation", "npsha", "gravel", "pressure", "axial", "2x", "misalignment", "coupling"]
+    },
+    {
+      "id": "asg_overhaul_tolerances",
+      "courseId": "crs_diag_troubleshooting",
+      "title": "Post-Overhaul Bearing Mounting & Seal Commissioning Sheet",
+      "skillId": "rem_maintenance",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "dueDate": "2027-01-14",
+      "difficulty": "Advanced",
+      "xpReward": 75,
+      "maxScore": 100,
+      "instructions": "Document the critical mechanical checks during centrifugal pump reassembly: shaft runout inspection, induction bearing heating limit, soft-foot check, laser alignment, and cartridge seal setting clips.",
+      "expectedConcepts": ["runout", "induction", "110", "soft foot", "alignment", "clip", "torque", "vent"]
+    },
+    {
+      "id": "asg_ml_leakage_audit",
+      "courseId": "crs_ml_python_data",
+      "title": "ML Feature Pipeline & Leakage Audit Report",
+      "skillId": "ml_feature_eval",
+      "targetCareerIds": ["career_ml_engineer", "career_data_scientist", "career_ai_engineer"],
+      "dueDate": "2026-12-29",
+      "difficulty": "Intermediate",
+      "xpReward": 65,
+      "maxScore": 100,
+      "instructions": "Design a leak-free preprocessing and evaluation pipeline for an imbalanced customer-churn classifier. Cover train/test split isolation, imputation/scaling inside folds, cross-validation, and Precision-Recall/F1 metrics.",
+      "expectedConcepts": ["split", "leakage", "train", "imput", "scaler", "cross-validation", "precision", "recall"]
+    },
+    {
+      "id": "asg_ml_drift_deploy",
+      "courseId": "crs_ml_engineering_core",
+      "title": "Containerized Model Serving & Drift Monitoring Design",
+      "skillId": "ml_mlops_deploy",
+      "targetCareerIds": ["career_ml_engineer", "career_ai_engineer", "career_cloud_engineer"],
+      "dueDate": "2027-01-08",
+      "difficulty": "Advanced",
+      "xpReward": 75,
+      "maxScore": 100,
+      "instructions": "Outline how you package a trained PyTorch or scikit-learn model into a Dockerized REST inference API with versioned model artifacts, latency monitoring, and covariate drift alerts.",
+      "expectedConcepts": ["docker", "api", "version", "latency", "drift", "schema", "monitor", "retrain"]
+    },
+    {
+      "id": "asg_swe_rbac_design",
+      "courseId": "crs_swe_fullstack",
+      "title": "REST API Authentication, RBAC & Integration Test Plan",
+      "skillId": "swe_backend_apis",
+      "targetCareerIds": ["career_software_engineer", "career_web_developer", "career_cybersecurity_analyst"],
+      "dueDate": "2027-01-12",
+      "difficulty": "Intermediate",
+      "xpReward": 65,
+      "maxScore": 100,
+      "instructions": "Specify how a backend API securely hashes passwords, verifies bearer tokens, enforces 401 vs 403 RBAC checks, and validates endpoints via automated integration tests.",
+      "expectedConcepts": ["salt", "scrypt", "token", "401", "403", "rbac", "integration", "validation"]
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses_rem_walkdown",
+      "title": "Live Lab Briefing: Centrifugal Pump Disassembly & Seal Inspection",
+      "instructor": "Prof. Meera Krishnan",
+      "topic": "Equipment Parts & Operation + Mechanical Seal Tolerances",
+      "skillId": "rem_parts_ops",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "scheduledAt": "2026-12-06T11:00:00.000Z",
+      "durationMinutes": 45,
+      "mode": "Guided Workshop",
+      "meetingUrl": null,
+      "sessionNotes": "Covers cartridge seal inspection, wear-ring clearance measurement with feeler gauges, and bearing fit tolerances."
+    },
+    {
+      "id": "ses_diag_clinic",
+      "title": "Fault Diagnostics Clinic: Cavitation vs Alignment Spectra",
+      "instructor": "Eng. Vikram Kulkarni",
+      "topic": "Abnormal Performance Recognition & Root-Cause Matrix",
+      "skillId": "rem_troubleshooting",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist"],
+      "scheduledAt": "2026-12-09T14:30:00.000Z",
+      "durationMinutes": 60,
+      "mode": "Interactive Case Review",
+      "meetingUrl": null,
+      "sessionNotes": "Walks through 3 real pump failure case logs, motor amp readings, and vibration FFT signatures."
+    },
+    {
+      "id": "ses_placement_prep",
+      "title": "Placement Readiness Workshop: Technical & HR Rounds",
+      "instructor": "Dr. Ananya Rao",
+      "topic": "Rotating Machinery & Reliability Engineering Interviews",
+      "skillId": "rem_maintenance",
+      "targetCareerIds": ["career_rotating_maint_tech", "career_reliability_specialist", "career_predictive_analytics"],
+      "scheduledAt": "2026-12-13T10:00:00.000Z",
+      "durationMinutes": 50,
+      "mode": "Career Prep Session",
+      "meetingUrl": null,
+      "sessionNotes": "Structured mock interview walkthrough covering LOTO compliance, pump curves, and reliability KPIs."
+    },
+    {
+      "id": "ses_ml_math_clinic",
+      "title": "ML Math & Statistics Clinic: Gradients, SVD & Bayes",
+      "instructor": "Dr. Siddharth Menon",
+      "topic": "Linear Algebra, Probability & Optimization Foundations",
+      "skillId": "ml_stats_prob",
+      "targetCareerIds": ["career_ml_engineer", "career_data_scientist", "career_ai_engineer"],
+      "scheduledAt": "2026-12-08T15:00:00.000Z",
+      "durationMinutes": 50,
+      "mode": "Guided Problem Session",
+      "meetingUrl": null,
+      "sessionNotes": "Worked derivations of gradient descent, PCA covariance eigenvectors, and Bayesian base-rate reasoning."
+    },
+    {
+      "id": "ses_mlops_workshop",
+      "title": "Production ML & RAG Architecture Review",
+      "instructor": "Prof. Ananya Rao",
+      "topic": "Model Evaluation, Drift Monitoring & Containerized Serving",
+      "skillId": "ml_mlops_deploy",
+      "targetCareerIds": ["career_ml_engineer", "career_ai_engineer", "career_cloud_engineer"],
+      "scheduledAt": "2026-12-12T16:00:00.000Z",
+      "durationMinutes": 60,
+      "mode": "Architecture Workshop",
+      "meetingUrl": null,
+      "sessionNotes": "End-to-end review of scikit-learn/PyTorch packaging, PR-AUC gating, and live drift detection."
+    },
+    {
+      "id": "ses_swe_system_design",
+      "title": "Full-Stack API Security & CI/CD Lab",
+      "instructor": "Eng. Rohan Kulkarni",
+      "topic": "RBAC Middleware, SQL Indexing & Integration Testing",
+      "skillId": "swe_backend_apis",
+      "targetCareerIds": ["career_software_engineer", "career_web_developer", "career_cybersecurity_analyst", "career_data_analyst"],
+      "scheduledAt": "2026-12-14T14:00:00.000Z",
+      "durationMinutes": 45,
+      "mode": "Hands-on Code Review",
+      "meetingUrl": null,
+      "sessionNotes": "Hardening authentication flows, parameterized SQL queries, and automated CI test pipelines."
+    }
+  ],
+  "sampleCohortLeaderboard": [
+    { "id": "cohort_1", "name": "Rohan Deshmukh", "xp": 740, "level": 4, "streakDays": 9, "isSampleCohort": true },
+    { "id": "cohort_2", "name": "Sneha Nair", "xp": 615, "level": 4, "streakDays": 7, "isSampleCohort": true },
+    { "id": "cohort_3", "name": "Karthik Verma", "xp": 430, "level": 3, "streakDays": 5, "isSampleCohort": true },
+    { "id": "cohort_4", "name": "Divya Menon", "xp": 290, "level": 3, "streakDays": 4, "isSampleCohort": true }
+  ]
+}

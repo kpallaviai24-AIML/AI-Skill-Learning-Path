@@ -1,0 +1,308 @@
+[
+  {
+    "id": "rel_01",
+    "sourceId": "rem_safety_loto",
+    "targetId": "rem_equip_id",
+    "status": "approved",
+    "evidence": "Plant safety compliance requires energy-isolation awareness before field asset walkdowns and equipment nameplate inspection.",
+    "sourceDataset": "O*NET Maintenance Safety Standard",
+    "confidence": 0.96
+  },
+  {
+    "id": "rel_02",
+    "sourceId": "rem_equip_id",
+    "targetId": "rem_parts_ops",
+    "status": "approved",
+    "evidence": "Learners must classify rotating machine types (pumps, compressors, fans) before mapping internal components and operating principles.",
+    "sourceDataset": "ESCO / Rotating Equipment Competency Corpus",
+    "confidence": 0.98
+  },
+  {
+    "id": "rel_03",
+    "sourceId": "rem_parts_ops",
+    "targetId": "rem_abnormal_perf",
+    "status": "approved",
+    "evidence": "Recognizing abnormal symptoms (cavitation, seal weep, bearing heat) depends on knowing normal component operation and tolerances.",
+    "sourceDataset": "O*NET / Maintenance Diagnostics Reference",
+    "confidence": 0.95
+  },
+  {
+    "id": "rel_04",
+    "sourceId": "rem_abnormal_perf",
+    "targetId": "rem_troubleshooting",
+    "status": "approved",
+    "evidence": "Structured root-cause troubleshooting starts from observed abnormal performance indicators and operating envelope deviations.",
+    "sourceDataset": "O*NET / ESCO Maintenance Operations",
+    "confidence": 0.97
+  },
+  {
+    "id": "rel_05",
+    "sourceId": "rem_parts_ops",
+    "targetId": "rem_maintenance",
+    "status": "approved",
+    "evidence": "Safe disassembly, seal replacement, and reassembly require mastery of rotating equipment parts and tolerances.",
+    "sourceDataset": "ESCO / Industrial Maintenance Curriculum",
+    "confidence": 0.94
+  },
+  {
+    "id": "rel_06",
+    "sourceId": "rem_troubleshooting",
+    "targetId": "rem_maintenance",
+    "status": "approved",
+    "evidence": "Corrective equipment maintenance procedures depend on accurate fault isolation so the proper repair action is executed.",
+    "sourceDataset": "ESCO / Industrial Maintenance Curriculum",
+    "confidence": 0.95
+  },
+  {
+    "id": "rel_07",
+    "sourceId": "pda_sensor_data",
+    "targetId": "pda_signal_proc",
+    "status": "approved",
+    "evidence": "Raw calibrated telemetry acquisition precedes frequency-domain FFT transformation and noise filtering.",
+    "sourceDataset": "Industrial IoT & ESCO Data Corpus",
+    "confidence": 0.97
+  },
+  {
+    "id": "rel_08",
+    "sourceId": "pda_signal_proc",
+    "targetId": "pda_anomaly_ml",
+    "status": "approved",
+    "evidence": "Extracted spectral and statistical time-series features serve as inputs to anomaly detection models.",
+    "sourceDataset": "Scikit-Learn / Industrial ML Reference",
+    "confidence": 0.93
+  },
+  {
+    "id": "rel_09",
+    "sourceId": "pda_anomaly_ml",
+    "targetId": "pda_rul_forecast",
+    "status": "approved",
+    "evidence": "Health indicators and anomaly trajectories form the degradation signal needed for RUL prognostics.",
+    "sourceDataset": "PHM Prognostics Reference",
+    "confidence": 0.91
+  },
+  {
+    "id": "rel_10_pending",
+    "sourceId": "rem_vibration_basics",
+    "targetId": "rem_abnormal_perf",
+    "status": "pending",
+    "evidence": "Proposed NLP co-occurrence link: vibration instrumentation can sharpen abnormal performance detection, pending curriculum review.",
+    "sourceDataset": "ISO 10816 / Condition Monitoring Syllabus",
+    "confidence": 0.78
+  },
+  {
+    "id": "rel_11_pending",
+    "sourceId": "rem_parts_ops",
+    "targetId": "rem_laser_alignment",
+    "status": "pending",
+    "evidence": "Proposed dependency: coupling and bearing housing familiarity supports precision shaft alignment training.",
+    "sourceDataset": "Precision Maintenance Field Reference",
+    "confidence": 0.81
+  },
+  {
+    "id": "rel_12_pending",
+    "sourceId": "rem_laser_alignment",
+    "targetId": "rem_maintenance",
+    "status": "pending",
+    "evidence": "Proposed link: precision shaft alignment is often performed during major overhaul commissioning, awaiting SME validation.",
+    "sourceDataset": "Precision Maintenance Field Reference",
+    "confidence": 0.74
+  },
+  {
+    "id": "rel_ml_01",
+    "sourceId": "ml_python",
+    "targetId": "ml_oop_dsa_git",
+    "status": "approved",
+    "evidence": "Structured Python fluency supports implementing clean classes, algorithmic data structures, and modular versioned codebases.",
+    "sourceDataset": "ACM / O*NET Software Engineering Standard",
+    "confidence": 0.95
+  },
+  {
+    "id": "rel_ml_02",
+    "sourceId": "ml_python",
+    "targetId": "ml_numpy_pandas",
+    "status": "approved",
+    "evidence": "Python syntax, indexing, and function idioms are required before working with NumPy arrays and Pandas DataFrames.",
+    "sourceDataset": "Curated Python Data Science Curriculum",
+    "confidence": 0.98
+  },
+  {
+    "id": "rel_ml_03",
+    "sourceId": "ml_numpy_pandas",
+    "targetId": "ml_data_cleaning_eda",
+    "status": "approved",
+    "evidence": "Data cleaning and exploratory analysis rely on DataFrame slicing, groupby aggregations, and vectorized missing-value transforms.",
+    "sourceDataset": "ESCO / Applied Data Analytics Corpus",
+    "confidence": 0.96
+  },
+  {
+    "id": "rel_ml_04",
+    "sourceId": "ml_stats_prob",
+    "targetId": "ml_data_cleaning_eda",
+    "status": "approved",
+    "evidence": "Identifying distribution skew, outliers, and hypothesis significance during EDA requires foundational statistics.",
+    "sourceDataset": "O*NET / Statistical Learning Curriculum",
+    "confidence": 0.92
+  },
+  {
+    "id": "rel_ml_05",
+    "sourceId": "ml_data_cleaning_eda",
+    "targetId": "ml_data_viz",
+    "status": "approved",
+    "evidence": "Clean, aggregated analytical datasets precede trustworthy chart encoding and stakeholder dashboarding.",
+    "sourceDataset": "O*NET Business Intelligence Standard",
+    "confidence": 0.93
+  },
+  {
+    "id": "rel_ml_06",
+    "sourceId": "ml_math_calculus",
+    "targetId": "ml_fundamentals",
+    "status": "approved",
+    "evidence": "Gradient-based loss minimization and regularization tuning depend on partial derivatives and optimization calculus.",
+    "sourceDataset": "ESCO / Applied Mathematics for ML Corpus",
+    "confidence": 0.94
+  },
+  {
+    "id": "rel_ml_07",
+    "sourceId": "ml_linear_algebra",
+    "targetId": "ml_fundamentals",
+    "status": "approved",
+    "evidence": "Feature matrices, linear projections, least-squares solutions, and PCA depend directly on linear algebra.",
+    "sourceDataset": "ESCO / Applied Mathematics for ML Corpus",
+    "confidence": 0.96
+  },
+  {
+    "id": "rel_ml_08",
+    "sourceId": "ml_stats_prob",
+    "targetId": "ml_fundamentals",
+    "status": "approved",
+    "evidence": "Probabilistic loss functions, Bayesian priors, and generalization assumptions ground supervised and unsupervised ML.",
+    "sourceDataset": "O*NET / Statistical Learning Curriculum",
+    "confidence": 0.97
+  },
+  {
+    "id": "rel_ml_09",
+    "sourceId": "ml_numpy_pandas",
+    "targetId": "ml_fundamentals",
+    "status": "approved",
+    "evidence": "Training scikit-learn estimators requires preparing clean numerical feature matrices with NumPy and Pandas.",
+    "sourceDataset": "Scikit-Learn / Stanford ML Curriculum Reference",
+    "confidence": 0.96
+  },
+  {
+    "id": "rel_ml_10",
+    "sourceId": "ml_fundamentals",
+    "targetId": "ml_feature_eval",
+    "status": "approved",
+    "evidence": "Cross-validation, leak-free transformers, and precision-recall calibration build on core ML model mechanics.",
+    "sourceDataset": "Applied ML Engineering Curriculum",
+    "confidence": 0.96
+  },
+  {
+    "id": "rel_ml_11",
+    "sourceId": "ml_fundamentals",
+    "targetId": "ml_deep_learning",
+    "status": "approved",
+    "evidence": "Neural network training extends core supervised learning concepts (regularization, optimization, validation splits).",
+    "sourceDataset": "PyTorch / Deep Learning Specialization Reference",
+    "confidence": 0.95
+  },
+  {
+    "id": "rel_ml_12",
+    "sourceId": "ml_linear_algebra",
+    "targetId": "ml_deep_learning",
+    "status": "approved",
+    "evidence": "Deep learning layers and attention mechanisms operate over high-dimensional matrix and tensor multiplications.",
+    "sourceDataset": "PyTorch / Deep Learning Specialization Reference",
+    "confidence": 0.95
+  },
+  {
+    "id": "rel_ml_13",
+    "sourceId": "ml_deep_learning",
+    "targetId": "ml_llm_genai",
+    "status": "approved",
+    "evidence": "Transformer embeddings, tokenization, and fine-tuning principles underpin reliable LLM and RAG engineering.",
+    "sourceDataset": "Applied Generative AI Engineering Corpus",
+    "confidence": 0.92
+  },
+  {
+    "id": "rel_ml_14",
+    "sourceId": "ml_feature_eval",
+    "targetId": "ml_mlops_deploy",
+    "status": "approved",
+    "evidence": "Production deployment and drift monitoring require reproducible feature pipelines and validated evaluation baselines.",
+    "sourceDataset": "Cloud & MLOps Production Standard",
+    "confidence": 0.94
+  },
+  {
+    "id": "rel_ml_15",
+    "sourceId": "cloud_linux_docker",
+    "targetId": "ml_mlops_deploy",
+    "status": "approved",
+    "evidence": "Containerizing inference endpoints and orchestrating cloud model servers require Linux and Docker fundamentals.",
+    "sourceDataset": "Cloud & MLOps Production Standard",
+    "confidence": 0.93
+  },
+  {
+    "id": "rel_swe_01",
+    "sourceId": "swe_html_css_js",
+    "targetId": "swe_frontend_react",
+    "status": "approved",
+    "evidence": "Component frameworks like React and TypeScript compile down to DOM manipulation, CSS layout, and async JavaScript.",
+    "sourceDataset": "Modern Web Engineering Curriculum",
+    "confidence": 0.98
+  },
+  {
+    "id": "rel_swe_02",
+    "sourceId": "ml_oop_dsa_git",
+    "targetId": "swe_backend_apis",
+    "status": "approved",
+    "evidence": "Designing maintainable service layers, concurrency-safe handlers, and versioned APIs relies on OOP, DSA, and Git.",
+    "sourceDataset": "O*NET / Distributed Systems Curriculum",
+    "confidence": 0.93
+  },
+  {
+    "id": "rel_swe_03",
+    "sourceId": "ml_sql_db",
+    "targetId": "swe_backend_apis",
+    "status": "approved",
+    "evidence": "Backend APIs persist and query domain entities efficiently through normalized schemas, indexes, and SQL transactions.",
+    "sourceDataset": "O*NET / Distributed Systems Curriculum",
+    "confidence": 0.94
+  },
+  {
+    "id": "rel_swe_04",
+    "sourceId": "swe_backend_apis",
+    "targetId": "swe_testing_cicd",
+    "status": "approved",
+    "evidence": "Integration testing and CI/CD delivery pipelines validate real API contracts and automated service deployments.",
+    "sourceDataset": "DevOps & Quality Engineering Standard",
+    "confidence": 0.92
+  },
+  {
+    "id": "rel_sec_01",
+    "sourceId": "cloud_linux_docker",
+    "targetId": "sec_network_auth",
+    "status": "approved",
+    "evidence": "Securing networks, IAM boundaries, and container workloads depends on understanding Linux permissions and cloud topology.",
+    "sourceDataset": "NIST / OWASP Security Framework",
+    "confidence": 0.92
+  },
+  {
+    "id": "rel_ml_16_pending",
+    "sourceId": "ml_sql_db",
+    "targetId": "ml_feature_eval",
+    "status": "pending",
+    "evidence": "Proposed dependency: feature stores and warehouse joins often feed model feature pipelines, awaiting faculty review.",
+    "sourceDataset": "Applied ML Engineering Curriculum",
+    "confidence": 0.79
+  },
+  {
+    "id": "rel_ml_17_pending",
+    "sourceId": "ml_llm_genai",
+    "targetId": "ml_mlops_deploy",
+    "status": "pending",
+    "evidence": "Proposed dependency: LLMOps prompt telemetry complements production MLOps monitoring, pending SME approval.",
+    "sourceDataset": "Applied Generative AI Engineering Corpus",
+    "confidence": 0.76
+  }
+]

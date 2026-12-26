@@ -1,0 +1,186 @@
+[
+  {
+    "id": "learner_demo_1",
+    "name": "Aarav Sharma",
+    "educationLevel": "Diploma in Mechanical Engineering",
+    "institution": "Academic Demonstration Institute",
+    "department": "Mechanical Engineering",
+    "careerLevel": "Entry Technician",
+    "preferredIndustry": "Industrial Manufacturing & Process Plants",
+    "shortTermGoal": "Pass rotating equipment diagnostic check and lead centrifugal pump overhauls safely.",
+    "longTermGoal": "Advance to Rotating Machinery Reliability Specialist.",
+    "interests": ["Centrifugal Pumps", "Condition Monitoring", "Plant Reliability"],
+    "careerGoalId": "career_rotating_maint_tech",
+    "preferredLearningStyle": "Hands-on Labs & Visual Diagrams",
+    "preferredLanguage": "English",
+    "learningPace": "Balanced",
+    "weeklyScheduleDays": ["Mon", "Wed", "Fri", "Sat"],
+    "hoursPerWeek": 8,
+    "targetWeeks": 10,
+    "profileCompleted": true,
+    "skills": [
+      {
+        "skillId": "rem_safety_loto",
+        "selfAssessedLevel": 4,
+        "assessedLevel": 4,
+        "effectiveLevel": 4,
+        "evidenceSource": "quiz_assessed",
+        "lastAssessedAt": "2026-11-28T10:00:00.000Z"
+      },
+      {
+        "skillId": "rem_equip_id",
+        "selfAssessedLevel": 4,
+        "assessedLevel": 4,
+        "effectiveLevel": 4,
+        "evidenceSource": "quiz_assessed",
+        "lastAssessedAt": "2026-11-28T10:05:00.000Z"
+      },
+      {
+        "skillId": "rem_parts_ops",
+        "selfAssessedLevel": 3,
+        "assessedLevel": 2,
+        "effectiveLevel": 2.4,
+        "evidenceSource": "quiz_assessed",
+        "lastAssessedAt": "2026-11-28T10:10:00.000Z"
+      },
+      {
+        "skillId": "rem_abnormal_perf",
+        "selfAssessedLevel": 1,
+        "assessedLevel": null,
+        "effectiveLevel": 1,
+        "evidenceSource": "self_reported",
+        "lastAssessedAt": null
+      }
+    ],
+    "roadmapProgress": {
+      "rem_parts_ops": "In progress"
+    },
+    "updatedAt": "2026-11-28T10:15:00.000Z"
+  },
+  {
+    "id": "learner_demo_ml_a",
+    "name": "Ananya Verma (Illustrative · ML Python Only)",
+    "educationLevel": "B.Tech Computer Science",
+    "institution": "Academic Demonstration Institute",
+    "department": "AI & Machine Learning",
+    "careerLevel": "Career Switcher / Junior",
+    "preferredIndustry": "Applied Machine Learning",
+    "shortTermGoal": "Verify math & statistics readiness before starting supervised ML.",
+    "longTermGoal": "Transition into a production Machine Learning Engineer role.",
+    "interests": ["Python", "Supervised ML", "Model Evaluation"],
+    "careerGoalId": "career_ml_engineer",
+    "preferredLearningStyle": "Interactive Coding Labs & Applied Projects",
+    "preferredLanguage": "English",
+    "learningPace": "Intensive",
+    "weeklyScheduleDays": ["Mon", "Tue", "Thu", "Sat"],
+    "hoursPerWeek": 12,
+    "targetWeeks": 12,
+    "profileCompleted": true,
+    "skills": [
+      {
+        "skillId": "ml_python",
+        "selfAssessedLevel": 3,
+        "assessedLevel": 3,
+        "effectiveLevel": 3,
+        "evidenceSource": "quiz_assessed",
+        "evidenceNote": "Completed Python diagnostic quiz; intermediate scripting verified.",
+        "lastAssessedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "roadmapProgress": {},
+    "updatedAt": "2026-12-01T09:05:00.000Z"
+  },
+  {
+    "id": "learner_demo_ml_b",
+    "name": "Kabir Nair (Illustrative · ML Python & Stats)",
+    "educationLevel": "B.E. Information Science",
+    "institution": "Academic Demonstration Institute",
+    "department": "Data Science & AI",
+    "careerLevel": "Junior Developer",
+    "preferredIndustry": "Machine Learning Platforms",
+    "shortTermGoal": "Bridge Linear Algebra and NumPy/Pandas to build ML pipelines.",
+    "longTermGoal": "Deploy end-to-end Deep Learning & MLOps systems.",
+    "interests": ["Statistical Learning", "Deep Learning", "MLOps"],
+    "careerGoalId": "career_ml_engineer",
+    "preferredLearningStyle": "Project-Based Modules & Code Walkthroughs",
+    "preferredLanguage": "English",
+    "learningPace": "Balanced",
+    "weeklyScheduleDays": ["Tue", "Thu", "Sat", "Sun"],
+    "hoursPerWeek": 10,
+    "targetWeeks": 10,
+    "profileCompleted": true,
+    "skills": [
+      {
+        "skillId": "ml_python",
+        "selfAssessedLevel": 4,
+        "assessedLevel": 4,
+        "effectiveLevel": 4,
+        "evidenceSource": "quiz_assessed",
+        "evidenceNote": "Verified production Python scripting via diagnostic check.",
+        "lastAssessedAt": "2026-12-01T10:00:00.000Z"
+      },
+      {
+        "skillId": "ml_stats_prob",
+        "selfAssessedLevel": 3,
+        "assessedLevel": 3,
+        "effectiveLevel": 3,
+        "evidenceSource": "quiz_assessed",
+        "evidenceNote": "Quiz-assessed probability and hypothesis testing.",
+        "lastAssessedAt": "2026-12-01T10:15:00.000Z"
+      },
+      {
+        "skillId": "ml_linear_algebra",
+        "selfAssessedLevel": 2,
+        "assessedLevel": null,
+        "effectiveLevel": 2,
+        "evidenceSource": "self_reported",
+        "evidenceNote": "Self-reported beginner matrix algebra background.",
+        "lastAssessedAt": null
+      }
+    ],
+    "roadmapProgress": {},
+    "updatedAt": "2026-12-01T10:20:00.000Z"
+  },
+  {
+    "id": "learner_demo_rot_c",
+    "name": "Vikram Patel (Illustrative · Rotating Equip ID Only)",
+    "educationLevel": "ITI Industrial Maintenance",
+    "institution": "Academic Demonstration Institute",
+    "department": "Mechanical Maintenance",
+    "careerLevel": "Apprentice Technician",
+    "preferredIndustry": "Oil, Gas & Chemical Processing",
+    "shortTermGoal": "Master LOTO compliance and pump parts before troubleshooting faults.",
+    "longTermGoal": "Qualify as Lead Rotating Equipment Maintenance Technician.",
+    "interests": ["Pump Overhaul", "LOTO Safety", "Troubleshooting"],
+    "careerGoalId": "career_rotating_maint_tech",
+    "preferredLearningStyle": "Hands-on Labs & Visual Diagrams",
+    "preferredLanguage": "English",
+    "learningPace": "Balanced",
+    "weeklyScheduleDays": ["Mon", "Wed", "Fri"],
+    "hoursPerWeek": 8,
+    "targetWeeks": 10,
+    "profileCompleted": true,
+    "skills": [
+      {
+        "skillId": "rem_equip_id",
+        "selfAssessedLevel": 3,
+        "assessedLevel": 3,
+        "effectiveLevel": 3,
+        "evidenceSource": "quiz_assessed",
+        "evidenceNote": "Quiz-assessed pump classification and nameplate fundamentals.",
+        "lastAssessedAt": "2026-12-01T11:00:00.000Z"
+      },
+      {
+        "skillId": "rem_safety_loto",
+        "selfAssessedLevel": 2,
+        "assessedLevel": null,
+        "effectiveLevel": 2,
+        "evidenceSource": "self_reported",
+        "evidenceNote": "Needs improvement on multi-energy isolation verification.",
+        "lastAssessedAt": null
+      }
+    ],
+    "roadmapProgress": {},
+    "updatedAt": "2026-12-01T11:05:00.000Z"
+  }
+]
